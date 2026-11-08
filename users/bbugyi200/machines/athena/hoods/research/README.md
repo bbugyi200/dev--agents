@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research
 
-**Global hood:** `bbugyi200.athena.research` · **Runs:** 17 · **Sessions:** 1 · **States:** active 9, completed 7, waiting 1
+**Global hood:** `bbugyi200.athena.research` · **Runs:** 17 · **Sessions:** 1 · **States:** active 9, completed 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -22,4 +22,4 @@
 | [research.61.image](../../../../../../agents/bbugyi200.athena.research.61.image/README.md) | completed | gpt-6-astra / codex | 2026-11-08T18:57:57.338567+00:00 → 2026-11-08T19:03:42.102212+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.61.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.61.image/chat.md) |
 | [research.60.cdx--gate](../../../../../../sessions/bbugyi200.athena.research.60.cdx.md#member-gate) | active | gpt-6-astra / codex | 2026-11-08T18:17:09.705480+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.60.cdx--gate/chat.md) |
 | [research.60.gem](../../../../../../agents/bbugyi200.athena.research.60.gem/README.md) | active | gemini-3.8-flash-high / agy | 2026-11-08T18:12:11.168708+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.60.gem/prompt.md) |
-| [research.61.linker](../../../../../../agents/bbugyi200.athena.research.61.linker/README.md) | waiting | opus / claude | 20261108132542 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.61.linker/prompt.md) |
+| [research.61.linker](../../../../../../agents/bbugyi200.athena.research.61.linker/README.md) | completed | opus / claude | 2026-11-08T19:04:21.518779+00:00 → 2026-11-08T19:12:29.793949+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.61.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.61.linker/chat.md) |

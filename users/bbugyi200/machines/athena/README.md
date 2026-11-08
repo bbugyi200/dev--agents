@@ -7,4 +7,4 @@
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
 | [1a4](hoods/1a4/README.md) | 3 | 1 | completed 3 |
-| [research](hoods/research/README.md) | 17 | 1 | active 9, completed 7, waiting 1 |
+| [research](hoods/research/README.md) | 17 | 1 | active 9, completed 8 |
