@@ -1,0 +1,5 @@
+# Prompt archive: 202612
+
+| Prompt | Title | Plan | Agent | Artifacts |
+| --- | --- | --- | --- | ---: |
+| [research.80.mus.md](research.80.mus.md) | %id(mus, clan=research.80) %m:muse/muse-spark-1.3-contributor@xhigh %q(1.5x, w=0.25) | - | [bbugyi200.apollo.research.80.mus](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.research.80.mus/README.md) | 0 |
