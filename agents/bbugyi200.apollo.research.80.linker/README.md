@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.80.linker
 
-**Global name:** `bbugyi200.apollo.research.80.linker` · **State:** waiting · **Source run:** `run-02a38ba8cd42620e8e1fadaf254ecc3a`
+**Global name:** `bbugyi200.apollo.research.80.linker` · **State:** completed · **Source run:** `run-02a38ba8cd42620e8e1fadaf254ecc3a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261206063726
+- Timing: 2026-12-06T12:11:53.437341+00:00 → 2026-12-06T12:17:54.408091+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/release\_trains\_merge\_queues\_reading\_guide/release\_trains\_merge\_queues\_reading\_guide.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261206063… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/release_trains_merge_queues_reading_guide/release_trains_merge_queues_reading_guide.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261206063726/release_trains_merge_queues_reading_guide-029415f07702.md
+  ref: file:explicit:da965a283837ad403ff5c8b8
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/release_trains_merge_queues_reading_guide/release_trains_merge_queues_reading_guide.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
