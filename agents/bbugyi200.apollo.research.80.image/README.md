@@ -12,10 +12,50 @@
 - Provider: codex
 - Timing: 20261206063725 → 2026-12-06T12:11:26.670495+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/release\_trains\_merge\_queues\_reading\_guide/release\_trains\_merge\_queues\_reading\_guide.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20… |
+| `diagrams` | {considered: 15, count: 1, manifest: 202612/release\_trains\_merge\_queues\_reading\_guide/release\_trains\_merge\_queues\_reading\_guide.diagrams.md, source\_ref: file:explicit:1ac390bd6941444ad7cdb5e9, status… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/release_trains_merge_queues_reading_guide/release_trains_merge_queues_reading_guide.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261206063725/release_trains_merge_queues_reading_guide.diagrams-fabf6867ecae.md
+  ref: file:explicit:d180f9442a11888050686eed
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/release_trains_merge_queues_reading_guide/release_trains_merge_queues_reading_guide.diagrams.md
+- kind: image
+  label: infographic:202612/release_trains_merge_queues_reading_guide/release_trains_merge_queues_reading_guide_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261206063725/release_trains_merge_queues_reading_guide_infographic-8fae6a63a6cf.png
+  ref: file:explicit:a58caf30381f8c16e3910eba
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/release_trains_merge_queues_reading_guide/release_trains_merge_queues_reading_guide_infographic.png
+- kind: file
+  label: Infographic generation prompt
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261206063725/infographic-prompt-dd52e9cdcbb9.txt
+  ref: file:explicit:5a3d6ec481170323a2ae9a24
+  source_path: /tmp/trainfig.elUeoH/infographic-prompt.txt
+```
+
+#### diagrams
+
+```yaml
+considered: 15
+count: 1
+manifest: 202612/release_trains_merge_queues_reading_guide/release_trains_merge_queues_reading_guide.diagrams.md
+source_ref: file:explicit:1ac390bd6941444ad7cdb5e9
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
