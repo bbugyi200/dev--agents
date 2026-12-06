@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.80.cdx
 
-**Global name:** `bbugyi200.apollo.research.80.cdx` · **State:** active · **Source run:** `run-d61b38919aadb74d09e6f9c84c75fd4d`
+**Global name:** `bbugyi200.apollo.research.80.cdx` · **State:** completed · **Source run:** `run-d61b38919aadb74d09e6f9c84c75fd4d`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-06T11:38:22.965620+00:00
+- Timing: 2026-12-06T11:38:22.965620+00:00 → 2026-12-06T11:47:58.568294+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/release\_trains\_merge\_queues\_mechanics\_operations\_reading\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261206063718/release\_trains\_mer… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/release_trains_merge_queues_mechanics_operations_reading__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261206063718/release_trains_merge_queues_mechanics_operations_reading__cdx-c1087415a585.md
+  ref: file:explicit:50c4f2d93af5c0b20da3e570
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/release_trains_merge_queues_mechanics_operations_reading__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
