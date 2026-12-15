@@ -15,7 +15,7 @@ flowchart TD
   n0 --> n2
   n3["1n0--gate-0 [completed]"]
   n0 --> n3
-  n4["1n0--1 [active]"]
+  n4["1n0--1 [completed]"]
   n0 --> n4
 ```
 
@@ -27,10 +27,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-gate"></a>gate | 1n0--gate | completed | claude-fable-5 / claude | 2026-12-15T15:49:40.914522+00:00 → 2026-12-15T15:49:59.964844+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1n0--gate/chat.md) |
 | <a id="member-code"></a>code | 1n0--code | completed | opus / claude | 2026-12-15T15:51:01.378652+00:00 → 2026-12-15T15:58:07.752386+00:00 | [1](../agents/bbugyi200.athena.1n0--code/README.md#commits) | [Prompt](../agents/bbugyi200.athena.1n0--code/prompt.md) | [Chat](../agents/bbugyi200.athena.1n0--code/chat.md) |
 | <a id="member-gate-0"></a>gate-0 | 1n0--gate-0 | completed | opus / claude | 2026-12-15T15:58:56.862780+00:00 → 2026-12-15T16:00:25.195268+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1n0--gate-0/chat.md) |
-| <a id="member-1"></a>1 | 1n0--1 | active | opus / claude | 2026-12-15T16:01:14.135499+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1n0--1/prompt.md) | — |
+| <a id="member-1"></a>1 | 1n0--1 | completed | opus / claude | 2026-12-15T16:01:14.135499+00:00 → 2026-12-15T16:06:33.261562+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1n0--1/prompt.md) | — |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | dev | [`2cc6e73`](https://github.com/bbugyi200/dev/commit/2cc6e73c4c8abbf3b7ee4bf45621921d96b72367) | docs(readme): link the renamed bobs-org/sase-bob plugin repo | 2026-12-15 10:57:20 EST |
+| code | — | `2cc6e73` | docs(readme): link the renamed bobs-org/sase-bob plugin repo | 2026-12-15 10:57:20 EST |
