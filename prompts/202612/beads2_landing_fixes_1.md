@@ -1,9 +1,9 @@
 - **PLAN:**
   [202612/beads2_landing_fixes.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/beads2_landing_fixes.md)
 - **AGENTS:**
-  - [bbugyi200.athena.beads-2.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.land.md)
+  - [bbugyi200.athena.dev-2.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2.land.md)
 
-You are the land agent for epic bead beads-2: verify the epic is truly complete,
+You are the land agent for epic bead dev-2: verify the epic is truly complete,
 integrate it with changes that landed since it started, then close it out.
 
 Do not run `just check-full` unless this prompt or the user explicitly tells you to.
@@ -11,7 +11,7 @@ File-change verification is `just check`. A `just check` pass with a `just check
 failure is a test-infrastructure bug, not remaining epic work.
 
 1. Verify. Run
-   `sase bead read beads-2 -r "Need the epic scope, children, and linked plan file"`,
+   `sase bead read dev-2 -r "Need the epic scope, children, and linked plan file"`,
    review the epic bead's own notes, then run
    `sase bead read <child-id> -r "Need the child scope and notes"` on every child and
    review every child note. Confirm each note was addressed, and confirm the work
@@ -22,7 +22,7 @@ failure is a test-infrastructure bug, not remaining epic work.
 
 2. Integrate. Changes committed since this epic started could not integrate with this
    epic's feature while it was incomplete. Find them (e.g. `git log` since the first
-   commit mentioning beads-2, excluding the epic's own commits; in a PR workflow also
+   commit mentioning dev-2, excluding the epic's own commits; in a PR workflow also
    review commits on the base branch) and update anything that should now use what this
    epic added or that duplicates or conflicts with it. This integration is part of the
    epic's work.
@@ -32,14 +32,14 @@ failure is a test-infrastructure bug, not remaining epic work.
    use `/sase_new_task` with details identifying the proposing bead; it will corroborate
    a duplicate, attach a causally related active-epic issue, or create a sized task as
    appropriate. Record every outcome, including why any proposal was declined, in your
-   close note. Before closing, run `sase bead epic-symbols beads-2`. Every listed
+   close note. Before closing, run `sase bead epic-symbols dev-2`. Every listed
    `--epic-symbol` entry is keyed to this epic or one of its phases and goes stale the
    instant that bead closes. For each entry, either resolve the symbol (wire it up,
    privatize it, add a non-test pragma, or delete it per the Symvision epic-whitelist
    policy) or, only when a still-open later bead still needs the exemption, re-key the
    Justfile line to that open bead. Do not leave that judgment for the next agent.
    `sase bead close` refuses while any of these entries remain. Close the epic with
-   `sase bead close beads-2 --note "<what you verified in steps 1-2>"`. After closing,
+   `sase bead close dev-2 --note "<what you verified in steps 1-2>"`. After closing,
    run `just symvision` if available to confirm the whitelist is clean. Finally, set
    `status: done` in the frontmatter of the epic's plan file (the PLAN path shown by
    `sase bead read`). If the close is rejected because leftover `--epic-symbol` entries
@@ -64,10 +64,10 @@ before the host adopts the proposal. Before proposing the tale, finish the step-
 follow-up triage yourself: for each genuinely distinct follow-up that is not caused by
 the epic, use `/sase_new_task` with details identifying the proposing bead, and record
 every outcome, including why any proposal was declined, with
-`sase bead note beads-2 "..."`. The tale's final step must be this epic's closeout,
+`sase bead note dev-2 "..."`. The tale's final step must be this epic's closeout,
 written concretely so the coder needs no other context: resolve or re-key every
-`sase bead epic-symbols beads-2` entry, then close the epic with
-`sase bead close beads-2 --note "<verification>"`, run `just symvision`, and set
+`sase bead epic-symbols dev-2` entry, then close the epic with
+`sase bead close dev-2 --note "<verification>"`, run `just symvision`, and set
 `status: done` in the epic's plan file (the PLAN path shown by `sase bead read`); when
 the epic has a `parent_bead`, handle that parent as described in the final paragraph
 below, using the concrete parent ID. The step-3 rules still apply in the tale: never use
@@ -78,7 +78,7 @@ symvision pass, or plan-file status update as a child phase; the child epic's
 landing after the child lands.
 
 After the current epic closes, inspect the linked `parent_bead` from
-`sase bead read beads-2 -r "Need the parent link"`. If there is no parent bead, finish
+`sase bead read dev-2 -r "Need the parent link"`. If there is no parent bead, finish
 normally. If the parent is a phase bead, verify this child plan completed the work
 required by that phase, close only that parent phase normally with
 `sase bead close <parent-bead> --note "<what you verified>"`, and leave the containing

@@ -1,0 +1,32 @@
+# Session: dev-1.2
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-1](../users/bbugyi200/machines/athena/hoods/dev-1/README.md) / dev-1.2
+
+Owner: `bbugyi200.athena` · Hood: `dev-1` · Members: 3 · Bead: [dev-1.2](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-1/dev-1.2.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["dev-1.2--plan [active]"]
+  n1["dev-1.2--gate [completed]"]
+  n0 --> n1
+  n2["dev-1.2--code [active]"]
+  n0 --> n2
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-plan"></a>plan | dev-1.2--plan | active | opus / claude | 2026-12-15T18:05:23.078452+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-1.2--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-1.2--plan/chat.md) |
+| <a id="member-gate"></a>gate | dev-1.2--gate | completed | opus / claude | 2026-12-15T18:34:30.184000+00:00 → 2026-12-15T18:34:38.663983+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-1.2--gate/chat.md) |
+| <a id="member-code"></a>code | dev-1.2--code | active | opus / claude | 2026-12-15T18:35:57.280952+00:00 | 0 | — | — |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-1.1](bbugyi200.athena.dev-1.1.md) (session · 3) | dev-1 hood | completed 3 |
+| [dev-1.3](../agents/bbugyi200.athena.dev-1.3/README.md) | dev-1 hood | dismissed |
+| [dev-1.land](../agents/bbugyi200.athena.dev-1.land/README.md) | dev-1 hood | dismissed |
