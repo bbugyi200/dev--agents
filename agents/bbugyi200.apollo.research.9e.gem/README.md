@@ -44,8 +44,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9e.cld](../bbugyi200.apollo.research.9e.cld/README.md) | research.9e hood | completed |
 | [research.9e.final](../bbugyi200.apollo.research.9e.final/README.md) | research.9e hood | completed |
 | [research.9e.grk](../bbugyi200.apollo.research.9e.grk/README.md) | research.9e hood | completed |
-| [research.9e.image](../bbugyi200.apollo.research.9e.image/README.md) | research.9e hood | waiting |
-| [research.9e.linker](../bbugyi200.apollo.research.9e.linker/README.md) | research.9e hood | waiting |
+| [research.9e.image](../bbugyi200.apollo.research.9e.image/README.md) | research.9e hood | completed |
+| [research.9e.linker](../bbugyi200.apollo.research.9e.linker/README.md) | research.9e hood | completed |
 | [research.9e.mus](../bbugyi200.apollo.research.9e.mus/README.md) | research.9e hood | completed |
 | [research.80.cdx](../bbugyi200.apollo.research.80.cdx/README.md) | research hood | completed |
 | [research.80.cld](../bbugyi200.apollo.research.80.cld/README.md) | research hood | completed |
