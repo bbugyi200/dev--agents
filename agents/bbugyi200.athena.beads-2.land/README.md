@@ -31,4 +31,4 @@
 | [beads-2.6](../../sessions/bbugyi200.athena.beads-2.6.md) (session · 3) | beads-2 hood | completed 3 |
 | [beads-2.7](../bbugyi200.athena.beads-2.7/README.md) | beads-2 hood | waiting |
 | [beads-2.8](../bbugyi200.athena.beads-2.8/README.md) | beads-2 hood | waiting |
-| [beads-2.9](../bbugyi200.athena.beads-2.9/README.md) | beads-2 hood | waiting |
+| [beads-2.9](../bbugyi200.athena.beads-2.9/README.md) | beads-2 hood | completed |
