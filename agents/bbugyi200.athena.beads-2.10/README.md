@@ -37,4 +37,4 @@
 | [beads-2.7](../bbugyi200.athena.beads-2.7/README.md) | beads-2 hood | completed |
 | [beads-2.8](../bbugyi200.athena.beads-2.8/README.md) | beads-2 hood | completed |
 | [beads-2.9](../bbugyi200.athena.beads-2.9/README.md) | beads-2 hood | completed |
-| [beads-2.land](../../sessions/bbugyi200.athena.beads-2.land.md) (session · 3) | beads-2 hood | active 2, completed 1 |
+| [beads-2.land](../../sessions/bbugyi200.athena.beads-2.land.md) (session · 3) | beads-2 hood | completed 3 |

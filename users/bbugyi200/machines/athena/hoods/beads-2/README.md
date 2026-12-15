@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / beads-2
 
-**Global hood:** `bbugyi200.athena.beads-2` · **Runs:** 17 · **Sessions:** 3 · **States:** active 3, completed 14
+**Global hood:** `bbugyi200.athena.beads-2` · **Runs:** 17 · **Sessions:** 3 · **States:** active 1, completed 16
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -15,11 +15,11 @@
 | [beads-2.10--gate](../../../../../../sessions/bbugyi200.athena.beads-2.10.md#member-gate) | active | opus / claude | 2026-12-15T08:41:05.680930+00:00 | 0 | — |
 | [beads-2.6--plan](../../../../../../sessions/bbugyi200.athena.beads-2.6.md#member-plan) | completed | opus / claude | 2026-12-15T03:31:44.834295+00:00 → 2026-12-15T03:49:43.485185+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.6--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.6--plan/chat.md) |
 | [beads-2.3](../../../../../../agents/bbugyi200.athena.beads-2.3/README.md) | completed | opus / claude | 2026-12-15T05:26:26.445220+00:00 → 2026-12-15T06:12:45.446580+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.3/chat.md) |
-| [beads-2.land--plan](../../../../../../sessions/bbugyi200.athena.beads-2.land.md#member-plan) | active | opus / claude | 2026-12-15T14:02:51.174052+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.land--plan/chat.md) |
+| [beads-2.land--plan](../../../../../../sessions/bbugyi200.athena.beads-2.land.md#member-plan) | completed | opus / claude | 2026-12-15T14:02:51.174052+00:00 → 2026-12-15T15:35:52.347564+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.land--plan/chat.md) |
 | [beads-2.7](../../../../../../agents/bbugyi200.athena.beads-2.7/README.md) | completed | opus / claude | 2026-12-15T07:19:33.079709+00:00 → 2026-12-15T07:55:41.751363+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.7/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.7/chat.md) |
 | [beads-2.land--gate](../../../../../../sessions/bbugyi200.athena.beads-2.land.md#member-gate) | completed | opus / claude | 2026-12-15T14:23:34.976010+00:00 → 2026-12-15T14:23:40.881600+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.beads-2.land--gate/chat.md) |
 | [beads-2.9](../../../../../../agents/bbugyi200.athena.beads-2.9/README.md) | completed | opus / claude | 2026-12-15T05:06:06.978179+00:00 → 2026-12-15T05:45:21.622953+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.9/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.9/chat.md) |
 | [beads-2.6--1](../../../../../../sessions/bbugyi200.athena.beads-2.6.md#member-1) | completed | opus / claude | 2026-12-15T03:52:57.495829+00:00 → 2026-12-15T03:54:48.953705+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.6--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.6--1/chat.md) |
-| [beads-2.land--code](../../../../../../sessions/bbugyi200.athena.beads-2.land.md#member-code) | active | opus / claude | 2026-12-15T14:24:09.089589+00:00 | 0 | — |
+| [beads-2.land--code](../../../../../../sessions/bbugyi200.athena.beads-2.land.md#member-code) | completed | opus / claude | 2026-12-15T14:24:09.089589+00:00 → 2026-12-15T15:35:52.347564+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.beads-2.land--code/chat.md) |
 | [beads-2.8](../../../../../../agents/bbugyi200.athena.beads-2.8/README.md) | completed | opus / claude | 2026-12-15T07:56:07.726460+00:00 → 2026-12-15T08:16:54.858925+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.8/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.8/chat.md) |
 | [beads-2.4](../../../../../../agents/bbugyi200.athena.beads-2.4/README.md) | completed | opus / claude | 2026-12-15T03:29:42.938631+00:00 → 2026-12-15T05:05:38.762822+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.beads-2.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.beads-2.4/chat.md) |

@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** beads-2.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-beads_2_land__plan-261214_222318.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-beads_2_land__code-261214_222318.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/beads2_landing_fixes.md
 
 

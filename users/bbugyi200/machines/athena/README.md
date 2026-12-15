@@ -7,6 +7,6 @@
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
 | [1a4](hoods/1a4/README.md) | 3 | 1 | completed 3 |
-| [beads-2](hoods/beads-2/README.md) | 17 | 3 | active 3, completed 14 |
+| [beads-2](hoods/beads-2/README.md) | 17 | 3 | active 1, completed 16 |
 | [chop](hoods/chop/README.md) | 2 | 0 | completed 2 |
 | [research](hoods/research/README.md) | 34 | 1 | active 1, completed 15, dismissed 17, failed 1 |
