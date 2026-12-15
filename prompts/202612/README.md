@@ -3,6 +3,7 @@
 | Prompt | Title | Plan | Agent | Artifacts |
 | --- | --- | --- | --- | ---: |
 | [1n0.md](1n0.md) | %model:@medium #gh:gh_bbugyi200__dev [@plan:202612/sase_bob_repo_rename.md][1] | - | [bbugyi200.athena.1n0](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.1n0.md) | 1 |
+| [1n1.f1.f0.f0.md](1n1.f1.f0.f0.md) | gh:gh_bbugyi200__dev #fork:1n1.f1.f0 And if this fails? How will I know about that | - | [bbugyi200.athena.1n1.f1.f0.f0](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1n1.f1.f0.f0/README.md) | 0 |
 | [beads-2.6.md](beads-2.6.md) | fork:beads-2.6 %model:opus %effort:xhigh | - | [bbugyi200.athena.beads-2.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.6.md) | 0 |
 | [beads2_landing_fixes.md](beads2_landing_fixes.md) | You are the land agent for epic bead beads-2: verify the epic is truly complete, | [202612/beads2_landing_fixes.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/beads2_landing_fixes.md) | [bbugyi200.athena.beads-2.land--plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.land.md) | 0 |
 | [beads2_landing_fixes_1.md](beads2_landing_fixes_1.md) | You are the land agent for epic bead beads-2: verify the epic is truly complete, | [202612/beads2_landing_fixes.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/beads2_landing_fixes.md) | [bbugyi200.athena.beads-2.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.land.md) | 0 |
