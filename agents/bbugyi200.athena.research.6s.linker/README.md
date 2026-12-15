@@ -50,6 +50,6 @@
 | [research.6t.final](../bbugyi200.athena.research.6t.final/README.md) | research hood | completed |
 | [research.6t.grk](../bbugyi200.athena.research.6t.grk/README.md) | research hood | completed |
 | [research.6t.image](../bbugyi200.athena.research.6t.image/README.md) | research hood | completed |
-| [research.6t.linker](../bbugyi200.athena.research.6t.linker/README.md) | research hood | waiting |
+| [research.6t.linker](../bbugyi200.athena.research.6t.linker/README.md) | research hood | completed |
 | [research.6t.mus](../bbugyi200.athena.research.6t.mus/README.md) | research hood | completed |
 | [research.6t.plan](../bbugyi200.athena.research.6t.plan/README.md) | research hood | waiting |
