@@ -28,5 +28,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [beads-1.2](bbugyi200.athena.beads-1.2.md) (session · 3) | beads-1 hood | active 2, completed 1 |
-| [beads-1.3](../agents/bbugyi200.athena.beads-1.3/README.md) | beads-1 hood | waiting |
-| [beads-1.land](../agents/bbugyi200.athena.beads-1.land/README.md) | beads-1 hood | waiting |
+| [beads-1.3](../agents/bbugyi200.athena.beads-1.3/README.md) | beads-1 hood | dismissed |
+| [beads-1.land](../agents/bbugyi200.athena.beads-1.land/README.md) | beads-1 hood | dismissed |

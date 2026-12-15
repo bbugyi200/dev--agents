@@ -20,5 +20,5 @@
 | Agent | Relation | State |
 |---|---|---|
 | [beads-1.1](../../sessions/bbugyi200.athena.beads-1.1.md) (session · 3) | beads-1 hood | completed 3 |
-| [beads-1.3](../bbugyi200.athena.beads-1.3/README.md) | beads-1 hood | waiting |
-| [beads-1.land](../bbugyi200.athena.beads-1.land/README.md) | beads-1 hood | waiting |
+| [beads-1.3](../bbugyi200.athena.beads-1.3/README.md) | beads-1 hood | dismissed |
+| [beads-1.land](../bbugyi200.athena.beads-1.land/README.md) | beads-1 hood | dismissed |
