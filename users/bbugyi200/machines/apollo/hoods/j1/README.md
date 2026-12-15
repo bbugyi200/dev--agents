@@ -6,4 +6,4 @@
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [j1](../../../../../../agents/bbugyi200.apollo.j1/README.md) | completed | opus / claude | 2026-12-15T18:10:24.882966+00:00 → 2026-12-15T18:17:46.056519+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.j1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.j1/chat.md) |
+| [j1](../../../../../../agents/bbugyi200.apollo.j1/README.md) | completed | opus / claude | 2026-12-15T18:10:24.882966+00:00 → 2026-12-15T18:17:46.056519+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.j1/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.j1/prompt.md) |
