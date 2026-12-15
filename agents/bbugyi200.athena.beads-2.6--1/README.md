@@ -29,6 +29,6 @@
 | [beads-2.4](../bbugyi200.athena.beads-2.4/README.md) | beads-2 hood | completed |
 | [beads-2.5](../bbugyi200.athena.beads-2.5/README.md) | beads-2 hood | completed |
 | [beads-2.7](../bbugyi200.athena.beads-2.7/README.md) | beads-2 hood | completed |
-| [beads-2.8](../bbugyi200.athena.beads-2.8/README.md) | beads-2 hood | waiting |
+| [beads-2.8](../bbugyi200.athena.beads-2.8/README.md) | beads-2 hood | completed |
 | [beads-2.9](../bbugyi200.athena.beads-2.9/README.md) | beads-2 hood | completed |
 | [beads-2.land](../bbugyi200.athena.beads-2.land/README.md) | beads-2 hood | waiting |
