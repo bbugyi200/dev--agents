@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6t.final
 
-**Global name:** `bbugyi200.athena.research.6t.final` · **State:** waiting · **Source run:** `run-a69806bee1db9b71549d6cac204348f9`
+**Global name:** `bbugyi200.athena.research.6t.final` · **State:** completed · **Source run:** `run-a69806bee1db9b71549d6cac204348f9`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261214211404
+- Timing: 2026-12-15T02:43:24.656228+00:00 → 2026-12-15T02:59:10.453120+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_sase\_agent\_loop/bob\_sase\_agent\_loop\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261214211404/bob\_sase\_agent\_loop\_\_final-21bafa… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_sase_agent_loop/bob_sase_agent_loop__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261214211404/bob_sase_agent_loop__final-21bafae39046.md
+  ref: file:explicit:9faffabd6e6e523315c7b6f1
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/bob_sase_agent_loop/bob_sase_agent_loop__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
