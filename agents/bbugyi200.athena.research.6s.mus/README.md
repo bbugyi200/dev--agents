@@ -40,14 +40,14 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research.6s hood | active |
-| [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research.6s hood | active |
-| [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research.6s hood | active |
-| [research.6s.gem](../bbugyi200.athena.research.6s.gem/README.md) | research.6s hood | active |
-| [research.6s.grk](../bbugyi200.athena.research.6s.grk/README.md) | research.6s hood | active |
-| [research.6s.image](../bbugyi200.athena.research.6s.image/README.md) | research.6s hood | active |
-| [research.6s.linker](../bbugyi200.athena.research.6s.linker/README.md) | research.6s hood | active |
-| [research.6s.plan](../bbugyi200.athena.research.6s.plan/README.md) | research.6s hood | active |
+| [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research.6s hood | dismissed |
+| [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research.6s hood | dismissed |
+| [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research.6s hood | dismissed |
+| [research.6s.gem](../bbugyi200.athena.research.6s.gem/README.md) | research.6s hood | dismissed |
+| [research.6s.grk](../bbugyi200.athena.research.6s.grk/README.md) | research.6s hood | dismissed |
+| [research.6s.image](../bbugyi200.athena.research.6s.image/README.md) | research.6s hood | dismissed |
+| [research.6s.linker](../bbugyi200.athena.research.6s.linker/README.md) | research.6s hood | dismissed |
+| [research.6s.plan](../bbugyi200.athena.research.6s.plan/README.md) | research.6s hood | dismissed |
 | [research.60.cdx](../../sessions/bbugyi200.athena.research.60.cdx.md) (session · 2) | research hood | active 1, dismissed 1 |
 | [research.60.cld](../bbugyi200.athena.research.60.cld/README.md) | research hood | dismissed |
 | [research.60.final](../bbugyi200.athena.research.60.final/README.md) | research hood | dismissed |

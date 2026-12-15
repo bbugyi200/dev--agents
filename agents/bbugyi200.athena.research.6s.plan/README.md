@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6s.plan
 
-**Global name:** `bbugyi200.athena.research.6s.plan` · **State:** active · **Source run:** `run-9b175b7fd64d19470355b217d7801dc3`
+**Global name:** `bbugyi200.athena.research.6s.plan` · **State:** dismissed · **Source run:** `run-9b175b7fd64d19470355b217d7801dc3`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261214205215
+- Timing: 2026-12-14T20:52:15
 - Commits: 0
 
 ## Files
@@ -21,13 +21,13 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research.6s hood | active |
-| [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research.6s hood | active |
-| [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research.6s hood | active |
-| [research.6s.gem](../bbugyi200.athena.research.6s.gem/README.md) | research.6s hood | active |
-| [research.6s.grk](../bbugyi200.athena.research.6s.grk/README.md) | research.6s hood | active |
-| [research.6s.image](../bbugyi200.athena.research.6s.image/README.md) | research.6s hood | active |
-| [research.6s.linker](../bbugyi200.athena.research.6s.linker/README.md) | research.6s hood | active |
+| [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research.6s hood | dismissed |
+| [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research.6s hood | dismissed |
+| [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research.6s hood | dismissed |
+| [research.6s.gem](../bbugyi200.athena.research.6s.gem/README.md) | research.6s hood | dismissed |
+| [research.6s.grk](../bbugyi200.athena.research.6s.grk/README.md) | research.6s hood | dismissed |
+| [research.6s.image](../bbugyi200.athena.research.6s.image/README.md) | research.6s hood | dismissed |
+| [research.6s.linker](../bbugyi200.athena.research.6s.linker/README.md) | research.6s hood | dismissed |
 | [research.6s.mus](../bbugyi200.athena.research.6s.mus/README.md) | research.6s hood | failed |
 | [research.60.cdx](../../sessions/bbugyi200.athena.research.60.cdx.md) (session · 2) | research hood | active 1, dismissed 1 |
 | [research.60.cld](../bbugyi200.athena.research.60.cld/README.md) | research hood | dismissed |

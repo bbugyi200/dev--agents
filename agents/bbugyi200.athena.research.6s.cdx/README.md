@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6s.cdx
 
-**Global name:** `bbugyi200.athena.research.6s.cdx` · **State:** active · **Source run:** `run-3a6801ba7b60b00b58c2bb717ef1062b`
+**Global name:** `bbugyi200.athena.research.6s.cdx` · **State:** dismissed · **Source run:** `run-3a6801ba7b60b00b58c2bb717ef1062b`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-15T01:53:45.434493+00:00
+- Timing: 2026-12-14T20:53:45.434493
 - Commits: 0
 - Variables: [1](#variables)
 
@@ -45,14 +45,14 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research.6s hood | active |
-| [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research.6s hood | active |
-| [research.6s.gem](../bbugyi200.athena.research.6s.gem/README.md) | research.6s hood | active |
-| [research.6s.grk](../bbugyi200.athena.research.6s.grk/README.md) | research.6s hood | active |
-| [research.6s.image](../bbugyi200.athena.research.6s.image/README.md) | research.6s hood | active |
-| [research.6s.linker](../bbugyi200.athena.research.6s.linker/README.md) | research.6s hood | active |
+| [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research.6s hood | dismissed |
+| [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research.6s hood | dismissed |
+| [research.6s.gem](../bbugyi200.athena.research.6s.gem/README.md) | research.6s hood | dismissed |
+| [research.6s.grk](../bbugyi200.athena.research.6s.grk/README.md) | research.6s hood | dismissed |
+| [research.6s.image](../bbugyi200.athena.research.6s.image/README.md) | research.6s hood | dismissed |
+| [research.6s.linker](../bbugyi200.athena.research.6s.linker/README.md) | research.6s hood | dismissed |
 | [research.6s.mus](../bbugyi200.athena.research.6s.mus/README.md) | research.6s hood | failed |
-| [research.6s.plan](../bbugyi200.athena.research.6s.plan/README.md) | research.6s hood | active |
+| [research.6s.plan](../bbugyi200.athena.research.6s.plan/README.md) | research.6s hood | dismissed |
 | [research.60.cdx](../../sessions/bbugyi200.athena.research.60.cdx.md) (session · 2) | research hood | active 1, dismissed 1 |
 | [research.60.cld](../bbugyi200.athena.research.60.cld/README.md) | research hood | dismissed |
 | [research.60.final](../bbugyi200.athena.research.60.final/README.md) | research hood | dismissed |
