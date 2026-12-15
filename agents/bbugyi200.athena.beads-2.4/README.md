@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [beads-2](../../users/bbugyi200/machines/athena/hoods/beads-2/README.md) / beads-2.4
 
-**Global name:** `bbugyi200.athena.beads-2.4` · **State:** active · **Source run:** `run-f4816a40b6c4d6156cc2096d5d9f36d2`
+**Global name:** `bbugyi200.athena.beads-2.4` · **State:** completed · **Source run:** `run-f4816a40b6c4d6156cc2096d5d9f36d2`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** beads-2
 
@@ -12,12 +12,12 @@
 - Epic: [beads-2](https://github.com/bbugyi200/dev--beads/blob/main/pages/beads-2/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-15T03:29:42.938631+00:00
+- Timing: 2026-12-15T03:29:42.938631+00:00 → 2026-12-15T05:05:38.762822+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
