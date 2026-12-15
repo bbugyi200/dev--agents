@@ -28,22 +28,6 @@
 | [research.6t.image](../bbugyi200.athena.research.6t.image/README.md) | research.6t hood | completed |
 | [research.6t.linker](../bbugyi200.athena.research.6t.linker/README.md) | research.6t hood | completed |
 | [research.6t.mus](../bbugyi200.athena.research.6t.mus/README.md) | research.6t hood | completed |
-| [research.60.cdx](../../sessions/bbugyi200.athena.research.60.cdx.md) (session · 2) | research hood | active 1, dismissed 1 |
-| [research.60.cld](../bbugyi200.athena.research.60.cld/README.md) | research hood | dismissed |
-| [research.60.final](../bbugyi200.athena.research.60.final/README.md) | research hood | dismissed |
-| [research.60.gem](../bbugyi200.athena.research.60.gem/README.md) | research hood | dismissed |
-| [research.60.grk](../bbugyi200.athena.research.60.grk/README.md) | research hood | dismissed |
-| [research.60.image](../bbugyi200.athena.research.60.image/README.md) | research hood | dismissed |
-| [research.60.linker](../bbugyi200.athena.research.60.linker/README.md) | research hood | dismissed |
-| [research.60.mus](../bbugyi200.athena.research.60.mus/README.md) | research hood | dismissed |
-| [research.61.cdx](../bbugyi200.athena.research.61.cdx/README.md) | research hood | completed |
-| [research.61.cld](../bbugyi200.athena.research.61.cld/README.md) | research hood | completed |
-| [research.61.final](../bbugyi200.athena.research.61.final/README.md) | research hood | completed |
-| [research.61.gem](../bbugyi200.athena.research.61.gem/README.md) | research hood | completed |
-| [research.61.grk](../bbugyi200.athena.research.61.grk/README.md) | research hood | completed |
-| [research.61.image](../bbugyi200.athena.research.61.image/README.md) | research hood | completed |
-| [research.61.linker](../bbugyi200.athena.research.61.linker/README.md) | research hood | completed |
-| [research.61.mus](../bbugyi200.athena.research.61.mus/README.md) | research hood | completed |
 | [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research hood | dismissed |
 | [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research hood | dismissed |
 | [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research hood | dismissed |
