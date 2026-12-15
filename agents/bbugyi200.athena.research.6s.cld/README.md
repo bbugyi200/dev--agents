@@ -46,9 +46,9 @@
 | [research.61.linker](../bbugyi200.athena.research.61.linker/README.md) | research hood | completed |
 | [research.61.mus](../bbugyi200.athena.research.61.mus/README.md) | research hood | completed |
 | [research.6t.cdx](../bbugyi200.athena.research.6t.cdx/README.md) | research hood | completed |
-| [research.6t.cld](../bbugyi200.athena.research.6t.cld/README.md) | research hood | active |
+| [research.6t.cld](../bbugyi200.athena.research.6t.cld/README.md) | research hood | completed |
 | [research.6t.final](../bbugyi200.athena.research.6t.final/README.md) | research hood | waiting |
-| [research.6t.grk](../bbugyi200.athena.research.6t.grk/README.md) | research hood | active |
+| [research.6t.grk](../bbugyi200.athena.research.6t.grk/README.md) | research hood | completed |
 | [research.6t.image](../bbugyi200.athena.research.6t.image/README.md) | research hood | waiting |
 | [research.6t.linker](../bbugyi200.athena.research.6t.linker/README.md) | research hood | waiting |
 | [research.6t.mus](../bbugyi200.athena.research.6t.mus/README.md) | research hood | completed |

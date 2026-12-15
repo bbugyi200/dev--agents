@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6t.grk
 
-**Global name:** `bbugyi200.athena.research.6t.grk` · **State:** active · **Source run:** `run-aadf2c863e46bcf0670d52947ab8d915`
+**Global name:** `bbugyi200.athena.research.6t.grk` · **State:** completed · **Source run:** `run-aadf2c863e46bcf0670d52947ab8d915`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,19 +10,38 @@
 
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-15T02:16:52.471882+00:00
+- Timing: 2026-12-15T02:16:52.471882+00:00 → 2026-12-15T02:39:38.025701+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_sase\_identity\_first\_delegation\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261214211402/bob\_sase\_identity\_first\_delegation\_\_grk-… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_sase_identity_first_delegation__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261214211402/bob_sase_identity_first_delegation__grk-198db3161376.md
+  ref: file:explicit:8adc1ba9915969587f6cd23e
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_12/sase/repos/research/202612/bob_sase_identity_first_delegation__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [research.6t.cdx](../bbugyi200.athena.research.6t.cdx/README.md) | research.6t hood | completed |
-| [research.6t.cld](../bbugyi200.athena.research.6t.cld/README.md) | research.6t hood | active |
+| [research.6t.cld](../bbugyi200.athena.research.6t.cld/README.md) | research.6t hood | completed |
 | [research.6t.final](../bbugyi200.athena.research.6t.final/README.md) | research.6t hood | waiting |
 | [research.6t.image](../bbugyi200.athena.research.6t.image/README.md) | research.6t hood | waiting |
 | [research.6t.linker](../bbugyi200.athena.research.6t.linker/README.md) | research.6t hood | waiting |

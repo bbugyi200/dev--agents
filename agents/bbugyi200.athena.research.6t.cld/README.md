@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6t.cld
 
-**Global name:** `bbugyi200.athena.research.6t.cld` · **State:** active · **Source run:** `run-3c79ec9bf3f1b2250fc3535aca66e5c5`
+**Global name:** `bbugyi200.athena.research.6t.cld` · **State:** completed · **Source run:** `run-3c79ec9bf3f1b2250fc3535aca66e5c5`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-15T02:15:53.566949+00:00
+- Timing: 2026-12-15T02:15:53.566949+00:00 → 2026-12-15T02:42:20.733628+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_sase\_tag\_becomes\_the\_agent\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261214211401/bob\_sase\_tag\_becomes\_the\_agent\_\_cld-f05cb21c… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_sase_tag_becomes_the_agent__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261214211401/bob_sase_tag_becomes_the_agent__cld-f05cb21c879e.md
+  ref: file:explicit:24cd26d0f65048b5e58e8bb1
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/bob_sase_tag_becomes_the_agent__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.6t.cdx](../bbugyi200.athena.research.6t.cdx/README.md) | research.6t hood | completed |
 | [research.6t.final](../bbugyi200.athena.research.6t.final/README.md) | research.6t hood | waiting |
-| [research.6t.grk](../bbugyi200.athena.research.6t.grk/README.md) | research.6t hood | active |
+| [research.6t.grk](../bbugyi200.athena.research.6t.grk/README.md) | research.6t hood | completed |
 | [research.6t.image](../bbugyi200.athena.research.6t.image/README.md) | research.6t hood | waiting |
 | [research.6t.linker](../bbugyi200.athena.research.6t.linker/README.md) | research.6t hood | waiting |
 | [research.6t.mus](../bbugyi200.athena.research.6t.mus/README.md) | research.6t hood | completed |
