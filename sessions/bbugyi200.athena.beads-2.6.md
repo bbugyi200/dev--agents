@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [beads-2.1](../agents/bbugyi200.athena.beads-2.1/README.md) | beads-2 hood | completed |
 | [beads-2.10](../agents/bbugyi200.athena.beads-2.10/README.md) | beads-2 hood | waiting |
-| [beads-2.2](../agents/bbugyi200.athena.beads-2.2/README.md) | beads-2 hood | active |
+| [beads-2.2](../agents/bbugyi200.athena.beads-2.2/README.md) | beads-2 hood | completed |
 | [beads-2.3](../agents/bbugyi200.athena.beads-2.3/README.md) | beads-2 hood | waiting |
 | [beads-2.4](../agents/bbugyi200.athena.beads-2.4/README.md) | beads-2 hood | completed |
 | [beads-2.5](../agents/bbugyi200.athena.beads-2.5/README.md) | beads-2 hood | waiting |
