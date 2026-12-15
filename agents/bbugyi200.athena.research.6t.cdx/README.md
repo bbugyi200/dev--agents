@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6t.cdx
 
-**Global name:** `bbugyi200.athena.research.6t.cdx` · **State:** active · **Source run:** `run-d8c4815046b36cea916df65084834349`
+**Global name:** `bbugyi200.athena.research.6t.cdx` · **State:** completed · **Source run:** `run-d8c4815046b36cea916df65084834349`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-15T02:15:45.530600+00:00
+- Timing: 2026-12-15T02:15:45.530600+00:00 → 2026-12-15T02:28:24.194218+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_sase\_delegation\_as\_a\_reliable\_review\_loop\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261214211358/bob\_sase\_delegation\_as\_a\_reli… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_sase_delegation_as_a_reliable_review_loop__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261214211358/bob_sase_delegation_as_a_reliable_review_loop__cdx-67bcf453c06f.md
+  ref: file:explicit:582584c3db4fb5f6b22d7963
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/bob_sase_delegation_as_a_reliable_review_loop__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
