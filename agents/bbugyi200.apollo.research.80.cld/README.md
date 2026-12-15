@@ -49,7 +49,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9e.cdx](../bbugyi200.apollo.research.9e.cdx/README.md) | research hood | completed |
 | [research.9e.cld](../bbugyi200.apollo.research.9e.cld/README.md) | research hood | active |
 | [research.9e.final](../bbugyi200.apollo.research.9e.final/README.md) | research hood | waiting |
-| [research.9e.gem](../bbugyi200.apollo.research.9e.gem/README.md) | research hood | active |
+| [research.9e.gem](../bbugyi200.apollo.research.9e.gem/README.md) | research hood | completed |
 | [research.9e.grk](../bbugyi200.apollo.research.9e.grk/README.md) | research hood | completed |
 | [research.9e.image](../bbugyi200.apollo.research.9e.image/README.md) | research hood | waiting |
 | [research.9e.linker](../bbugyi200.apollo.research.9e.linker/README.md) | research hood | waiting |
