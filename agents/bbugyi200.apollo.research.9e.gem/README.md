@@ -12,19 +12,38 @@
 - Provider: agy
 - Timing: 2026-12-15T03:52:39.607590+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/post\_beads\_2\_epic\_roadmap\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261214225030/post\_beads\_2\_epic\_roadmap\_\_gem-7774d7e2192a.md, r… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/post_beads_2_epic_roadmap__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261214225030/post_beads_2_epic_roadmap__gem-7774d7e2192a.md
+  ref: file:explicit:acefa01bfe0df4c4e9e8de4d
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_14/sase/repos/research/202612/post_beads_2_epic_roadmap__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.9e.cdx](../bbugyi200.apollo.research.9e.cdx/README.md) | research.9e hood | active |
+| [research.9e.cdx](../bbugyi200.apollo.research.9e.cdx/README.md) | research.9e hood | completed |
 | [research.9e.cld](../bbugyi200.apollo.research.9e.cld/README.md) | research.9e hood | active |
 | [research.9e.final](../bbugyi200.apollo.research.9e.final/README.md) | research.9e hood | waiting |
-| [research.9e.grk](../bbugyi200.apollo.research.9e.grk/README.md) | research.9e hood | active |
+| [research.9e.grk](../bbugyi200.apollo.research.9e.grk/README.md) | research.9e hood | completed |
 | [research.9e.image](../bbugyi200.apollo.research.9e.image/README.md) | research.9e hood | waiting |
 | [research.9e.linker](../bbugyi200.apollo.research.9e.linker/README.md) | research.9e hood | waiting |
 | [research.9e.mus](../bbugyi200.apollo.research.9e.mus/README.md) | research.9e hood | completed |
