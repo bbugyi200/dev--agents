@@ -2,8 +2,8 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** dev · **Hoods:** 1 · **Runs:** 7
+**Project:** dev · **Hoods:** 1 · **Runs:** 15
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
-| [research](hoods/research/README.md) | 7 | 0 | completed 7 |
+| [research](hoods/research/README.md) | 15 | 0 | active 4, completed 8, waiting 3 |
