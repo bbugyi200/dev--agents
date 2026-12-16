@@ -27,4 +27,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [jb.f1.f0](../agents/bbugyi200.apollo.jb.f1.f0/README.md) | descendant | active |
+| [jb.f1.f0](bbugyi200.apollo.jb.f1.f0.md) (session · 3) | descendant | completed 3 |

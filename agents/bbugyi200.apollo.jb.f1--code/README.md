@@ -21,4 +21,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [jb.f1.f0](../bbugyi200.apollo.jb.f1.f0/README.md) | descendant | active |
+| [jb.f1.f0](../../sessions/bbugyi200.apollo.jb.f1.f0.md) (session · 3) | descendant | completed 3 |
