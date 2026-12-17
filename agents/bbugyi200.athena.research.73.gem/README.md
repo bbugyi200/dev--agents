@@ -1,0 +1,63 @@
+# Agent: research.73.gem
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.73.gem
+
+**Global name:** `bbugyi200.athena.research.73.gem` · **State:** completed · **Source run:** `run-49cb2ae42bb3333d6fe75ac29860663c`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
+
+## Summary
+
+- Model: gemini-4-neon-xhigh
+- Provider: agy
+- Timing: 2026-12-17T19:46:32.918392+00:00 → 2026-12-17T19:55:10.885833+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/paperclip\_value\_analysis\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261217144523/paperclip\_value\_analysis\_\_gem-08cdddd397a4.md, ref… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/paperclip_value_analysis__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261217144523/paperclip_value_analysis__gem-08cdddd397a4.md
+  ref: file:explicit:b2b4bf2191bfd273ede0f0d7
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/paperclip_value_analysis__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [research.73.cdx](../bbugyi200.athena.research.73.cdx/README.md) | research.73 hood | completed |
+| [research.73.final](../bbugyi200.athena.research.73.final/README.md) | research.73 hood | active |
+| [research.73.image](../bbugyi200.athena.research.73.image/README.md) | research.73 hood | waiting |
+| [research.73.linker](../bbugyi200.athena.research.73.linker/README.md) | research.73 hood | waiting |
+| [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research hood | dismissed |
+| [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research hood | dismissed |
+| [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research hood | dismissed |
+| [research.6s.gem](../bbugyi200.athena.research.6s.gem/README.md) | research hood | dismissed |
+| [research.6s.grk](../bbugyi200.athena.research.6s.grk/README.md) | research hood | dismissed |
+| [research.6s.image](../bbugyi200.athena.research.6s.image/README.md) | research hood | dismissed |
+| [research.6s.linker](../bbugyi200.athena.research.6s.linker/README.md) | research hood | dismissed |
+| [research.6s.mus](../bbugyi200.athena.research.6s.mus/README.md) | research hood | failed |
+| [research.6s.plan](../bbugyi200.athena.research.6s.plan/README.md) | research hood | dismissed |
+| [research.6t.cdx](../bbugyi200.athena.research.6t.cdx/README.md) | research hood | completed |
+| [research.6t.cld](../bbugyi200.athena.research.6t.cld/README.md) | research hood | completed |
+| [research.6t.final](../bbugyi200.athena.research.6t.final/README.md) | research hood | completed |
+| [research.6t.grk](../bbugyi200.athena.research.6t.grk/README.md) | research hood | completed |
+| [research.6t.image](../bbugyi200.athena.research.6t.image/README.md) | research hood | completed |
+| [research.6t.linker](../bbugyi200.athena.research.6t.linker/README.md) | research hood | completed |
+| [research.6t.mus](../bbugyi200.athena.research.6t.mus/README.md) | research hood | completed |
+| [research.6t.plan](../../sessions/bbugyi200.athena.research.6t.plan.md) (session · 3) | research hood | active 3 |
