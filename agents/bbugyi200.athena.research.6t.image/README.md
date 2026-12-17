@@ -75,5 +75,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.73.cdx](../bbugyi200.athena.research.73.cdx/README.md) | research hood | completed |
 | [research.73.final](../bbugyi200.athena.research.73.final/README.md) | research hood | completed |
 | [research.73.gem](../bbugyi200.athena.research.73.gem/README.md) | research hood | completed |
-| [research.73.image](../bbugyi200.athena.research.73.image/README.md) | research hood | waiting |
+| [research.73.image](../bbugyi200.athena.research.73.image/README.md) | research hood | completed |
 | [research.73.linker](../bbugyi200.athena.research.73.linker/README.md) | research hood | waiting |

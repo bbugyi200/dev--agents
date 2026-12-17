@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research
 
-**Global hood:** `bbugyi200.athena.research` · **Runs:** 24 · **Sessions:** 1 · **States:** active 3, completed 10, dismissed 8, failed 1, waiting 2
+**Global hood:** `bbugyi200.athena.research` · **Runs:** 24 · **Sessions:** 1 · **States:** active 3, completed 11, dismissed 8, failed 1, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -29,4 +29,4 @@
 | [research.6s.linker](../../../../../../agents/bbugyi200.athena.research.6s.linker/README.md) | dismissed | opus / claude | 2026-12-14T20:52:14 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.6s.linker/prompt.md) |
 | [research.6t.cdx](../../../../../../agents/bbugyi200.athena.research.6t.cdx/README.md) | completed | gpt-6-astra / codex | 2026-12-15T02:15:45.530600+00:00 → 2026-12-15T02:28:24.194218+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.6t.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.6t.cdx/chat.md) |
 | [research.6t.mus](../../../../../../agents/bbugyi200.athena.research.6t.mus/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-15T02:17:00.411444+00:00 → 2026-12-15T02:23:03.534086+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.6t.mus/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.6t.mus/chat.md) |
-| [research.73.image](../../../../../../agents/bbugyi200.athena.research.73.image/README.md) | waiting | gpt-6.3-astra / codex | 20261217144525 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.73.image/prompt.md) |
+| [research.73.image](../../../../../../agents/bbugyi200.athena.research.73.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-17T20:06:06.990803+00:00 → 2026-12-17T20:15:26.816054+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.73.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.73.image/chat.md) |
