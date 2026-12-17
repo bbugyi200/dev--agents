@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research
 
-**Global hood:** `bbugyi200.athena.research` · **Runs:** 24 · **Sessions:** 1 · **States:** active 4, completed 9, dismissed 8, failed 1, waiting 2
+**Global hood:** `bbugyi200.athena.research` · **Runs:** 24 · **Sessions:** 1 · **States:** active 3, completed 10, dismissed 8, failed 1, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [research.73.final](../../../../../../agents/bbugyi200.athena.research.73.final/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-17T19:56:26.942437+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.73.final/prompt.md) |
+| [research.73.final](../../../../../../agents/bbugyi200.athena.research.73.final/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-17T19:56:26.942437+00:00 → 2026-12-17T20:05:26.444764+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.73.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.73.final/chat.md) |
 | [research.6t.linker](../../../../../../agents/bbugyi200.athena.research.6t.linker/README.md) | completed | opus / claude | 2026-12-15T03:07:25.905743+00:00 → 2026-12-15T03:12:46.857886+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.6t.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.6t.linker/chat.md) |
 | [research.6s.cdx](../../../../../../agents/bbugyi200.athena.research.6s.cdx/README.md) | dismissed | gpt-6-astra / codex | 2026-12-14T20:53:45.434493 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.6s.cdx/prompt.md) |
 | [research.6t.cld](../../../../../../agents/bbugyi200.athena.research.6t.cld/README.md) | completed | opus / claude | 2026-12-15T02:15:53.566949+00:00 → 2026-12-15T02:42:20.733628+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.6t.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.6t.cld/chat.md) |
