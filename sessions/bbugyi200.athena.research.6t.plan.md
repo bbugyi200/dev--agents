@@ -47,4 +47,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.73.final](../agents/bbugyi200.athena.research.73.final/README.md) | research hood | completed |
 | [research.73.gem](../agents/bbugyi200.athena.research.73.gem/README.md) | research hood | completed |
 | [research.73.image](../agents/bbugyi200.athena.research.73.image/README.md) | research hood | completed |
-| [research.73.linker](../agents/bbugyi200.athena.research.73.linker/README.md) | research hood | waiting |
+| [research.73.linker](../agents/bbugyi200.athena.research.73.linker/README.md) | research hood | completed |
