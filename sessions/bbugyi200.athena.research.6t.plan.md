@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `research` · Members: 3
 
 ```mermaid
 flowchart TD
-  n0["research.6t.plan--mon [active]"]
-  n1["research.6t.plan--plan [active]"]
+  n0["research.6t.plan--mon [dismissed]"]
+  n1["research.6t.plan--plan [dismissed]"]
   n0 --> n1
-  n2["research.6t.plan--gate [active]"]
+  n2["research.6t.plan--gate [dismissed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | research.6t.plan--mon | active | opus / claude | 2026-12-15T03:20:54.308575+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | research.6t.plan--plan | active | opus / claude | 2026-12-15T02:59:49.523089+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.6t.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.6t.plan--plan/chat.md) |
-| <a id="member-gate"></a>gate | research.6t.plan--gate | active | opus / claude | 2026-12-15T03:20:48.255148+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.6t.plan--gate/chat.md) |
+| <a id="member-mon"></a>mon | research.6t.plan--mon | dismissed | opus / claude | 2026-12-14T22:20:54.308575 → 2026-12-14T22:26:05.612531 | 0 | — | — |
+| <a id="member-plan"></a>plan | research.6t.plan--plan | dismissed | opus / claude | 2026-12-14T21:59:49.523089 → 2026-12-14T22:17:42.645957 | 0 | [Prompt](../agents/bbugyi200.athena.research.6t.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.6t.plan--plan/chat.md) |
+| <a id="member-gate"></a>gate | research.6t.plan--gate | dismissed | opus / claude | 2026-12-14T22:20:48.255148 → 2026-12-14T22:20:51 | 0 | — | [Chat](../agents/bbugyi200.athena.research.6t.plan--gate/chat.md) |
 
 ## Neighbors
 

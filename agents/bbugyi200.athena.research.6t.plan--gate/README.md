@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / [research.6t.plan](../../sessions/bbugyi200.athena.research.6t.plan.md) / research.6t.plan--gate
 
-**Global name:** `bbugyi200.athena.research.6t.plan--gate` · **State:** active · **Source run:** `run-6bc8738be07e1eb43bd5a942c3f39f38`
+**Global name:** `bbugyi200.athena.research.6t.plan--gate` · **State:** dismissed · **Source run:** `run-6bc8738be07e1eb43bd5a942c3f39f38`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-15T03:20:48.255148+00:00
+- Timing: 2026-12-14T22:20:48.255148 → 2026-12-14T22:20:51
 - Commits: 0
 
 ## Files
