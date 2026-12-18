@@ -25,7 +25,7 @@
 |---|---|---|
 | [dev-q.4.1.1](../bbugyi200.athena.dev-q.4.1.1/README.md) | descendant | completed |
 | [dev-q.4.1.2](../bbugyi200.athena.dev-q.4.1.2/README.md) | descendant | completed |
-| [dev-q.4.1.3](../bbugyi200.athena.dev-q.4.1.3/README.md) | descendant | waiting |
+| [dev-q.4.1.3](../bbugyi200.athena.dev-q.4.1.3/README.md) | descendant | completed |
 | [dev-q.4.1.4](../bbugyi200.athena.dev-q.4.1.4/README.md) | descendant | waiting |
 | [dev-q.4.1.5](../bbugyi200.athena.dev-q.4.1.5/README.md) | descendant | waiting |
 | [dev-q.4.1.land](../bbugyi200.athena.dev-q.4.1.land/README.md) | descendant | waiting |
