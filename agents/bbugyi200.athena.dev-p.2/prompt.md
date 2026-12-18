@@ -1,0 +1,7 @@
+%auto
+#gh:gh_bbugyi200__dev
+%id(2, clan=dev-p, bead=dev-p.2)
+%model:@medium
+%w(dev-p.1, for_epic=false)
+%w(bead=dev-p.1)
+#bd/work_phase_bead:dev-p.2

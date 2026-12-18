@@ -1,0 +1,1 @@
+%model:codex/gpt-6.3-astra@xhigh #gh:gh_bbugyi200__dev %id(esc_b563cf88, session=dev-p.1, bead=dev-p.1) #fork(dev-p.1, target=turn) Continue stranded phase `dev-p.1`: `dev-p.1` ended with cause `unclosed`. Re-read `sase bead read dev-p.1` (notes included), finish the phase, and close it with `sase bead close`. If it must stay open, arm a monitor or gate before ending.
