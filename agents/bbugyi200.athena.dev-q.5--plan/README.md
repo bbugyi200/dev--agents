@@ -26,7 +26,7 @@
 | [dev-q.5.1.1](../bbugyi200.athena.dev-q.5.1.1/README.md) | descendant | completed |
 | [dev-q.5.1.2](../bbugyi200.athena.dev-q.5.1.2/README.md) | descendant | completed |
 | [dev-q.5.1.3](../bbugyi200.athena.dev-q.5.1.3/README.md) | descendant | completed |
-| [dev-q.5.1.land](../bbugyi200.athena.dev-q.5.1.land/README.md) | descendant | waiting |
+| [dev-q.5.1.land](../../sessions/bbugyi200.athena.dev-q.5.1.land.md) (session · 3) | descendant | active 2, completed 1 |
 | [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.3](../../sessions/bbugyi200.athena.dev-q.3.md) (session · 3) | dev-q hood | active 1, completed 2 |
