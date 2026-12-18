@@ -1,0 +1,38 @@
+# Session: dev-q.4
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-q](../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / dev-q.4
+
+Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 3 · Bead: [dev-q.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.4.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["dev-q.4--mon [active]"]
+  n1["dev-q.4--gate [completed]"]
+  n0 --> n1
+  n2["dev-q.4--plan [active]"]
+  n0 --> n2
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | dev-q.4--mon | active | gemini-4-neon-xhigh / agy | 2026-12-18T16:29:20.909256+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | dev-q.4--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-18T16:29:14.863547+00:00 → 2026-12-18T16:29:22.337730+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.4--gate/chat.md) |
+| <a id="member-plan"></a>plan | dev-q.4--plan | active | gemini-4-neon-xhigh / agy | 2026-12-18T16:16:00.127466+00:00 → 2026-12-18T16:29:27.233238+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.4--plan/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-q.1](bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
+| [dev-q.2](../agents/bbugyi200.athena.dev-q.2/README.md) | dev-q hood | waiting |
+| [dev-q.3](../agents/bbugyi200.athena.dev-q.3/README.md) | dev-q hood | waiting |
+| [dev-q.5](bbugyi200.athena.dev-q.5.md) (session · 2) | dev-q hood | active 2 |
+| [dev-q.6](../agents/bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
+| [dev-q.7](../agents/bbugyi200.athena.dev-q.7/README.md) | dev-q hood | waiting |
+| [dev-q.8](../agents/bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
+| [dev-q.9](../agents/bbugyi200.athena.dev-q.9/README.md) | dev-q hood | waiting |
+| [dev-q.land](../agents/bbugyi200.athena.dev-q.land/README.md) | dev-q hood | waiting |

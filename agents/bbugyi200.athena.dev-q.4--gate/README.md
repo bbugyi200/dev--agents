@@ -1,0 +1,34 @@
+# Agent: dev-q.4--gate
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-q](../../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / [dev-q.4](../../sessions/bbugyi200.athena.dev-q.4.md) / dev-q.4--gate
+
+**Global name:** `bbugyi200.athena.dev-q.4--gate` · **State:** completed · **Source run:** `run-6799272f8469b745d664a69c9f1f4cee`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-q
+
+## Summary
+
+- Bead: [dev-q.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.4.md)
+- Epic: [dev-q](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/README.md)
+- Model: gemini-4-neon-xhigh
+- Provider: agy
+- Timing: 2026-12-18T16:29:14.863547+00:00 → 2026-12-18T16:29:22.337730+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
+| [dev-q.2](../bbugyi200.athena.dev-q.2/README.md) | dev-q hood | waiting |
+| [dev-q.3](../bbugyi200.athena.dev-q.3/README.md) | dev-q hood | waiting |
+| [dev-q.5](../../sessions/bbugyi200.athena.dev-q.5.md) (session · 2) | dev-q hood | active 2 |
+| [dev-q.6](../bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
+| [dev-q.7](../bbugyi200.athena.dev-q.7/README.md) | dev-q hood | waiting |
+| [dev-q.8](../bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
+| [dev-q.9](../bbugyi200.athena.dev-q.9/README.md) | dev-q hood | waiting |
+| [dev-q.land](../bbugyi200.athena.dev-q.land/README.md) | dev-q hood | waiting |
