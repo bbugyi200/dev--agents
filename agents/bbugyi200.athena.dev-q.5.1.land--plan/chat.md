@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** dev-q.5.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_q_5_1_land__plan-261218_113811.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_q_5_1_land__code-261218_113811.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/snipstop_numeric_repeats_land.md
 
 

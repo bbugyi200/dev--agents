@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-q](../../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / [dev-q.5.1.land](../../sessions/bbugyi200.athena.dev-q.5.1.land.md) / dev-q.5.1.land--code
 
-**Global name:** `bbugyi200.athena.dev-q.5.1.land--code` · **State:** active · **Source run:** `run-b1a38827fdabc24836934296e383aedd`
+**Global name:** `bbugyi200.athena.dev-q.5.1.land--code` · **State:** completed · **Source run:** `run-b1a38827fdabc24836934296e383aedd`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-q
 
@@ -11,8 +11,32 @@
 - Bead: [dev-q.5.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.5.1.md)
 - Model: gemini-4-hydrogen-xhigh
 - Provider: agy
-- Timing: 2026-12-18T18:09:56.597349+00:00
+- Timing: 2026-12-18T18:09:56.597349+00:00 → 2026-12-18T18:27:43.259315+00:00
 - Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{bead: dev-q.5.1, kind: file, label: Neovim LuaSnip cutover and 5-shim cleanup chezmoi patch, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261218130857/neovim\_luasnip\_cutover-95afa09… |
+
+#### artifacts
+
+```yaml
+- bead: dev-q.5.1
+  kind: file
+  label: Neovim LuaSnip cutover and 5-shim cleanup chezmoi patch
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261218130857/neovim_luasnip_cutover-95afa096be82.patch
+  ref: file:explicit:d14b6ea794ba2ce8bdaa8e55
+  source_path: /tmp/snipstop_land.6yQm93/neovim_luasnip_cutover.patch
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
