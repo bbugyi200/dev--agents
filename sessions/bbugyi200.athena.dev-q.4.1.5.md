@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-q](../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / dev-q.4.1.5
 
-Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 2 · Bead: [dev-q.4.1.5](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.4.1.5.md)
+Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 4 · Bead: [dev-q.4.1.5](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.4.1.5.md)
 
 ## Lineage
 
@@ -11,14 +11,20 @@ flowchart TD
   n0["dev-q.4.1.5--mon [failed]"]
   n1["dev-q.4.1.5--plan [completed]"]
   n0 --> n1
+  n2["dev-q.4.1.5--1 [completed]"]
+  n0 --> n2
+  n3["dev-q.4.1.5--mon-0 [active]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | dev-q.4.1.5--mon | failed | grok-4.6 / grok | 2026-12-18T20:27:13.789749+00:00 → 2026-12-18T21:15:38.940437+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-q.4.1.5--mon | failed | grok-4.6 / grok | 2026-12-18T20:27:13.789749+00:00 → 2026-12-18T21:15:38.940437+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.4.1.5--mon/chat.md) |
 | <a id="member-plan"></a>plan | dev-q.4.1.5--plan | completed | grok-4.6 / grok | 2026-12-18T19:55:39.770729+00:00 → 2026-12-18T20:29:23.160221+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.4.1.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.4.1.5--plan/chat.md) |
+| <a id="member-1"></a>1 | dev-q.4.1.5--1 | completed | grok-4.6 / grok | 2026-12-18T21:18:27.909339+00:00 → 2026-12-18T21:45:28.464121+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.4.1.5--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.4.1.5--1/chat.md) |
+| <a id="member-mon-0"></a>mon-0 | dev-q.4.1.5--mon-0 | active | grok-4.6 / grok | 2026-12-18T21:39:15.026544+00:00 | 0 | — | — |
 
 ## Neighbors
 

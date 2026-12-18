@@ -45,7 +45,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-q.4.1.2](../agents/bbugyi200.athena.dev-q.4.1.2/README.md) | dev-q hood | completed |
 | [dev-q.4.1.3](../agents/bbugyi200.athena.dev-q.4.1.3/README.md) | dev-q hood | completed |
 | [dev-q.4.1.4](../agents/bbugyi200.athena.dev-q.4.1.4/README.md) | dev-q hood | completed |
-| [dev-q.4.1.5](bbugyi200.athena.dev-q.4.1.5.md) (session · 2) | dev-q hood | completed 1, failed 1 |
+| [dev-q.4.1.5](bbugyi200.athena.dev-q.4.1.5.md) (session · 4) | dev-q hood | active 1, completed 2, failed 1 |
 | [dev-q.4.1.land](../agents/bbugyi200.athena.dev-q.4.1.land/README.md) | dev-q hood | waiting |
 | [dev-q.6](../agents/bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
 | [dev-q.7](../agents/bbugyi200.athena.dev-q.7/README.md) | dev-q hood | waiting |
