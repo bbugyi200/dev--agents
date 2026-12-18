@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-q](../../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / [dev-q.3](../../sessions/bbugyi200.athena.dev-q.3.md) / dev-q.3--mon
 
-**Global name:** `bbugyi200.athena.dev-q.3--mon` · **State:** active · **Source run:** `run-ceae967de0b58924b33044467c568f37`
+**Global name:** `bbugyi200.athena.dev-q.3--mon` · **State:** completed · **Source run:** `run-ceae967de0b58924b33044467c568f37`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-q
 
@@ -12,15 +12,25 @@
 - Epic: [dev-q](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/README.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-18T16:35:12.319592+00:00
+- Timing: 2026-12-18T16:35:12.319592+00:00 → 2026-12-18T16:42:27.231723+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-q.3.1.1](../bbugyi200.athena.dev-q.3.1.1/README.md) | descendant | active |
+| [dev-q.3.1.2](../bbugyi200.athena.dev-q.3.1.2/README.md) | descendant | waiting |
+| [dev-q.3.1.3](../bbugyi200.athena.dev-q.3.1.3/README.md) | descendant | waiting |
+| [dev-q.3.1.4](../bbugyi200.athena.dev-q.3.1.4/README.md) | descendant | waiting |
+| [dev-q.3.1.5](../bbugyi200.athena.dev-q.3.1.5/README.md) | descendant | waiting |
+| [dev-q.3.1.land](../bbugyi200.athena.dev-q.3.1.land/README.md) | descendant | waiting |
 | [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
-| [dev-q.2](../bbugyi200.athena.dev-q.2/README.md) | dev-q hood | waiting |
+| [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 2, waiting 1 |
 | [dev-q.4](../../sessions/bbugyi200.athena.dev-q.4.md) (session · 3) | dev-q hood | active 1, completed 2 |
 | [dev-q.4.1.1](../bbugyi200.athena.dev-q.4.1.1/README.md) | dev-q hood | active |
 | [dev-q.4.1.2](../bbugyi200.athena.dev-q.4.1.2/README.md) | dev-q hood | waiting |
@@ -28,7 +38,11 @@
 | [dev-q.4.1.4](../bbugyi200.athena.dev-q.4.1.4/README.md) | dev-q hood | waiting |
 | [dev-q.4.1.5](../bbugyi200.athena.dev-q.4.1.5/README.md) | dev-q hood | waiting |
 | [dev-q.4.1.land](../bbugyi200.athena.dev-q.4.1.land/README.md) | dev-q hood | waiting |
-| [dev-q.5](../../sessions/bbugyi200.athena.dev-q.5.md) (session · 3) | dev-q hood | active 2, completed 1 |
+| [dev-q.5](../../sessions/bbugyi200.athena.dev-q.5.md) (session · 3) | dev-q hood | active 1, completed 2 |
+| [dev-q.5.1.1](../bbugyi200.athena.dev-q.5.1.1/README.md) | dev-q hood | completed |
+| [dev-q.5.1.2](../bbugyi200.athena.dev-q.5.1.2/README.md) | dev-q hood | waiting |
+| [dev-q.5.1.3](../bbugyi200.athena.dev-q.5.1.3/README.md) | dev-q hood | waiting |
+| [dev-q.5.1.land](../bbugyi200.athena.dev-q.5.1.land/README.md) | dev-q hood | waiting |
 | [dev-q.6](../bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
 | [dev-q.7](../bbugyi200.athena.dev-q.7/README.md) | dev-q hood | waiting |
 | [dev-q.8](../bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
