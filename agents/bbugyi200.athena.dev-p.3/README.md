@@ -26,5 +26,5 @@
 | [dev-p.1](../../sessions/bbugyi200.athena.dev-p.1.md) (session · 4) | dev-p hood | active 1, completed 3 |
 | [dev-p.2](../bbugyi200.athena.dev-p.2/README.md) | dev-p hood | completed |
 | [dev-p.4](../bbugyi200.athena.dev-p.4/README.md) | dev-p hood | completed |
-| [dev-p.5](../bbugyi200.athena.dev-p.5/README.md) | dev-p hood | waiting |
+| [dev-p.5](../bbugyi200.athena.dev-p.5/README.md) | dev-p hood | completed |
 | [dev-p.land](../bbugyi200.athena.dev-p.land/README.md) | dev-p hood | waiting |
