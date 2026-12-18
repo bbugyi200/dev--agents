@@ -42,7 +42,7 @@
 | [dev-q.5](../../sessions/bbugyi200.athena.dev-q.5.md) (session · 3) | dev-q hood | active 1, completed 2 |
 | [dev-q.5.1.1](../bbugyi200.athena.dev-q.5.1.1/README.md) | dev-q hood | completed |
 | [dev-q.5.1.2](../bbugyi200.athena.dev-q.5.1.2/README.md) | dev-q hood | completed |
-| [dev-q.5.1.3](../bbugyi200.athena.dev-q.5.1.3/README.md) | dev-q hood | waiting |
+| [dev-q.5.1.3](../bbugyi200.athena.dev-q.5.1.3/README.md) | dev-q hood | completed |
 | [dev-q.5.1.land](../bbugyi200.athena.dev-q.5.1.land/README.md) | dev-q hood | waiting |
 | [dev-q.6](../bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
 | [dev-q.8](../bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
