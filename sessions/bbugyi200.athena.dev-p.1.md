@@ -54,6 +54,6 @@ Values are truncated for display; see each member's agent meta.json for the full
 |---|---|---|
 | [dev-p.2](../agents/bbugyi200.athena.dev-p.2/README.md) | dev-p hood | completed |
 | [dev-p.3](../agents/bbugyi200.athena.dev-p.3/README.md) | dev-p hood | completed |
-| [dev-p.4](../agents/bbugyi200.athena.dev-p.4/README.md) | dev-p hood | waiting |
+| [dev-p.4](../agents/bbugyi200.athena.dev-p.4/README.md) | dev-p hood | completed |
 | [dev-p.5](../agents/bbugyi200.athena.dev-p.5/README.md) | dev-p hood | waiting |
 | [dev-p.land](../agents/bbugyi200.athena.dev-p.land/README.md) | dev-p hood | waiting |
