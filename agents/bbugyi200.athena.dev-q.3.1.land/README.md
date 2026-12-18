@@ -29,7 +29,7 @@
 | [dev-q.3.1.4](../bbugyi200.athena.dev-q.3.1.4/README.md) | dev-q.3.1 hood | waiting |
 | [dev-q.3.1.5](../bbugyi200.athena.dev-q.3.1.5/README.md) | dev-q.3.1 hood | waiting |
 | [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
-| [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 2, waiting 1 |
+| [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.4](../../sessions/bbugyi200.athena.dev-q.4.md) (session · 3) | dev-q hood | active 1, completed 2 |
 | [dev-q.4.1.1](../bbugyi200.athena.dev-q.4.1.1/README.md) | dev-q hood | completed |
 | [dev-q.4.1.2](../bbugyi200.athena.dev-q.4.1.2/README.md) | dev-q hood | waiting |

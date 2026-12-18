@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 2, waiting 1 |
+| [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.3](../../sessions/bbugyi200.athena.dev-q.3.md) (session · 3) | dev-q hood | active 1, completed 2 |
 | [dev-q.3.1.1](../bbugyi200.athena.dev-q.3.1.1/README.md) | dev-q hood | active |
 | [dev-q.3.1.2](../bbugyi200.athena.dev-q.3.1.2/README.md) | dev-q hood | waiting |
