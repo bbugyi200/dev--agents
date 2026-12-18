@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-q
 
-**Global hood:** `bbugyi200.athena.dev-q` · **Runs:** 38 · **Sessions:** 6 · **States:** active 3, completed 23, waiting 12
+**Global hood:** `bbugyi200.athena.dev-q` · **Runs:** 40 · **Sessions:** 7 · **States:** active 4, completed 24, failed 1, waiting 11
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -35,7 +35,8 @@
 | [dev-q.5.1.land--code](../../../../../../sessions/bbugyi200.athena.dev-q.5.1.land.md#member-code) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-18T18:09:56.597349+00:00 → 2026-12-18T18:27:43.259315+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-q.5.1.land--code/chat.md) |
 | [dev-q.5.1.3](../../../../../../agents/bbugyi200.athena.dev-q.5.1.3/README.md) | completed | gpt-6-luna / codex | 20261218113810 → 2026-12-18T17:51:04.833760+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.5.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-q.5.1.3/chat.md) |
 | [dev-q.3.1.5](../../../../../../agents/bbugyi200.athena.dev-q.3.1.5/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261218114053 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.3.1.5/prompt.md) |
-| [dev-q.3.1.2](../../../../../../agents/bbugyi200.athena.dev-q.3.1.2/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261218114050 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.3.1.2/prompt.md) |
+| [dev-q.3.1.2--1](../../../../../../sessions/bbugyi200.athena.dev-q.3.1.2.md#member-1) | active | muse-spark-1.3-contributor / muse | 2026-12-18T19:51:03.834155+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.3.1.2--1/prompt.md) |
+| [dev-q.3.1.2--plan](../../../../../../sessions/bbugyi200.athena.dev-q.3.1.2.md#member-plan) | completed | muse-spark-1.3-contributor / muse | 2026-12-18T18:05:24.092264+00:00 → 2026-12-18T19:48:49.723517+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.3.1.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-q.3.1.2--plan/chat.md) |
 | [dev-q.3--mon](../../../../../../sessions/bbugyi200.athena.dev-q.3.md#member-mon) | completed | gemini-4-neon-xhigh / agy | 2026-12-18T16:35:12.319592+00:00 → 2026-12-18T16:42:27.231723+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-q.3--mon/chat.md) |
 | [dev-q.1--1](../../../../../../sessions/bbugyi200.athena.dev-q.1.md#member-1) | completed | gpt-6-luna / codex | 2026-12-18T15:37:18.358792+00:00 → 2026-12-18T15:57:01.318883+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-q.1--1/chat.md) |
 | [dev-q.8](../../../../../../agents/bbugyi200.athena.dev-q.8/README.md) | waiting | gpt-6-luna / codex | 20261218101723 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.8/prompt.md) |
@@ -43,4 +44,5 @@
 | [dev-q.5.1.land--gate](../../../../../../sessions/bbugyi200.athena.dev-q.5.1.land.md#member-gate) | completed | gpt-6.3-astra / codex | 2026-12-18T18:08:47.146216+00:00 → 2026-12-18T18:08:54.208286+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-q.5.1.land--gate/chat.md) |
 | [dev-q.5.1.1](../../../../../../agents/bbugyi200.athena.dev-q.5.1.1/README.md) | completed | grok-4.6 / grok | 2026-12-18T16:43:25.147311+00:00 → 2026-12-18T16:51:08.978055+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.5.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-q.5.1.1/chat.md) |
 | [dev-q.4--plan](../../../../../../sessions/bbugyi200.athena.dev-q.4.md#member-plan) | active | gemini-4-neon-xhigh / agy | 2026-12-18T16:16:00.127466+00:00 → 2026-12-18T16:29:27.233238+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-q.4--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-q.4--plan/chat.md) |
+| [dev-q.3.1.2--mon](../../../../../../sessions/bbugyi200.athena.dev-q.3.1.2.md#member-mon) | failed | muse-spark-1.3-contributor / muse | 2026-12-18T19:20:21.831835+00:00 → 2026-12-18T19:51:03.959182+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-q.3.1.2--mon/chat.md) |
 | [dev-q.5--gate](../../../../../../sessions/bbugyi200.athena.dev-q.5.md#member-gate) | completed | gemini-4-neon-xhigh / agy | 2026-12-18T16:31:38.004977+00:00 → 2026-12-18T16:33:47.131306+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-q.5--gate/chat.md) |
