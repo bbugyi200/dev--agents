@@ -78,7 +78,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.6t.mus](../bbugyi200.athena.research.6t.mus/README.md) | research hood | completed |
 | [research.6t.plan](../../sessions/bbugyi200.athena.research.6t.plan.md) (session · 3) | research hood | dismissed 3 |
 | [research.75.cdx](../bbugyi200.athena.research.75.cdx/README.md) | research hood | completed |
-| [research.75.final](../bbugyi200.athena.research.75.final/README.md) | research hood | active |
+| [research.75.final](../bbugyi200.athena.research.75.final/README.md) | research hood | completed |
 | [research.75.gem](../bbugyi200.athena.research.75.gem/README.md) | research hood | completed |
 | [research.75.grk](../bbugyi200.athena.research.75.grk/README.md) | research hood | completed |
 | [research.75.image](../bbugyi200.athena.research.75.image/README.md) | research hood | waiting |
