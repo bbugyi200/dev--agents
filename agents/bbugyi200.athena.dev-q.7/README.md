@@ -1,0 +1,34 @@
+# Agent: dev-q.7
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-q](../../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / dev-q.7
+
+**Global name:** `bbugyi200.athena.dev-q.7` · **State:** waiting · **Source run:** `run-dd5750d59cb6b004b467ca71d1d2d8d9`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-q
+
+## Summary
+
+- Bead: [dev-q.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.7.md)
+- Epic: [dev-q](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/README.md)
+- Model: grok-4.6
+- Provider: grok
+- Timing: 20261218101722
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
+| [dev-q.2](../bbugyi200.athena.dev-q.2/README.md) | dev-q hood | waiting |
+| [dev-q.3](../bbugyi200.athena.dev-q.3/README.md) | dev-q hood | waiting |
+| [dev-q.4](../bbugyi200.athena.dev-q.4/README.md) | dev-q hood | waiting |
+| [dev-q.5](../bbugyi200.athena.dev-q.5/README.md) | dev-q hood | waiting |
+| [dev-q.6](../bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
+| [dev-q.8](../bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
+| [dev-q.9](../bbugyi200.athena.dev-q.9/README.md) | dev-q hood | waiting |
+| [dev-q.land](../bbugyi200.athena.dev-q.land/README.md) | dev-q hood | waiting |

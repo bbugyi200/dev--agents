@@ -1,0 +1,34 @@
+# Agent: dev-q.9
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-q](../../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / dev-q.9
+
+**Global name:** `bbugyi200.athena.dev-q.9` · **State:** waiting · **Source run:** `run-8784dac05046b49fde0f6e9a439a2650`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-q
+
+## Summary
+
+- Bead: [dev-q.9](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.9.md)
+- Epic: [dev-q](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/README.md)
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 20261218101724
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
+| [dev-q.2](../bbugyi200.athena.dev-q.2/README.md) | dev-q hood | waiting |
+| [dev-q.3](../bbugyi200.athena.dev-q.3/README.md) | dev-q hood | waiting |
+| [dev-q.4](../bbugyi200.athena.dev-q.4/README.md) | dev-q hood | waiting |
+| [dev-q.5](../bbugyi200.athena.dev-q.5/README.md) | dev-q hood | waiting |
+| [dev-q.6](../bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
+| [dev-q.7](../bbugyi200.athena.dev-q.7/README.md) | dev-q hood | waiting |
+| [dev-q.8](../bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
+| [dev-q.land](../bbugyi200.athena.dev-q.land/README.md) | dev-q hood | waiting |
