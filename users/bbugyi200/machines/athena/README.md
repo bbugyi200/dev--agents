@@ -13,5 +13,5 @@
 | [dev-1](hoods/dev-1/README.md) | 8 | 2 | active 2, completed 4, dismissed 2 |
 | [dev-2](hoods/dev-2/README.md) | 17 | 3 | active 1, completed 16 |
 | [dev-p](hoods/dev-p/README.md) | 11 | 2 | active 1, completed 10 |
-| [dev-q](hoods/dev-q/README.md) | 36 | 5 | active 4, completed 16, waiting 16 |
+| [dev-q](hoods/dev-q/README.md) | 36 | 5 | active 3, completed 18, waiting 15 |
 | [research](hoods/research/README.md) | 42 | 3 | completed 30, dismissed 11, failed 1 |
