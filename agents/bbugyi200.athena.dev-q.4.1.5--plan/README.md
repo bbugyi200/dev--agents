@@ -28,7 +28,7 @@
 | [dev-q.4.1.2](../bbugyi200.athena.dev-q.4.1.2/README.md) | dev-q.4.1 hood | completed |
 | [dev-q.4.1.3](../bbugyi200.athena.dev-q.4.1.3/README.md) | dev-q.4.1 hood | completed |
 | [dev-q.4.1.4](../bbugyi200.athena.dev-q.4.1.4/README.md) | dev-q.4.1 hood | completed |
-| [dev-q.4.1.land](../../sessions/bbugyi200.athena.dev-q.4.1.land.md) (session · 3) | dev-q.4.1 hood | active 2, completed 1 |
+| [dev-q.4.1.land](../../sessions/bbugyi200.athena.dev-q.4.1.land.md) (session · 4) | dev-q.4.1 hood | active 1, completed 3 |
 | [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.3](../../sessions/bbugyi200.athena.dev-q.3.md) (session · 3) | dev-q hood | active 1, completed 2 |

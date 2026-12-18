@@ -2,26 +2,29 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-q](../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / dev-q.4.1.land
 
-Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 3 · Bead: [dev-q.4.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.4.1.md)
+Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 4 · Bead: [dev-q.4.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.4.1.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["dev-q.4.1.land--code [active]"]
-  n1["dev-q.4.1.land--plan [active]"]
+  n0["dev-q.4.1.land--code [completed]"]
+  n1["dev-q.4.1.land--plan [completed]"]
   n0 --> n1
   n2["dev-q.4.1.land--gate [completed]"]
   n0 --> n2
+  n3["dev-q.4.1.land--mon [active]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | dev-q.4.1.land--code | active | muse-spark-1.3-contributor / muse | 2026-12-18T23:04:41.184525+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | dev-q.4.1.land--plan | active | gemini-4-neon-xhigh / agy | 2026-12-18T22:52:00.978098+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.4.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | dev-q.4.1.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-18T23:04:41.184525+00:00 → 2026-12-18T23:23:38.857576+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.4.1.land--code/chat.md) |
+| <a id="member-plan"></a>plan | dev-q.4.1.land--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-18T22:52:00.978098+00:00 → 2026-12-18T23:23:38.857576+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.4.1.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | dev-q.4.1.land--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-18T23:04:02.931059+00:00 → 2026-12-18T23:04:08.983802+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.4.1.land--gate/chat.md) |
+| <a id="member-mon"></a>mon | dev-q.4.1.land--mon | active | muse-spark-1.3-contributor / muse | 2026-12-18T23:21:59.005338+00:00 | 0 | — | — |
 
 ## Neighbors
 
