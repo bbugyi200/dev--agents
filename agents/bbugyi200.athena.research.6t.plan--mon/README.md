@@ -43,5 +43,5 @@
 | [research.75.gem](../bbugyi200.athena.research.75.gem/README.md) | research hood | completed |
 | [research.75.grk](../bbugyi200.athena.research.75.grk/README.md) | research hood | completed |
 | [research.75.image](../bbugyi200.athena.research.75.image/README.md) | research hood | completed |
-| [research.75.linker](../bbugyi200.athena.research.75.linker/README.md) | research hood | waiting |
-| [research.75.plan](../bbugyi200.athena.research.75.plan/README.md) | research hood | waiting |
+| [research.75.linker](../bbugyi200.athena.research.75.linker/README.md) | research hood | completed |
+| [research.75.plan](../../sessions/bbugyi200.athena.research.75.plan.md) (session · 3) | research hood | completed 3 |
