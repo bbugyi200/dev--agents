@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.75.cdx](../bbugyi200.athena.research.75.cdx/README.md) | research.75 hood | completed |
 | [research.75.final](../bbugyi200.athena.research.75.final/README.md) | research.75 hood | completed |
 | [research.75.grk](../bbugyi200.athena.research.75.grk/README.md) | research.75 hood | completed |
-| [research.75.image](../bbugyi200.athena.research.75.image/README.md) | research.75 hood | waiting |
+| [research.75.image](../bbugyi200.athena.research.75.image/README.md) | research.75 hood | completed |
 | [research.75.linker](../bbugyi200.athena.research.75.linker/README.md) | research.75 hood | waiting |
 | [research.75.plan](../bbugyi200.athena.research.75.plan/README.md) | research.75 hood | waiting |
 | [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research hood | dismissed |
