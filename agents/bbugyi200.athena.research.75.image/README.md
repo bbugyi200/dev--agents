@@ -85,4 +85,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.79.grk](../bbugyi200.athena.research.79.grk/README.md) | research hood | completed |
 | [research.79.image](../bbugyi200.athena.research.79.image/README.md) | research hood | completed |
 | [research.79.linker](../bbugyi200.athena.research.79.linker/README.md) | research hood | completed |
-| [research.79.plan](../../sessions/bbugyi200.athena.research.79.plan.md) (session · 3) | research hood | active 1, completed 2 |
+| [research.79.plan](../../sessions/bbugyi200.athena.research.79.plan.md) (session · 3) | research hood | completed 3 |

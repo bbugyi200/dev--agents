@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `research` · Members: 3
 ```mermaid
 flowchart TD
   n0["research.79.plan--plan [completed]"]
-  n1["research.79.plan--mon [active]"]
+  n1["research.79.plan--mon [completed]"]
   n0 --> n1
   n2["research.79.plan--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.79.plan--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-18T14:36:40.177968+00:00 → 2026-12-18T14:45:01.957186+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.79.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.79.plan--plan/chat.md) |
-| <a id="member-mon"></a>mon | research.79.plan--mon | active | gemini-4-neon-xhigh / agy | 2026-12-18T14:48:29.057738+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | research.79.plan--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-18T14:48:29.057738+00:00 → 2026-12-18T15:19:26.367858+00:00 | 0 | — | — |
 | <a id="member-gate"></a>gate | research.79.plan--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-18T14:44:54.678992+00:00 → 2026-12-18T14:48:33.043154+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.79.plan--gate/chat.md) |
 
 ## Neighbors
