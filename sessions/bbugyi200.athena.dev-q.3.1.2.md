@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 3 · Bead: [dev-q.3.1.2](
 
 ```mermaid
 flowchart TD
-  n0["dev-q.3.1.2--1 [active]"]
+  n0["dev-q.3.1.2--1 [completed]"]
   n1["dev-q.3.1.2--plan [completed]"]
   n0 --> n1
   n2["dev-q.3.1.2--mon [failed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-1"></a>1 | dev-q.3.1.2--1 | active | muse-spark-1.3-contributor / muse | 2026-12-18T19:51:03.834155+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.3.1.2--1/prompt.md) | — |
+| <a id="member-1"></a>1 | dev-q.3.1.2--1 | completed | muse-spark-1.3-contributor / muse | 2026-12-18T19:51:03.834155+00:00 → 2026-12-18T19:55:36.011677+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.3.1.2--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.3.1.2--1/chat.md) |
 | <a id="member-plan"></a>plan | dev-q.3.1.2--plan | completed | muse-spark-1.3-contributor / muse | 2026-12-18T18:05:24.092264+00:00 → 2026-12-18T19:48:49.723517+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.3.1.2--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.3.1.2--plan/chat.md) |
 | <a id="member-mon"></a>mon | dev-q.3.1.2--mon | failed | muse-spark-1.3-contributor / muse | 2026-12-18T19:20:21.831835+00:00 → 2026-12-18T19:51:03.959182+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.3.1.2--mon/chat.md) |
 
@@ -40,7 +40,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-q.4.1.2](../agents/bbugyi200.athena.dev-q.4.1.2/README.md) | dev-q hood | completed |
 | [dev-q.4.1.3](../agents/bbugyi200.athena.dev-q.4.1.3/README.md) | dev-q hood | completed |
 | [dev-q.4.1.4](../agents/bbugyi200.athena.dev-q.4.1.4/README.md) | dev-q hood | completed |
-| [dev-q.4.1.5](../agents/bbugyi200.athena.dev-q.4.1.5/README.md) | dev-q hood | waiting |
+| [dev-q.4.1.5](bbugyi200.athena.dev-q.4.1.5.md) (session · 2) | dev-q hood | active 1, completed 1 |
 | [dev-q.4.1.land](../agents/bbugyi200.athena.dev-q.4.1.land/README.md) | dev-q hood | waiting |
 | [dev-q.5](bbugyi200.athena.dev-q.5.md) (session · 3) | dev-q hood | active 1, completed 2 |
 | [dev-q.5.1.1](../agents/bbugyi200.athena.dev-q.5.1.1/README.md) | dev-q hood | completed |
