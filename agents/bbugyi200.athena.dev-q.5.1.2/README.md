@@ -61,8 +61,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-q.4.1.2](../bbugyi200.athena.dev-q.4.1.2/README.md) | dev-q hood | completed |
 | [dev-q.4.1.3](../bbugyi200.athena.dev-q.4.1.3/README.md) | dev-q hood | completed |
 | [dev-q.4.1.4](../bbugyi200.athena.dev-q.4.1.4/README.md) | dev-q hood | completed |
-| [dev-q.4.1.5](../../sessions/bbugyi200.athena.dev-q.4.1.5.md) (session · 4) | dev-q hood | active 1, completed 2, failed 1 |
-| [dev-q.4.1.land](../bbugyi200.athena.dev-q.4.1.land/README.md) | dev-q hood | waiting |
+| [dev-q.4.1.5](../../sessions/bbugyi200.athena.dev-q.4.1.5.md) (session · 5) | dev-q hood | completed 4, failed 1 |
+| [dev-q.4.1.land](../../sessions/bbugyi200.athena.dev-q.4.1.land.md) (session · 3) | dev-q hood | active 2, completed 1 |
 | [dev-q.6](../bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
 | [dev-q.7](../bbugyi200.athena.dev-q.7/README.md) | dev-q hood | waiting |
 | [dev-q.8](../bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
