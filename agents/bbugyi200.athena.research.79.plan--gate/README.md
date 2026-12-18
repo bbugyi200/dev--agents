@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / [research.79.plan](../../sessions/bbugyi200.athena.research.79.plan.md) / research.79.plan--gate
 
-**Global name:** `bbugyi200.athena.research.79.plan--gate` · **State:** active · **Source run:** `run-e8003f5a997f1456c740abef1426b88e`
+**Global name:** `bbugyi200.athena.research.79.plan--gate` · **State:** completed · **Source run:** `run-e8003f5a997f1456c740abef1426b88e`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research
 
@@ -10,8 +10,12 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-18T14:44:54.678992+00:00
+- Timing: 2026-12-18T14:44:54.678992+00:00 → 2026-12-18T14:48:33.043154+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -22,7 +26,7 @@
 | [research.79.gem](../bbugyi200.athena.research.79.gem/README.md) | research.79 hood | completed |
 | [research.79.grk](../bbugyi200.athena.research.79.grk/README.md) | research.79 hood | completed |
 | [research.79.image](../bbugyi200.athena.research.79.image/README.md) | research.79 hood | completed |
-| [research.79.linker](../bbugyi200.athena.research.79.linker/README.md) | research.79 hood | waiting |
+| [research.79.linker](../bbugyi200.athena.research.79.linker/README.md) | research.79 hood | completed |
 | [research.6s.cdx](../bbugyi200.athena.research.6s.cdx/README.md) | research hood | dismissed |
 | [research.6s.cld](../bbugyi200.athena.research.6s.cld/README.md) | research hood | dismissed |
 | [research.6s.final](../bbugyi200.athena.research.6s.final/README.md) | research hood | dismissed |

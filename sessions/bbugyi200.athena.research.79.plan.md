@@ -2,15 +2,17 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [research](../users/bbugyi200/machines/athena/hoods/research/README.md) / research.79.plan
 
-Owner: `bbugyi200.athena` · Hood: `research` · Members: 2
+Owner: `bbugyi200.athena` · Hood: `research` · Members: 3
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["research.79.plan--plan [completed]"]
-  n1["research.79.plan--gate [active]"]
+  n1["research.79.plan--mon [active]"]
   n0 --> n1
+  n2["research.79.plan--gate [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,7 +20,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.79.plan--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-18T14:36:40.177968+00:00 → 2026-12-18T14:45:01.957186+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.79.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.79.plan--plan/chat.md) |
-| <a id="member-gate"></a>gate | research.79.plan--gate | active | gemini-4-neon-xhigh / agy | 2026-12-18T14:44:54.678992+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | research.79.plan--mon | active | gemini-4-neon-xhigh / agy | 2026-12-18T14:48:29.057738+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.79.plan--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-18T14:44:54.678992+00:00 → 2026-12-18T14:48:33.043154+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.79.plan--gate/chat.md) |
 
 ## Neighbors
 
@@ -29,7 +32,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.79.gem](../agents/bbugyi200.athena.research.79.gem/README.md) | research.79 hood | completed |
 | [research.79.grk](../agents/bbugyi200.athena.research.79.grk/README.md) | research.79 hood | completed |
 | [research.79.image](../agents/bbugyi200.athena.research.79.image/README.md) | research.79 hood | completed |
-| [research.79.linker](../agents/bbugyi200.athena.research.79.linker/README.md) | research.79 hood | waiting |
+| [research.79.linker](../agents/bbugyi200.athena.research.79.linker/README.md) | research.79 hood | completed |
 | [research.6s.cdx](../agents/bbugyi200.athena.research.6s.cdx/README.md) | research hood | dismissed |
 | [research.6s.cld](../agents/bbugyi200.athena.research.6s.cld/README.md) | research hood | dismissed |
 | [research.6s.final](../agents/bbugyi200.athena.research.6s.final/README.md) | research hood | dismissed |
