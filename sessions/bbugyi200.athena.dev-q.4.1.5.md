@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 2 · Bead: [dev-q.4.1.5](
 
 ```mermaid
 flowchart TD
-  n0["dev-q.4.1.5--mon [active]"]
+  n0["dev-q.4.1.5--mon [failed]"]
   n1["dev-q.4.1.5--plan [completed]"]
   n0 --> n1
 ```
@@ -17,7 +17,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | dev-q.4.1.5--mon | active | grok-4.6 / grok | 2026-12-18T20:27:13.789749+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-q.4.1.5--mon | failed | grok-4.6 / grok | 2026-12-18T20:27:13.789749+00:00 → 2026-12-18T21:15:38.940437+00:00 | 0 | — | — |
 | <a id="member-plan"></a>plan | dev-q.4.1.5--plan | completed | grok-4.6 / grok | 2026-12-18T19:55:39.770729+00:00 → 2026-12-18T20:29:23.160221+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.4.1.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.4.1.5--plan/chat.md) |
 
 ## Neighbors

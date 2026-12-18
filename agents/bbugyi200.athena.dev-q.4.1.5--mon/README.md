@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-q](../../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / [dev-q.4.1.5](../../sessions/bbugyi200.athena.dev-q.4.1.5.md) / dev-q.4.1.5--mon
 
-**Global name:** `bbugyi200.athena.dev-q.4.1.5--mon` · **State:** active · **Source run:** `run-20feff06cf035ed48e69cabae93d298e`
+**Global name:** `bbugyi200.athena.dev-q.4.1.5--mon` · **State:** failed · **Source run:** `run-20feff06cf035ed48e69cabae93d298e`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-q
 
@@ -12,7 +12,7 @@
 - Epic: [dev-q.4.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.4.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-18T20:27:13.789749+00:00
+- Timing: 2026-12-18T20:27:13.789749+00:00 → 2026-12-18T21:15:38.940437+00:00
 - Commits: 0
 
 ## Neighbors
