@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-q](../../users/bbugyi200/machines/athena/hoods/dev-q/README.md) / [dev-q.3.1.5](../../sessions/bbugyi200.athena.dev-q.3.1.5.md) / dev-q.3.1.5--mon
 
-**Global name:** `bbugyi200.athena.dev-q.3.1.5--mon` · **State:** active · **Source run:** `run-1d6d7442d8265ce08af90be6427c59ce`
+**Global name:** `bbugyi200.athena.dev-q.3.1.5--mon` · **State:** failed · **Source run:** `run-1d6d7442d8265ce08af90be6427c59ce`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-q
 
@@ -12,8 +12,12 @@
 - Epic: [dev-q.3.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-q/dev-q.3.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-19T04:24:21.112184+00:00
+- Timing: 2026-12-19T04:24:21.112184+00:00 → 2026-12-19T05:26:13.420405+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -25,7 +29,8 @@
 | [dev-q.3.1.3](../../sessions/bbugyi200.athena.dev-q.3.1.3.md) (session · 3) | dev-q.3.1 hood | completed 2, failed 1 |
 | [dev-q.3.1.3](../bbugyi200.athena.dev-q.3.1.3/README.md) | dev-q.3.1 hood | waiting |
 | [dev-q.3.1.4](../bbugyi200.athena.dev-q.3.1.4/README.md) | dev-q.3.1 hood | completed |
-| [dev-q.3.1.land](../bbugyi200.athena.dev-q.3.1.land/README.md) | dev-q.3.1 hood | waiting |
+| [dev-q.3.1.6.2](../bbugyi200.athena.dev-q.3.1.6.2/README.md) | dev-q.3.1 hood | waiting |
+| [dev-q.3.1.land](../../sessions/bbugyi200.athena.dev-q.3.1.land.md) (session · 3) | dev-q.3.1 hood | active 2, completed 1 |
 | [dev-q.1](../../sessions/bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.2](../../sessions/bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.4](../../sessions/bbugyi200.athena.dev-q.4.md) (session · 3) | dev-q hood | active 1, completed 2 |
