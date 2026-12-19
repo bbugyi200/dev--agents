@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-z
 
-**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 36 · **Sessions:** 3 · **States:** active 6, completed 5, waiting 25
+**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 36 · **Sessions:** 3 · **States:** active 5, completed 6, waiting 25
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -40,5 +40,5 @@
 | [dev-z.1.1.4](../../../../../../agents/bbugyi200.athena.dev-z.1.1.4/README.md) | waiting | gpt-6.3-astra / codex | 20261219160309 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.4/prompt.md) |
 | [dev-z.2.1.7](../../../../../../agents/bbugyi200.athena.dev-z.2.1.7/README.md) | waiting | gpt-6.3-astra / codex | 20261219161048 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.7/prompt.md) |
 | [dev-z.1.1.1--plan](../../../../../../sessions/bbugyi200.athena.dev-z.1.1.1.md#member-plan) | active | gpt-6-luna / codex | 2026-12-19T21:04:20.087509+00:00 → 2026-12-19T21:09:13.003053+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.1.1.1--plan/chat.md) |
-| [dev-z.2.1.1](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | active | gpt-6.3-astra / codex | 2026-12-19T21:11:37.594251+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/prompt.md) |
+| [dev-z.2.1.1](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | completed | gpt-6.3-astra / codex | 2026-12-19T21:11:37.594251+00:00 → 2026-12-19T21:40:36.913261+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/chat.md) |
 | [dev-z.2.1.9](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | waiting | gpt-6.3-astra / codex | 20261219161047 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/prompt.md) |
