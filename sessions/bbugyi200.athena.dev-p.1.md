@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-p` · Members: 4 · Bead: [dev-p.1](http
 ```mermaid
 flowchart TD
   n0["dev-p.1--esc_b563cf88 [completed]"]
-  n1["dev-p.1--plan [active]"]
+  n1["dev-p.1--plan [dismissed]"]
   n0 --> n1
   n2["dev-p.1--1 [completed]"]
   n0 --> n2
@@ -22,7 +22,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-esc_b563cf88"></a>esc\_b563cf88 | dev-p.1--esc\_b563cf88 | completed | gpt-6.3-astra / codex | 2026-12-18T13:32:17.649142+00:00 → 2026-12-18T13:36:48.741430+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-p.1--esc_b563cf88/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-p.1--esc_b563cf88/chat.md) |
-| <a id="member-plan"></a>plan | dev-p.1--plan | active | gpt-6-luna / codex | 2026-12-18T13:26:16.582227+00:00 → 2026-12-18T13:28:49.938622+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-p.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-p.1--plan/chat.md) |
+| <a id="member-plan"></a>plan | dev-p.1--plan | dismissed | gpt-6-luna / codex | 2026-12-18T08:26:16.582227 → 2026-12-18T08:28:53.694647 | 0 | [Prompt](../agents/bbugyi200.athena.dev-p.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-p.1--plan/chat.md) |
 | <a id="member-1"></a>1 | dev-p.1--1 | completed | gpt-6.3-astra / codex | 2026-12-18T13:44:04.825935+00:00 → 2026-12-18T13:46:39.699006+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-p.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-p.1--1/chat.md) |
 | <a id="member-gate"></a>gate | dev-p.1--gate | completed | gpt-6.3-astra / codex | 2026-12-18T13:42:25.308319+00:00 → 2026-12-18T13:43:24.128812+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-p.1--gate/chat.md) |
 

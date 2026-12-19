@@ -17,7 +17,7 @@ flowchart TD
   n0 --> n3
   n4["dev-q.8--esc_df5b9637 [completed]"]
   n0 --> n4
-  n5["dev-q.8--plan [active]"]
+  n5["dev-q.8--plan [dismissed]"]
   n0 --> n5
 ```
 
@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-gate"></a>gate | dev-q.8--gate | completed | gpt-6.3-astra / codex | 2026-12-19T01:03:42.327441+00:00 → 2026-12-19T01:06:01.862427+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.8--gate/chat.md) |
 | <a id="member-mon"></a>mon | dev-q.8--mon | completed | gpt-6.3-astra / codex | 2026-12-19T01:12:01.740657+00:00 → 2026-12-19T01:27:32.140682+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.8--mon/chat.md) |
 | <a id="member-esc_df5b9637"></a>esc\_df5b9637 | dev-q.8--esc\_df5b9637 | completed | gpt-6.3-astra / codex | 2026-12-19T00:54:41.439468+00:00 → 2026-12-19T01:02:29.608482+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.8--esc_df5b9637/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.8--esc_df5b9637/chat.md) |
-| <a id="member-plan"></a>plan | dev-q.8--plan | active | gpt-6-luna / codex | 2026-12-19T00:48:55.667493+00:00 → 2026-12-19T00:50:58.385923+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.8--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.8--plan/chat.md) |
+| <a id="member-plan"></a>plan | dev-q.8--plan | dismissed | gpt-6-luna / codex | 2026-12-18T19:48:55.667493 → 2026-12-18T19:50:58.678533 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.8--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.8--plan/chat.md) |
 
 ## Neighbors
 
@@ -38,25 +38,25 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-q.1](bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.2](bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
-| [dev-q.3](bbugyi200.athena.dev-q.3.md) (session · 3) | dev-q hood | active 1, completed 2 |
+| [dev-q.3](bbugyi200.athena.dev-q.3.md) (session · 3) | dev-q hood | completed 2, dismissed 1 |
 | [dev-q.3.1.1](../agents/bbugyi200.athena.dev-q.3.1.1/README.md) | dev-q hood | completed |
 | [dev-q.3.1.2](bbugyi200.athena.dev-q.3.1.2.md) (session · 3) | dev-q hood | completed 2, failed 1 |
 | [dev-q.3.1.3](bbugyi200.athena.dev-q.3.1.3.md) (session · 3) | dev-q hood | completed 2, failed 1 |
 | [dev-q.3.1.3](../agents/bbugyi200.athena.dev-q.3.1.3/README.md) | dev-q hood | waiting |
 | [dev-q.3.1.4](../agents/bbugyi200.athena.dev-q.3.1.4/README.md) | dev-q hood | completed |
 | [dev-q.3.1.5](bbugyi200.athena.dev-q.3.1.5.md) (session · 3) | dev-q hood | completed 2, failed 1 |
-| [dev-q.3.1.6.1](bbugyi200.athena.dev-q.3.1.6.1.md) (session · 2) | dev-q hood | active 1, completed 1 |
+| [dev-q.3.1.6.1](bbugyi200.athena.dev-q.3.1.6.1.md) (session · 2) | dev-q hood | completed 1, dismissed 1 |
 | [dev-q.3.1.6.2](../agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | dev-q hood | completed |
 | [dev-q.3.1.6.land](bbugyi200.athena.dev-q.3.1.6.land.md) (session · 3) | dev-q hood | completed 3 |
-| [dev-q.3.1.land](bbugyi200.athena.dev-q.3.1.land.md) (session · 3) | dev-q hood | active 1, completed 2 |
-| [dev-q.4](bbugyi200.athena.dev-q.4.md) (session · 3) | dev-q hood | active 1, completed 2 |
+| [dev-q.3.1.land](bbugyi200.athena.dev-q.3.1.land.md) (session · 3) | dev-q hood | completed 2, dismissed 1 |
+| [dev-q.4](bbugyi200.athena.dev-q.4.md) (session · 3) | dev-q hood | completed 2, dismissed 1 |
 | [dev-q.4.1.1](../agents/bbugyi200.athena.dev-q.4.1.1/README.md) | dev-q hood | completed |
 | [dev-q.4.1.2](../agents/bbugyi200.athena.dev-q.4.1.2/README.md) | dev-q hood | completed |
 | [dev-q.4.1.3](../agents/bbugyi200.athena.dev-q.4.1.3/README.md) | dev-q hood | completed |
 | [dev-q.4.1.4](../agents/bbugyi200.athena.dev-q.4.1.4/README.md) | dev-q hood | completed |
 | [dev-q.4.1.5](bbugyi200.athena.dev-q.4.1.5.md) (session · 5) | dev-q hood | completed 4, failed 1 |
 | [dev-q.4.1.land](bbugyi200.athena.dev-q.4.1.land.md) (session · 7) | dev-q hood | completed 6, failed 1 |
-| [dev-q.5](bbugyi200.athena.dev-q.5.md) (session · 3) | dev-q hood | active 1, completed 2 |
+| [dev-q.5](bbugyi200.athena.dev-q.5.md) (session · 3) | dev-q hood | completed 2, dismissed 1 |
 | [dev-q.5.1.1](../agents/bbugyi200.athena.dev-q.5.1.1/README.md) | dev-q hood | completed |
 | [dev-q.5.1.2](../agents/bbugyi200.athena.dev-q.5.1.2/README.md) | dev-q hood | completed |
 | [dev-q.5.1.3](../agents/bbugyi200.athena.dev-q.5.1.3/README.md) | dev-q hood | completed |
