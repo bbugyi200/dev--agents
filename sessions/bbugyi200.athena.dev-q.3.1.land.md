@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-q` · Members: 3 · Bead: [dev-q.3.1](ht
 
 ```mermaid
 flowchart TD
-  n0["dev-q.3.1.land--mon [active]"]
+  n0["dev-q.3.1.land--mon [completed]"]
   n1["dev-q.3.1.land--plan [active]"]
   n0 --> n1
   n2["dev-q.3.1.land--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | dev-q.3.1.land--mon | active | gemini-4-neon-xhigh / agy | 2026-12-19T05:42:48.491689+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-q.3.1.land--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-19T05:42:48.491689+00:00 → 2026-12-19T05:46:04.170166+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.3.1.land--mon/chat.md) |
 | <a id="member-plan"></a>plan | dev-q.3.1.land--plan | active | gemini-4-neon-xhigh / agy | 2026-12-19T05:28:39.837063+00:00 → 2026-12-19T05:42:54.863291+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.3.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.3.1.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | dev-q.3.1.land--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-19T05:42:43.603952+00:00 → 2026-12-19T05:42:49.891717+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.3.1.land--gate/chat.md) |
 
@@ -34,7 +34,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-q.3.1.3](../agents/bbugyi200.athena.dev-q.3.1.3/README.md) | dev-q.3.1 hood | waiting |
 | [dev-q.3.1.4](../agents/bbugyi200.athena.dev-q.3.1.4/README.md) | dev-q.3.1 hood | completed |
 | [dev-q.3.1.5](bbugyi200.athena.dev-q.3.1.5.md) (session · 3) | dev-q.3.1 hood | completed 2, failed 1 |
+| [dev-q.3.1.6.1](../agents/bbugyi200.athena.dev-q.3.1.6.1/README.md) | dev-q.3.1 hood | completed |
 | [dev-q.3.1.6.2](../agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | dev-q.3.1 hood | waiting |
+| [dev-q.3.1.6.land](../agents/bbugyi200.athena.dev-q.3.1.6.land/README.md) | dev-q.3.1 hood | waiting |
 | [dev-q.1](bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.2](bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.4](bbugyi200.athena.dev-q.4.md) (session · 3) | dev-q hood | active 1, completed 2 |
