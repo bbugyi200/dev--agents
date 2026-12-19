@@ -1,0 +1,18 @@
+# Hood: research.6t
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.6t
+
+**Global hood:** `bbugyi200.athena.research.6t` · **Runs:** 10 · **Sessions:** 1 · **States:** completed 7, dismissed 3
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.6t.linker](../../../../../../agents/bbugyi200.athena.research.6t.linker/README.md) | completed | opus / claude | 2026-12-15T03:07:25.905743+00:00 → 2026-12-15T03:12:46.857886+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.linker/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.linker/prompt.md) |
+| [research.6t.cld](../../../../../../agents/bbugyi200.athena.research.6t.cld/README.md) | completed | opus / claude | 2026-12-15T02:15:53.566949+00:00 → 2026-12-15T02:42:20.733628+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.cld/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.cld/prompt.md) |
+| [research.6t.plan--mon](../../../../../../sessions/bbugyi200.athena.research.6t.plan.md#member-mon) | dismissed | opus / claude | 2026-12-14T22:20:54.308575 → 2026-12-14T22:26:05.612531 | 0 | — |
+| [research.6t.plan--plan](../../../../../../sessions/bbugyi200.athena.research.6t.plan.md#member-plan) | dismissed | opus / claude | 2026-12-14T21:59:49.523089 → 2026-12-14T22:17:42.645957 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.plan--plan/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.plan--plan/prompt.md) |
+| [research.6t.plan--gate](../../../../../../sessions/bbugyi200.athena.research.6t.plan.md#member-gate) | dismissed | opus / claude | 2026-12-14T22:20:48.255148 → 2026-12-14T22:20:51 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.plan--gate/chat.md) |
+| [research.6t.final](../../../../../../agents/bbugyi200.athena.research.6t.final/README.md) | completed | claude-fable-5 / claude | 2026-12-15T02:43:24.656228+00:00 → 2026-12-15T02:59:10.453120+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.final/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.final/prompt.md) |
+| [research.6t.grk](../../../../../../agents/bbugyi200.athena.research.6t.grk/README.md) | completed | grok-4.6 / grok | 2026-12-15T02:16:52.471882+00:00 → 2026-12-15T02:39:38.025701+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.grk/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.grk/prompt.md) |
+| [research.6t.image](../../../../../../agents/bbugyi200.athena.research.6t.image/README.md) | completed | gpt-6-astra / codex | 2026-12-15T02:59:58.841689+00:00 → 2026-12-15T03:06:52.925686+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.image/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.image/prompt.md) |
+| [research.6t.cdx](../../../../../../agents/bbugyi200.athena.research.6t.cdx/README.md) | completed | gpt-6-astra / codex | 2026-12-15T02:15:45.530600+00:00 → 2026-12-15T02:28:24.194218+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.cdx/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.cdx/prompt.md) |
+| [research.6t.mus](../../../../../../agents/bbugyi200.athena.research.6t.mus/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-15T02:17:00.411444+00:00 → 2026-12-15T02:23:03.534086+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.6t.mus/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.6t.mus/prompt.md) |
