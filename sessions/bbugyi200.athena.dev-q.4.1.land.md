@@ -13,7 +13,7 @@ flowchart TD
   n0 --> n1
   n2["dev-q.4.1.land--gate [completed]"]
   n0 --> n2
-  n3["dev-q.4.1.land--mon [active]"]
+  n3["dev-q.4.1.land--mon [failed]"]
   n0 --> n3
 ```
 
@@ -24,7 +24,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-code"></a>code | dev-q.4.1.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-18T23:04:41.184525+00:00 → 2026-12-18T23:23:38.857576+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.4.1.land--code/chat.md) |
 | <a id="member-plan"></a>plan | dev-q.4.1.land--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-18T22:52:00.978098+00:00 → 2026-12-18T23:23:38.857576+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-q.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-q.4.1.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | dev-q.4.1.land--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-18T23:04:02.931059+00:00 → 2026-12-18T23:04:08.983802+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-q.4.1.land--gate/chat.md) |
-| <a id="member-mon"></a>mon | dev-q.4.1.land--mon | active | muse-spark-1.3-contributor / muse | 2026-12-18T23:21:59.005338+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-q.4.1.land--mon | failed | muse-spark-1.3-contributor / muse | 2026-12-18T23:21:59.005338+00:00 → 2026-12-18T23:51:42.435090+00:00 | 0 | — | — |
 
 ## Neighbors
 
