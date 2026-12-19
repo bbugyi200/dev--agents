@@ -11,7 +11,7 @@ flowchart TD
   n0["dev-z.1--plan [active]"]
   n1["dev-z.1--gate [completed]"]
   n0 --> n1
-  n2["dev-z.1--mon [active]"]
+  n2["dev-z.1--mon [completed]"]
   n0 --> n2
 ```
 
@@ -21,13 +21,37 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-z.1--plan | active | gpt-6.3-astra / codex | 2026-12-19T20:52:39.232777+00:00 → 2026-12-19T21:01:27.666020+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1--plan/chat.md) |
 | <a id="member-gate"></a>gate | dev-z.1--gate | completed | gpt-6.3-astra / codex | 2026-12-19T21:01:16.619838+00:00 → 2026-12-19T21:01:23.413724+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1--gate/chat.md) |
-| <a id="member-mon"></a>mon | dev-z.1--mon | active | gpt-6.3-astra / codex | 2026-12-19T21:01:21.673974+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-z.1--mon | completed | gpt-6.3-astra / codex | 2026-12-19T21:01:21.673974+00:00 → 2026-12-19T21:08:58.552272+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1--mon/chat.md) |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-z.2](../agents/bbugyi200.athena.dev-z.2/README.md) | dev-z hood | active |
+| [dev-z.1.1.1](../agents/bbugyi200.athena.dev-z.1.1.1/README.md) | descendant | completed |
+| [dev-z.1.1.10](../agents/bbugyi200.athena.dev-z.1.1.10/README.md) | descendant | waiting |
+| [dev-z.1.1.2](../agents/bbugyi200.athena.dev-z.1.1.2/README.md) | descendant | active |
+| [dev-z.1.1.3](../agents/bbugyi200.athena.dev-z.1.1.3/README.md) | descendant | waiting |
+| [dev-z.1.1.4](../agents/bbugyi200.athena.dev-z.1.1.4/README.md) | descendant | waiting |
+| [dev-z.1.1.5](../agents/bbugyi200.athena.dev-z.1.1.5/README.md) | descendant | waiting |
+| [dev-z.1.1.6](../agents/bbugyi200.athena.dev-z.1.1.6/README.md) | descendant | active |
+| [dev-z.1.1.7](../agents/bbugyi200.athena.dev-z.1.1.7/README.md) | descendant | waiting |
+| [dev-z.1.1.8](../agents/bbugyi200.athena.dev-z.1.1.8/README.md) | descendant | waiting |
+| [dev-z.1.1.9](../agents/bbugyi200.athena.dev-z.1.1.9/README.md) | descendant | waiting |
+| [dev-z.1.1.land](../agents/bbugyi200.athena.dev-z.1.1.land/README.md) | descendant | waiting |
+| [dev-z.2](bbugyi200.athena.dev-z.2.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.2.1.1](../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | dev-z hood | active |
+| [dev-z.2.1.10](../agents/bbugyi200.athena.dev-z.2.1.10/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.11](../agents/bbugyi200.athena.dev-z.2.1.11/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.12](../agents/bbugyi200.athena.dev-z.2.1.12/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.2](../agents/bbugyi200.athena.dev-z.2.1.2/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.3](../agents/bbugyi200.athena.dev-z.2.1.3/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.4](../agents/bbugyi200.athena.dev-z.2.1.4/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.5](../agents/bbugyi200.athena.dev-z.2.1.5/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.6](../agents/bbugyi200.athena.dev-z.2.1.6/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.7](../agents/bbugyi200.athena.dev-z.2.1.7/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.8](../agents/bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.9](../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.land](../agents/bbugyi200.athena.dev-z.2.1.land/README.md) | dev-z hood | waiting |
 | [dev-z.3](../agents/bbugyi200.athena.dev-z.3/README.md) | dev-z hood | waiting |
 | [dev-z.4](../agents/bbugyi200.athena.dev-z.4/README.md) | dev-z hood | waiting |
 | [dev-z.5](../agents/bbugyi200.athena.dev-z.5/README.md) | dev-z hood | waiting |
