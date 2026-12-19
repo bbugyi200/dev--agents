@@ -30,7 +30,7 @@
 | [dev-q.3.1.2](../../sessions/bbugyi200.athena.dev-q.3.1.2.md) (session · 3) | dev-q hood | completed 2, failed 1 |
 | [dev-q.3.1.3](../../sessions/bbugyi200.athena.dev-q.3.1.3.md) (session · 3) | dev-q hood | completed 2, failed 1 |
 | [dev-q.3.1.3](../bbugyi200.athena.dev-q.3.1.3/README.md) | dev-q hood | waiting |
-| [dev-q.3.1.4](../bbugyi200.athena.dev-q.3.1.4/README.md) | dev-q hood | waiting |
+| [dev-q.3.1.4](../bbugyi200.athena.dev-q.3.1.4/README.md) | dev-q hood | completed |
 | [dev-q.3.1.5](../bbugyi200.athena.dev-q.3.1.5/README.md) | dev-q hood | waiting |
 | [dev-q.3.1.land](../bbugyi200.athena.dev-q.3.1.land/README.md) | dev-q hood | waiting |
 | [dev-q.4](../../sessions/bbugyi200.athena.dev-q.4.md) (session · 3) | dev-q hood | active 1, completed 2 |
