@@ -32,7 +32,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-q.4.1.3](../agents/bbugyi200.athena.dev-q.4.1.3/README.md) | descendant | completed |
 | [dev-q.4.1.4](../agents/bbugyi200.athena.dev-q.4.1.4/README.md) | descendant | completed |
 | [dev-q.4.1.5](bbugyi200.athena.dev-q.4.1.5.md) (session · 5) | descendant | completed 4, failed 1 |
-| [dev-q.4.1.land](bbugyi200.athena.dev-q.4.1.land.md) (session · 4) | descendant | completed 3, failed 1 |
+| [dev-q.4.1.land](bbugyi200.athena.dev-q.4.1.land.md) (session · 7) | descendant | completed 6, failed 1 |
 | [dev-q.1](bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.2](bbugyi200.athena.dev-q.2.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.3](bbugyi200.athena.dev-q.3.md) (session · 3) | dev-q hood | active 1, completed 2 |
@@ -49,6 +49,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-q.5.1.land](bbugyi200.athena.dev-q.5.1.land.md) (session · 3) | dev-q hood | completed 3 |
 | [dev-q.6](../agents/bbugyi200.athena.dev-q.6/README.md) | dev-q hood | waiting |
 | [dev-q.7](../agents/bbugyi200.athena.dev-q.7/README.md) | dev-q hood | waiting |
-| [dev-q.8](../agents/bbugyi200.athena.dev-q.8/README.md) | dev-q hood | waiting |
+| [dev-q.8](../agents/bbugyi200.athena.dev-q.8/README.md) | dev-q hood | completed |
 | [dev-q.9](../agents/bbugyi200.athena.dev-q.9/README.md) | dev-q hood | waiting |
 | [dev-q.land](../agents/bbugyi200.athena.dev-q.land/README.md) | dev-q hood | waiting |
