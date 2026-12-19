@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.2.1.12](../agents/bbugyi200.athena.dev-z.2.1.12/README.md) | descendant | waiting |
 | [dev-z.2.1.2](../agents/bbugyi200.athena.dev-z.2.1.2/README.md) | descendant | completed |
 | [dev-z.2.1.3](../agents/bbugyi200.athena.dev-z.2.1.3/README.md) | descendant | completed |
-| [dev-z.2.1.4](../agents/bbugyi200.athena.dev-z.2.1.4/README.md) | descendant | waiting |
+| [dev-z.2.1.4](../agents/bbugyi200.athena.dev-z.2.1.4/README.md) | descendant | completed |
 | [dev-z.2.1.5](../agents/bbugyi200.athena.dev-z.2.1.5/README.md) | descendant | waiting |
 | [dev-z.2.1.6](../agents/bbugyi200.athena.dev-z.2.1.6/README.md) | descendant | waiting |
 | [dev-z.2.1.7](../agents/bbugyi200.athena.dev-z.2.1.7/README.md) | descendant | waiting |
