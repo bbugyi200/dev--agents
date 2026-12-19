@@ -10,7 +10,7 @@
 
 - Bead: [dev-z.1.1.5](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.5.md)
 - Epic: [dev-z.1.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.md)
-- Model: gpt-6.3-astra
+- Model: gpt-6-luna
 - Provider: codex
 - Timing: 20261219160310
 - Commits: 0
@@ -28,7 +28,7 @@
 | [dev-z.1.1.10](../bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z.1.1 hood | waiting |
 | [dev-z.1.1.2](../bbugyi200.athena.dev-z.1.1.2/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.3](../bbugyi200.athena.dev-z.1.1.3/README.md) | dev-z.1.1 hood | completed |
-| [dev-z.1.1.4](../bbugyi200.athena.dev-z.1.1.4/README.md) | dev-z.1.1 hood | waiting |
+| [dev-z.1.1.4](../bbugyi200.athena.dev-z.1.1.4/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.6](../bbugyi200.athena.dev-z.1.1.6/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.7](../bbugyi200.athena.dev-z.1.1.7/README.md) | dev-z.1.1 hood | waiting |
 | [dev-z.1.1.8](../bbugyi200.athena.dev-z.1.1.8/README.md) | dev-z.1.1 hood | waiting |
