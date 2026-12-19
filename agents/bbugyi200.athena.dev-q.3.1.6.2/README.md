@@ -25,7 +25,7 @@
 |---|---|---|
 | [dev-q.3](../../sessions/bbugyi200.athena.dev-q.3.md) (session · 3) | ancestor | active 1, completed 2 |
 | [dev-q.3.1.6.1](../../sessions/bbugyi200.athena.dev-q.3.1.6.1.md) (session · 2) | dev-q.3.1.6 hood | active 1, completed 1 |
-| [dev-q.3.1.6.land](../../sessions/bbugyi200.athena.dev-q.3.1.6.land.md) (session · 3) | dev-q.3.1.6 hood | active 2, completed 1 |
+| [dev-q.3.1.6.land](../../sessions/bbugyi200.athena.dev-q.3.1.6.land.md) (session · 3) | dev-q.3.1.6 hood | completed 3 |
 | [dev-q.3.1.1](../bbugyi200.athena.dev-q.3.1.1/README.md) | dev-q.3.1 hood | completed |
 | [dev-q.3.1.2](../../sessions/bbugyi200.athena.dev-q.3.1.2.md) (session · 3) | dev-q.3.1 hood | completed 2, failed 1 |
 | [dev-q.3.1.3](../../sessions/bbugyi200.athena.dev-q.3.1.3.md) (session · 3) | dev-q.3.1 hood | completed 2, failed 1 |
