@@ -34,7 +34,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-q.3.1.4](../agents/bbugyi200.athena.dev-q.3.1.4/README.md) | descendant | completed |
 | [dev-q.3.1.5](bbugyi200.athena.dev-q.3.1.5.md) (session · 3) | descendant | completed 2, failed 1 |
 | [dev-q.3.1.6.1](bbugyi200.athena.dev-q.3.1.6.1.md) (session · 2) | descendant | active 1, completed 1 |
-| [dev-q.3.1.6.2](../agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | descendant | waiting |
+| [dev-q.3.1.6.2](../agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | descendant | completed |
 | [dev-q.3.1.6.land](../agents/bbugyi200.athena.dev-q.3.1.6.land/README.md) | descendant | waiting |
 | [dev-q.3.1.land](bbugyi200.athena.dev-q.3.1.land.md) (session · 3) | descendant | active 1, completed 2 |
 | [dev-q.1](bbugyi200.athena.dev-q.1.md) (session · 3) | dev-q hood | completed 3 |

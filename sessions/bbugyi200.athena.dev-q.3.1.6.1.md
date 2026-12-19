@@ -25,7 +25,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-q.3](bbugyi200.athena.dev-q.3.md) (session · 3) | ancestor | active 1, completed 2 |
-| [dev-q.3.1.6.2](../agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | dev-q.3.1.6 hood | waiting |
+| [dev-q.3.1.6.2](../agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | dev-q.3.1.6 hood | completed |
 | [dev-q.3.1.6.land](../agents/bbugyi200.athena.dev-q.3.1.6.land/README.md) | dev-q.3.1.6 hood | waiting |
 | [dev-q.3.1.1](../agents/bbugyi200.athena.dev-q.3.1.1/README.md) | dev-q.3.1 hood | completed |
 | [dev-q.3.1.2](bbugyi200.athena.dev-q.3.1.2.md) (session · 3) | dev-q.3.1 hood | completed 2, failed 1 |
