@@ -10,8 +10,8 @@
 
 - Bead: [dev-z.1.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.4.md)
 - Epic: [dev-z.1.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: grok-4.6
+- Provider: grok
 - Timing: 20261219160309
 - Commits: 0
 
