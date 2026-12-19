@@ -27,7 +27,7 @@
 | [dev-z.2.1.10](../bbugyi200.athena.dev-z.2.1.10/README.md) | descendant | waiting |
 | [dev-z.2.1.11](../bbugyi200.athena.dev-z.2.1.11/README.md) | descendant | waiting |
 | [dev-z.2.1.12](../bbugyi200.athena.dev-z.2.1.12/README.md) | descendant | waiting |
-| [dev-z.2.1.2](../bbugyi200.athena.dev-z.2.1.2/README.md) | descendant | waiting |
+| [dev-z.2.1.2](../bbugyi200.athena.dev-z.2.1.2/README.md) | descendant | completed |
 | [dev-z.2.1.3](../bbugyi200.athena.dev-z.2.1.3/README.md) | descendant | waiting |
 | [dev-z.2.1.4](../bbugyi200.athena.dev-z.2.1.4/README.md) | descendant | waiting |
 | [dev-z.2.1.5](../bbugyi200.athena.dev-z.2.1.5/README.md) | descendant | waiting |
