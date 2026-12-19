@@ -26,7 +26,7 @@
 | [dev-z.1.1.1](../../sessions/bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | descendant | active 1, completed 1 |
 | [dev-z.1.1.10](../bbugyi200.athena.dev-z.1.1.10/README.md) | descendant | waiting |
 | [dev-z.1.1.2](../bbugyi200.athena.dev-z.1.1.2/README.md) | descendant | completed |
-| [dev-z.1.1.3](../bbugyi200.athena.dev-z.1.1.3/README.md) | descendant | waiting |
+| [dev-z.1.1.3](../bbugyi200.athena.dev-z.1.1.3/README.md) | descendant | completed |
 | [dev-z.1.1.4](../bbugyi200.athena.dev-z.1.1.4/README.md) | descendant | waiting |
 | [dev-z.1.1.5](../bbugyi200.athena.dev-z.1.1.5/README.md) | descendant | waiting |
 | [dev-z.1.1.6](../bbugyi200.athena.dev-z.1.1.6/README.md) | descendant | completed |
