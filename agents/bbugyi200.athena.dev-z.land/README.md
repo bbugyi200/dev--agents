@@ -2,16 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.land
 
-**Global name:** `bbugyi200.athena.dev-z.land` · **State:** waiting · **Source run:** `run-04ebb7333a731d98e914bc9382d2d613`
+**Global name:** `bbugyi200.athena.dev-z.land` · **State:** waiting · **Source run:** `run-a709c1d2e6dbfb5d83baaffd2faa815d`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
 ## Summary
 
 - Bead: [dev-z](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/README.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261219155144
+- Model: opus
+- Provider: claude
+- Timing: 20261220144640
 - Commits: 0
 
 ## Files
@@ -60,7 +60,7 @@
 | [dev-z.3.1.land](../../sessions/bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.3.1.land](../bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z hood | completed |
 | [dev-z.4](../../sessions/bbugyi200.athena.dev-z.4.md) (session · 3) | dev-z hood | active 1, completed 2 |
-| [dev-z.4.1.1](../bbugyi200.athena.dev-z.4.1.1/README.md) | dev-z hood | active |
+| [dev-z.4.1.1](../../sessions/bbugyi200.athena.dev-z.4.1.1.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.4.1.10](../bbugyi200.athena.dev-z.4.1.10/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.2](../bbugyi200.athena.dev-z.4.1.2/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.3](../bbugyi200.athena.dev-z.4.1.3/README.md) | dev-z hood | waiting |
@@ -71,5 +71,5 @@
 | [dev-z.4.1.8](../bbugyi200.athena.dev-z.4.1.8/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.9](../bbugyi200.athena.dev-z.4.1.9/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.land](../bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z hood | waiting |
-| [dev-z.5](../../sessions/bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | active 2, completed 1 |
-| … and 1 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |
+| [dev-z.5](../../sessions/bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| … and 9 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |

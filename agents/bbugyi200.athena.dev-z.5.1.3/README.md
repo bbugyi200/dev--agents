@@ -1,0 +1,35 @@
+# Agent: dev-z.5.1.3
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.5.1.3
+
+**Global name:** `bbugyi200.athena.dev-z.5.1.3` · **State:** waiting · **Source run:** `run-6430f7cc8af9bd824605ea01cdff3e0d`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
+
+## Summary
+
+- Bead: [dev-z.5.1.3](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.3.md)
+- Epic: [dev-z.5.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 20261220143722
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-z.5](../../sessions/bbugyi200.athena.dev-z.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [dev-z.5.1.1](../../sessions/bbugyi200.athena.dev-z.5.1.1.md) (session · 2) | dev-z.5.1 hood | active 1, completed 1 |
+| [dev-z.5.1.2](../../sessions/bbugyi200.athena.dev-z.5.1.2.md) (session · 2) | dev-z.5.1 hood | active 1, completed 1 |
+| [dev-z.5.1.4](../bbugyi200.athena.dev-z.5.1.4/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.5](../bbugyi200.athena.dev-z.5.1.5/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.6](../bbugyi200.athena.dev-z.5.1.6/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.7](../bbugyi200.athena.dev-z.5.1.7/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.land](../bbugyi200.athena.dev-z.5.1.land/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
+| [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
