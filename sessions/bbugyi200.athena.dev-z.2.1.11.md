@@ -2,29 +2,44 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.2.1.11
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 4 · Bead: [dev-z.2.1.11](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.2.1.11.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 9 · Bead: [dev-z.2.1.11](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.2.1.11.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["dev-z.2.1.11--mon-0 [active]"]
-  n1["dev-z.2.1.11--plan [completed]"]
+  n0["dev-z.2.1.11--2 [completed]"]
+  n1["dev-z.2.1.11--3 [completed]"]
   n0 --> n1
-  n2["dev-z.2.1.11--1 [completed]"]
+  n2["dev-z.2.1.11--mon-0 [failed]"]
   n0 --> n2
-  n3["dev-z.2.1.11--mon [failed]"]
+  n3["dev-z.2.1.11--plan [completed]"]
   n0 --> n3
+  n4["dev-z.2.1.11--mon-2 [failed]"]
+  n0 --> n4
+  n5["dev-z.2.1.11--4 [active]"]
+  n0 --> n5
+  n6["dev-z.2.1.11--1 [completed]"]
+  n0 --> n6
+  n7["dev-z.2.1.11--mon [failed]"]
+  n0 --> n7
+  n8["dev-z.2.1.11--mon-1 [failed]"]
+  n0 --> n8
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon-0"></a>mon-0 | dev-z.2.1.11--mon-0 | active | gpt-6-luna / codex | 2026-12-20T04:49:06.274441+00:00 | 0 | — | — |
+| <a id="member-2"></a>2 | dev-z.2.1.11--2 | completed | gpt-6-luna / codex | 2026-12-20T04:59:11.175691+00:00 → 2026-12-20T05:06:20.989879+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--2/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--2/chat.md) |
+| <a id="member-3"></a>3 | dev-z.2.1.11--3 | completed | gpt-6-luna / codex | 2026-12-20T05:12:38.182407+00:00 → 2026-12-20T05:19:13.004532+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--3/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--3/chat.md) |
+| <a id="member-mon-0"></a>mon-0 | dev-z.2.1.11--mon-0 | failed | gpt-6-luna / codex | 2026-12-20T04:49:06.274441+00:00 → 2026-12-20T04:59:11.496692+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-0/chat.md) |
 | <a id="member-plan"></a>plan | dev-z.2.1.11--plan | completed | gpt-6-luna / codex | 2026-12-20T03:42:18.945793+00:00 → 2026-12-20T04:26:21.867217+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--plan/chat.md) |
+| <a id="member-mon-2"></a>mon-2 | dev-z.2.1.11--mon-2 | failed | gpt-6-luna / codex | 2026-12-20T05:17:56.704031+00:00 → 2026-12-20T05:25:33.854348+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-2/chat.md) |
+| <a id="member-4"></a>4 | dev-z.2.1.11--4 | active | gpt-6-luna / codex | 2026-12-20T05:25:33.359346+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--4/prompt.md) | — |
 | <a id="member-1"></a>1 | dev-z.2.1.11--1 | completed | gpt-6-luna / codex | 2026-12-20T04:34:21.975372+00:00 → 2026-12-20T04:50:21.658392+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--1/chat.md) |
 | <a id="member-mon"></a>mon | dev-z.2.1.11--mon | failed | gpt-6-luna / codex | 2026-12-20T04:25:39.919974+00:00 → 2026-12-20T04:34:22.094251+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon/chat.md) |
+| <a id="member-mon-1"></a>mon-1 | dev-z.2.1.11--mon-1 | failed | gpt-6-luna / codex | 2026-12-20T05:05:14.329600+00:00 → 2026-12-20T05:12:38.333200+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-1/chat.md) |
 
 ## Neighbors
 
