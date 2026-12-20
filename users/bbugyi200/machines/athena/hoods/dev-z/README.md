@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-z
 
-**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 38 · **Sessions:** 4 · **States:** active 3, completed 18, failed 1, waiting 16
+**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 38 · **Sessions:** 4 · **States:** active 3, completed 19, failed 1, waiting 15
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -43,4 +43,4 @@
 | [dev-z.1.1.1--plan](../../../../../../sessions/bbugyi200.athena.dev-z.1.1.1.md#member-plan) | active | gpt-6-luna / codex | 2026-12-19T21:04:20.087509+00:00 → 2026-12-19T21:09:13.003053+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.1.1.1--plan/chat.md) |
 | [dev-z.1.1.7--mon](../../../../../../sessions/bbugyi200.athena.dev-z.1.1.7.md#member-mon) | failed | muse-spark-1.3-contributor / muse | 2026-12-20T00:36:42.717154+00:00 → 2026-12-20T00:43:08.078030+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-z.1.1.7--mon/chat.md) |
 | [dev-z.2.1.1](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | completed | gpt-6.3-astra / codex | 2026-12-19T21:11:37.594251+00:00 → 2026-12-19T21:40:36.913261+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.2.1.1/chat.md) |
-| [dev-z.2.1.9](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | waiting | gemini-4-hydrogen-xhigh / agy | 20261219161047 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/prompt.md) |
+| [dev-z.2.1.9](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-19T23:59:38.367078+00:00 → 2026-12-20T01:22:42.374615+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/chat.md) |

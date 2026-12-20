@@ -34,6 +34,6 @@
 | [dev-z.2.1.6](../bbugyi200.athena.dev-z.2.1.6/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.7](../bbugyi200.athena.dev-z.2.1.7/README.md) | dev-z.2.1 hood | waiting |
 | [dev-z.2.1.8](../bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z.2.1 hood | waiting |
-| [dev-z.2.1.9](../bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z.2.1 hood | waiting |
+| [dev-z.2.1.9](../bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
