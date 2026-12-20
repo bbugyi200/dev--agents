@@ -1,0 +1,38 @@
+# Agent: dev-z.4.1.7
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.4.1.7
+
+**Global name:** `bbugyi200.athena.dev-z.4.1.7` · **State:** waiting · **Source run:** `run-811635e83d6f92a473f71f76d0b9cac6`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
+
+## Summary
+
+- Bead: [dev-z.4.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.7.md)
+- Epic: [dev-z.4.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 20261220142043
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-z.4](../../sessions/bbugyi200.athena.dev-z.4.md) (session · 3) | ancestor | active 1, completed 2 |
+| [dev-z.4.1.1](../bbugyi200.athena.dev-z.4.1.1/README.md) | dev-z.4.1 hood | active |
+| [dev-z.4.1.10](../bbugyi200.athena.dev-z.4.1.10/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.2](../bbugyi200.athena.dev-z.4.1.2/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.3](../bbugyi200.athena.dev-z.4.1.3/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.4](../bbugyi200.athena.dev-z.4.1.4/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.5](../bbugyi200.athena.dev-z.4.1.5/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.6](../bbugyi200.athena.dev-z.4.1.6/README.md) | dev-z.4.1 hood | active |
+| [dev-z.4.1.8](../bbugyi200.athena.dev-z.4.1.8/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.9](../bbugyi200.athena.dev-z.4.1.9/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.land](../bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
+| [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |

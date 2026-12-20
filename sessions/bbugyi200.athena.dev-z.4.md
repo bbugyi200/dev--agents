@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.4](http
 ```mermaid
 flowchart TD
   n0["dev-z.4--plan [active]"]
-  n1["dev-z.4--mon [active]"]
+  n1["dev-z.4--mon [completed]"]
   n0 --> n1
   n2["dev-z.4--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-z.4--plan | active | opus / claude | 2026-12-20T19:06:59.959507+00:00 → 2026-12-20T19:19:12.576702+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.4--plan/chat.md) |
-| <a id="member-mon"></a>mon | dev-z.4--mon | active | opus / claude | 2026-12-20T19:19:06.685684+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-z.4--mon | completed | opus / claude | 2026-12-20T19:19:06.685684+00:00 → 2026-12-20T19:22:42.035502+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.4--mon/chat.md) |
 | <a id="member-gate"></a>gate | dev-z.4--gate | completed | opus / claude | 2026-12-20T19:19:02.031553+00:00 → 2026-12-20T19:19:08.246820+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.4--gate/chat.md) |
 
 ## Neighbors
@@ -28,11 +28,16 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-z.4.1.1](../agents/bbugyi200.athena.dev-z.4.1.1/README.md) | descendant | active |
+| [dev-z.4.1.10](../agents/bbugyi200.athena.dev-z.4.1.10/README.md) | descendant | waiting |
 | [dev-z.4.1.2](../agents/bbugyi200.athena.dev-z.4.1.2/README.md) | descendant | waiting |
 | [dev-z.4.1.3](../agents/bbugyi200.athena.dev-z.4.1.3/README.md) | descendant | waiting |
 | [dev-z.4.1.4](../agents/bbugyi200.athena.dev-z.4.1.4/README.md) | descendant | waiting |
 | [dev-z.4.1.5](../agents/bbugyi200.athena.dev-z.4.1.5/README.md) | descendant | waiting |
 | [dev-z.4.1.6](../agents/bbugyi200.athena.dev-z.4.1.6/README.md) | descendant | active |
+| [dev-z.4.1.7](../agents/bbugyi200.athena.dev-z.4.1.7/README.md) | descendant | waiting |
+| [dev-z.4.1.8](../agents/bbugyi200.athena.dev-z.4.1.8/README.md) | descendant | waiting |
+| [dev-z.4.1.9](../agents/bbugyi200.athena.dev-z.4.1.9/README.md) | descendant | waiting |
+| [dev-z.4.1.land](../agents/bbugyi200.athena.dev-z.4.1.land/README.md) | descendant | waiting |
 | [dev-z.1](bbugyi200.athena.dev-z.1.md) (session · 3) | dev-z hood | active 1, completed 2 |
 | [dev-z.1.1.1](bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z hood | completed 1, dismissed 1 |
 | [dev-z.1.1.10](../agents/bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z hood | completed |
@@ -70,6 +75,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.3.1.4](../agents/bbugyi200.athena.dev-z.3.1.4/README.md) | dev-z hood | completed |
 | [dev-z.3.1.land](bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.3.1.land](../agents/bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z hood | completed |
-| [dev-z.5](../agents/bbugyi200.athena.dev-z.5/README.md) | dev-z hood | waiting |
+| [dev-z.5](bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | active 2, completed 1 |
 | [dev-z.6](../agents/bbugyi200.athena.dev-z.6/README.md) | dev-z hood | waiting |
 | [dev-z.land](../agents/bbugyi200.athena.dev-z.land/README.md) | dev-z hood | waiting |

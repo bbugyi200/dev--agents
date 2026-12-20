@@ -60,12 +60,17 @@
 | [dev-z.3.1.4](../bbugyi200.athena.dev-z.3.1.4/README.md) | dev-z hood | completed |
 | [dev-z.3.1.land](../../sessions/bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.3.1.land](../bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z hood | completed |
-| [dev-z.4](../../sessions/bbugyi200.athena.dev-z.4.md) (session · 3) | dev-z hood | active 2, completed 1 |
+| [dev-z.4](../../sessions/bbugyi200.athena.dev-z.4.md) (session · 3) | dev-z hood | active 1, completed 2 |
 | [dev-z.4.1.1](../bbugyi200.athena.dev-z.4.1.1/README.md) | dev-z hood | active |
+| [dev-z.4.1.10](../bbugyi200.athena.dev-z.4.1.10/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.2](../bbugyi200.athena.dev-z.4.1.2/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.3](../bbugyi200.athena.dev-z.4.1.3/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.4](../bbugyi200.athena.dev-z.4.1.4/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.5](../bbugyi200.athena.dev-z.4.1.5/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.6](../bbugyi200.athena.dev-z.4.1.6/README.md) | dev-z hood | active |
-| [dev-z.5](../bbugyi200.athena.dev-z.5/README.md) | dev-z hood | waiting |
-| [dev-z.land](../bbugyi200.athena.dev-z.land/README.md) | dev-z hood | waiting |
+| [dev-z.4.1.7](../bbugyi200.athena.dev-z.4.1.7/README.md) | dev-z hood | waiting |
+| [dev-z.4.1.8](../bbugyi200.athena.dev-z.4.1.8/README.md) | dev-z hood | waiting |
+| [dev-z.4.1.9](../bbugyi200.athena.dev-z.4.1.9/README.md) | dev-z hood | waiting |
+| [dev-z.4.1.land](../bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z hood | waiting |
+| [dev-z.5](../../sessions/bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | active 2, completed 1 |
+| … and 1 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |
