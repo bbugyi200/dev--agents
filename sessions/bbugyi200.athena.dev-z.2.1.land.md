@@ -9,9 +9,9 @@ Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.2.1](ht
 ```mermaid
 flowchart TD
   n0["dev-z.2.1.land--gate [completed]"]
-  n1["dev-z.2.1.land--plan [active]"]
+  n1["dev-z.2.1.land--plan [completed]"]
   n0 --> n1
-  n2["dev-z.2.1.land--code [active]"]
+  n2["dev-z.2.1.land--code [completed]"]
   n0 --> n2
 ```
 
@@ -20,8 +20,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | dev-z.2.1.land--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-20T11:16:17.786859+00:00 → 2026-12-20T11:16:24.493911+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | dev-z.2.1.land--plan | active | gemini-4-neon-xhigh / agy | 2026-12-20T10:53:53.749735+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.land--plan/chat.md) |
-| <a id="member-code"></a>code | dev-z.2.1.land--code | active | grok-4.6 / grok | 2026-12-20T11:16:54.203827+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | dev-z.2.1.land--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-20T10:53:53.749735+00:00 → 2026-12-20T11:42:08.294969+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | dev-z.2.1.land--code | completed | grok-4.6 / grok | 2026-12-20T11:16:54.203827+00:00 → 2026-12-20T11:42:08.294969+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.land--code/chat.md) |
 
 ## Neighbors
 

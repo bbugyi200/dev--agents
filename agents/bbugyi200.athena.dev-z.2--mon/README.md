@@ -35,7 +35,7 @@
 | [dev-z.2.1.7](../bbugyi200.athena.dev-z.2.1.7/README.md) | descendant | completed |
 | [dev-z.2.1.8](../bbugyi200.athena.dev-z.2.1.8/README.md) | descendant | completed |
 | [dev-z.2.1.9](../bbugyi200.athena.dev-z.2.1.9/README.md) | descendant | completed |
-| [dev-z.2.1.land](../../sessions/bbugyi200.athena.dev-z.2.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [dev-z.2.1.land](../../sessions/bbugyi200.athena.dev-z.2.1.land.md) (session · 3) | descendant | completed 3 |
 | [dev-z.1](../../sessions/bbugyi200.athena.dev-z.1.md) (session · 3) | dev-z hood | active 1, completed 2 |
 | [dev-z.1.1.1](../../sessions/bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z hood | active 1, completed 1 |
 | [dev-z.1.1.10](../bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z hood | completed |

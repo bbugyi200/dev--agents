@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** dev-z.2.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_z_2_1_land__plan-261219_161053.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_z_2_1_land__code-261219_161053.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/bob_cli_sase_block_landing_fixes.md
 
 
