@@ -2,21 +2,21 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.3.1.land
 
-**Global name:** `bbugyi200.athena.dev-z.3.1.land` · **State:** waiting · **Source run:** `run-c1dea11e36b01ba08d885771b5adff63`
+**Global name:** `bbugyi200.athena.dev-z.3.1.land` · **State:** completed · **Source run:** `run-4b2d05881f0014cc237914bac13ae249`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
 ## Summary
 
 - Bead: [dev-z.3.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.3.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261220065401
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-20T16:58:04.650308+00:00 → 2026-12-20T19:08:23.314687+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

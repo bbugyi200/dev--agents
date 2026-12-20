@@ -10,8 +10,8 @@
 
 - Bead: [dev-z.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.md)
 - Epic: [dev-z](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/README.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: opus
+- Provider: claude
 - Timing: 20261219155141
 - Commits: 0
 
@@ -59,6 +59,7 @@
 | [dev-z.3.1.3](../bbugyi200.athena.dev-z.3.1.3/README.md) | dev-z hood | completed |
 | [dev-z.3.1.4](../bbugyi200.athena.dev-z.3.1.4/README.md) | dev-z hood | completed |
 | [dev-z.3.1.land](../../sessions/bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.3.1.land](../bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z hood | completed |
 | [dev-z.5](../bbugyi200.athena.dev-z.5/README.md) | dev-z hood | waiting |
 | [dev-z.6](../bbugyi200.athena.dev-z.6/README.md) | dev-z hood | waiting |
 | [dev-z.land](../bbugyi200.athena.dev-z.land/README.md) | dev-z hood | waiting |
