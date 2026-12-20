@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.4.1.10](../../sessions/bbugyi200.athena.dev-z.4.1.10.md) / dev-z.4.1.10--mon
 
-**Global name:** `bbugyi200.athena.dev-z.4.1.10--mon` · **State:** active · **Source run:** `run-b5744b122d3d21667d7f931b5fb328e8`
+**Global name:** `bbugyi200.athena.dev-z.4.1.10--mon` · **State:** failed · **Source run:** `run-b5744b122d3d21667d7f931b5fb328e8`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
@@ -12,8 +12,12 @@
 - Epic: [dev-z.4.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-20T22:03:00.718039+00:00
+- Timing: 2026-12-20T22:03:00.718039+00:00 → 2026-12-20T22:19:25.337977+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -27,7 +31,7 @@
 | [dev-z.4.1.5](../../sessions/bbugyi200.athena.dev-z.4.1.5.md) (session · 5) | dev-z.4.1 hood | completed 4, failed 1 |
 | [dev-z.4.1.6](../../sessions/bbugyi200.athena.dev-z.4.1.6.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.7](../../sessions/bbugyi200.athena.dev-z.4.1.7.md) (session · 3) | dev-z.4.1 hood | completed 3 |
-| [dev-z.4.1.8](../../sessions/bbugyi200.athena.dev-z.4.1.8.md) (session · 2) | dev-z.4.1 hood | active 1, completed 1 |
+| [dev-z.4.1.8](../../sessions/bbugyi200.athena.dev-z.4.1.8.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.9](../../sessions/bbugyi200.athena.dev-z.4.1.9.md) (session · 3) | dev-z.4.1 hood | completed 2, failed 1 |
 | [dev-z.4.1.land](../bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z.4.1 hood | waiting |
 | [dev-z.4.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
