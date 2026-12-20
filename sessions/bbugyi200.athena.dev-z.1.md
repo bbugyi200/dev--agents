@@ -56,7 +56,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.2.1.8](../agents/bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z hood | completed |
 | [dev-z.2.1.9](../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z hood | completed |
 | [dev-z.2.1.land](bbugyi200.athena.dev-z.2.1.land.md) (session · 3) | dev-z hood | completed 3 |
-| [dev-z.3](../agents/bbugyi200.athena.dev-z.3/README.md) | dev-z hood | waiting |
+| [dev-z.3](bbugyi200.athena.dev-z.3.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.3.1.1](../agents/bbugyi200.athena.dev-z.3.1.1/README.md) | dev-z hood | completed |
+| [dev-z.3.1.2](../agents/bbugyi200.athena.dev-z.3.1.2/README.md) | dev-z hood | active |
+| [dev-z.3.1.3](../agents/bbugyi200.athena.dev-z.3.1.3/README.md) | dev-z hood | waiting |
+| [dev-z.3.1.4](../agents/bbugyi200.athena.dev-z.3.1.4/README.md) | dev-z hood | waiting |
+| [dev-z.3.1.land](../agents/bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z hood | waiting |
 | [dev-z.4](../agents/bbugyi200.athena.dev-z.4/README.md) | dev-z hood | waiting |
 | [dev-z.5](../agents/bbugyi200.athena.dev-z.5/README.md) | dev-z hood | waiting |
 | [dev-z.6](../agents/bbugyi200.athena.dev-z.6/README.md) | dev-z hood | waiting |
