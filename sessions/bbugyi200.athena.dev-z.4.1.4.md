@@ -2,22 +2,25 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.4.1.4
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 2 · Bead: [dev-z.4.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.4.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.4.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.4.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["dev-z.4.1.4--mon [active]"]
-  n1["dev-z.4.1.4--plan [completed]"]
+  n0["dev-z.4.1.4--1 [active]"]
+  n1["dev-z.4.1.4--mon [completed]"]
   n0 --> n1
+  n2["dev-z.4.1.4--plan [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | dev-z.4.1.4--mon | active | gpt-6.3-astra / codex | 2026-12-20T20:37:01.743922+00:00 | 0 | — | — |
+| <a id="member-1"></a>1 | dev-z.4.1.4--1 | active | gpt-6.3-astra / codex | 2026-12-20T20:47:22.516438+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.4--1/prompt.md) | — |
+| <a id="member-mon"></a>mon | dev-z.4.1.4--mon | completed | gpt-6.3-astra / codex | 2026-12-20T20:37:01.743922+00:00 → 2026-12-20T20:47:23.042506+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.4.1.4--mon/chat.md) |
 | <a id="member-plan"></a>plan | dev-z.4.1.4--plan | completed | gpt-6.3-astra / codex | 2026-12-20T20:21:13.281744+00:00 → 2026-12-20T20:37:31.129938+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.4.1.4--plan/chat.md) |
 
 ## Neighbors
@@ -29,11 +32,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.4.1.10](../agents/bbugyi200.athena.dev-z.4.1.10/README.md) | dev-z.4.1 hood | waiting |
 | [dev-z.4.1.2](bbugyi200.athena.dev-z.4.1.2.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.3](bbugyi200.athena.dev-z.4.1.3.md) (session · 3) | dev-z.4.1 hood | completed 3 |
-| [dev-z.4.1.5](bbugyi200.athena.dev-z.4.1.5.md) (session · 4) | dev-z.4.1 hood | active 1, completed 2, failed 1 |
+| [dev-z.4.1.5](bbugyi200.athena.dev-z.4.1.5.md) (session · 5) | dev-z.4.1 hood | completed 4, failed 1 |
 | [dev-z.4.1.6](../agents/bbugyi200.athena.dev-z.4.1.6/README.md) | dev-z.4.1 hood | active |
 | [dev-z.4.1.7](../agents/bbugyi200.athena.dev-z.4.1.7/README.md) | dev-z.4.1 hood | waiting |
 | [dev-z.4.1.8](../agents/bbugyi200.athena.dev-z.4.1.8/README.md) | dev-z.4.1 hood | waiting |
-| [dev-z.4.1.9](../agents/bbugyi200.athena.dev-z.4.1.9/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.9](bbugyi200.athena.dev-z.4.1.9.md) (session · 2) | dev-z.4.1 hood | active 1, completed 1 |
 | [dev-z.4.1.land](../agents/bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z.4.1 hood | waiting |
 | [dev-z.4.](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |

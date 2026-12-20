@@ -2,23 +2,29 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.5.1.2
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 2 · Bead: [dev-z.5.1.2](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.2.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 4 · Bead: [dev-z.5.1.2](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.2.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["dev-z.5.1.2--mon [active]"]
-  n1["dev-z.5.1.2--plan [completed]"]
+  n0["dev-z.5.1.2--mon [completed]"]
+  n1["dev-z.5.1.2--1 [completed]"]
   n0 --> n1
+  n2["dev-z.5.1.2--plan [completed]"]
+  n0 --> n2
+  n3["dev-z.5.1.2--mon-0 [active]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | dev-z.5.1.2--mon | active | gpt-6.3-astra / codex | 2026-12-20T19:54:52.079871+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-z.5.1.2--mon | completed | gpt-6.3-astra / codex | 2026-12-20T19:54:52.079871+00:00 → 2026-12-20T20:43:09.254616+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.5.1.2--mon/chat.md) |
+| <a id="member-1"></a>1 | dev-z.5.1.2--1 | completed | gpt-6.3-astra / codex | 2026-12-20T20:43:08.854075+00:00 → 2026-12-20T20:47:06.397108+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.2--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.2--1/chat.md) |
 | <a id="member-plan"></a>plan | dev-z.5.1.2--plan | completed | gpt-6.3-astra / codex | 2026-12-20T19:38:03.281334+00:00 → 2026-12-20T19:55:33.136456+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.2--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.2--plan/chat.md) |
+| <a id="member-mon-0"></a>mon-0 | dev-z.5.1.2--mon-0 | active | gpt-6.3-astra / codex | 2026-12-20T20:46:07.631044+00:00 | 0 | — | — |
 
 ## Neighbors
 
