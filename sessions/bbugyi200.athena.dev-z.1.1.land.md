@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.1.1](ht
 ```mermaid
 flowchart TD
   n0["dev-z.1.1.land--plan [active]"]
-  n1["dev-z.1.1.land--mon [active]"]
+  n1["dev-z.1.1.land--mon [completed]"]
   n0 --> n1
   n2["dev-z.1.1.land--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-z.1.1.land--plan | active | opus / claude | 2026-12-20T01:53:22.561030+00:00 → 2026-12-20T02:50:52.481666+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1.1.land--plan/chat.md) |
-| <a id="member-mon"></a>mon | dev-z.1.1.land--mon | active | opus / claude | 2026-12-20T02:50:47.116104+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-z.1.1.land--mon | completed | opus / claude | 2026-12-20T02:50:47.116104+00:00 → 2026-12-20T02:53:19.408378+00:00 | 0 | — | — |
 | <a id="member-gate"></a>gate | dev-z.1.1.land--gate | completed | opus / claude | 2026-12-20T02:50:42.484385+00:00 → 2026-12-20T02:50:48.570417+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1.1.land--gate/chat.md) |
 
 ## Neighbors
