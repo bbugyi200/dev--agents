@@ -2,16 +2,16 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-z
 
-**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 38 · **Sessions:** 4 · **States:** active 3, completed 22, failed 1, waiting 12
+**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 38 · **Sessions:** 4 · **States:** active 3, completed 23, failed 1, waiting 11
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [dev-z.1.1.5](../../../../../../agents/bbugyi200.athena.dev-z.1.1.5/README.md) | completed | gpt-6-luna / codex | 2026-12-19T23:28:36.296100+00:00 → 2026-12-20T00:24:23.890290+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.1.1.5/chat.md) |
 | [dev-z.2.1.3](../../../../../../agents/bbugyi200.athena.dev-z.2.1.3/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-19T22:24:39.079012+00:00 → 2026-12-19T23:16:13.692334+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.2.1.3/chat.md) |
 | [dev-z.land](../../../../../../agents/bbugyi200.athena.dev-z.land/README.md) | waiting | gpt-6.3-astra / codex | 20261219155144 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.land/prompt.md) |
-| [dev-z.1.1.10](../../../../../../agents/bbugyi200.athena.dev-z.1.1.10/README.md) | waiting | sonnet / claude | 20261219160314 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.10/prompt.md) |
+| [dev-z.1.1.10](../../../../../../agents/bbugyi200.athena.dev-z.1.1.10/README.md) | completed | sonnet / claude | 2026-12-20T01:33:17.499397+00:00 → 2026-12-20T01:52:56.453244+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.10/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.1.1.10/chat.md) |
 | [dev-z.1--plan](../../../../../../sessions/bbugyi200.athena.dev-z.1.md#member-plan) | active | gpt-6.3-astra / codex | 2026-12-19T20:52:39.232777+00:00 → 2026-12-19T21:01:27.666020+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.1--plan/chat.md) |
-| [dev-z.1.1.land](../../../../../../agents/bbugyi200.athena.dev-z.1.1.land/README.md) | waiting | gpt-6.3-astra / codex | 20261219160315 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.land/prompt.md) |
+| [dev-z.1.1.land](../../../../../../agents/bbugyi200.athena.dev-z.1.1.land/README.md) | waiting | opus / claude | 20261219160315 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.land/prompt.md) |
 | [dev-z.2.1.8](../../../../../../agents/bbugyi200.athena.dev-z.2.1.8/README.md) | waiting | gpt-6-luna / codex | 20261219161049 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.8/prompt.md) |
 | [dev-z.2.1.land](../../../../../../agents/bbugyi200.athena.dev-z.2.1.land/README.md) | waiting | gpt-6.3-astra / codex | 20261219161053 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.land/prompt.md) |
 | [dev-z.1.1.7--plan](../../../../../../sessions/bbugyi200.athena.dev-z.1.1.7.md#member-plan) | completed | muse-spark-1.3-contributor / muse | 2026-12-20T00:24:52.033533+00:00 → 2026-12-20T00:41:35.218944+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.1.1.7--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.1.1.7--plan/chat.md) |
