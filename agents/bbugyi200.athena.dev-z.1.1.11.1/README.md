@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-z.1](../../sessions/bbugyi200.athena.dev-z.1.md) (session · 3) | ancestor | active 1, completed 2 |
-| [dev-z.1.1.11.2](../bbugyi200.athena.dev-z.1.1.11.2/README.md) | dev-z.1.1.11 hood | active |
+| [dev-z.1.1.11.2](../bbugyi200.athena.dev-z.1.1.11.2/README.md) | dev-z.1.1.11 hood | completed |
 | [dev-z.1.1.11.3](../bbugyi200.athena.dev-z.1.1.11.3/README.md) | dev-z.1.1.11 hood | waiting |
 | [dev-z.1.1.11.land](../bbugyi200.athena.dev-z.1.1.11.land/README.md) | dev-z.1.1.11 hood | waiting |
 | [dev-z.1.1.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
