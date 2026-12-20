@@ -46,7 +46,7 @@
 | [dev-z.2.1.5](../bbugyi200.athena.dev-z.2.1.5/README.md) | dev-z hood | completed |
 | [dev-z.2.1.6](../bbugyi200.athena.dev-z.2.1.6/README.md) | dev-z hood | completed |
 | [dev-z.2.1.7](../bbugyi200.athena.dev-z.2.1.7/README.md) | dev-z hood | completed |
-| [dev-z.2.1.8](../bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.8](../bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z hood | completed |
 | [dev-z.2.1.9](../bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z hood | completed |
 | [dev-z.2.1.land](../bbugyi200.athena.dev-z.2.1.land/README.md) | dev-z hood | waiting |
 | [dev-z.4](../bbugyi200.athena.dev-z.4/README.md) | dev-z hood | waiting |

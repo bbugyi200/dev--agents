@@ -49,7 +49,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.2.1.5](../agents/bbugyi200.athena.dev-z.2.1.5/README.md) | dev-z hood | completed |
 | [dev-z.2.1.6](../agents/bbugyi200.athena.dev-z.2.1.6/README.md) | dev-z hood | completed |
 | [dev-z.2.1.7](../agents/bbugyi200.athena.dev-z.2.1.7/README.md) | dev-z hood | completed |
-| [dev-z.2.1.8](../agents/bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z hood | waiting |
+| [dev-z.2.1.8](../agents/bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z hood | completed |
 | [dev-z.2.1.9](../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z hood | completed |
 | [dev-z.2.1.land](../agents/bbugyi200.athena.dev-z.2.1.land/README.md) | dev-z hood | waiting |
 | [dev-z.3](../agents/bbugyi200.athena.dev-z.3/README.md) | dev-z hood | waiting |
