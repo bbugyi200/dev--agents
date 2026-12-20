@@ -25,7 +25,7 @@
 |---|---|---|
 | [dev-z.4](../../sessions/bbugyi200.athena.dev-z.4.md) (session · 3) | ancestor | active 1, completed 2 |
 | [dev-z.4.1.1](../../sessions/bbugyi200.athena.dev-z.4.1.1.md) (session · 3) | dev-z.4.1 hood | completed 3 |
-| [dev-z.4.1.10](../bbugyi200.athena.dev-z.4.1.10/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.10](../../sessions/bbugyi200.athena.dev-z.4.1.10.md) (session · 2) | dev-z.4.1 hood | active 1, completed 1 |
 | [dev-z.4.1.2](../../sessions/bbugyi200.athena.dev-z.4.1.2.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.3](../../sessions/bbugyi200.athena.dev-z.4.1.3.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.4](../../sessions/bbugyi200.athena.dev-z.4.1.4.md) (session · 3) | dev-z.4.1 hood | completed 3 |

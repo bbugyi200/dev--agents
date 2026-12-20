@@ -2,15 +2,17 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.4.1.7
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 2 · Bead: [dev-z.4.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.7.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.4.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.7.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["dev-z.4.1.7--plan [completed]"]
-  n1["dev-z.4.1.7--mon [active]"]
+  n1["dev-z.4.1.7--1 [completed]"]
   n0 --> n1
+  n2["dev-z.4.1.7--mon [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,7 +20,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-z.4.1.7--plan | completed | gpt-6.3-astra / codex | 2026-12-20T21:17:25.088087+00:00 → 2026-12-20T21:34:14.852736+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.7--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.4.1.7--plan/chat.md) |
-| <a id="member-mon"></a>mon | dev-z.4.1.7--mon | active | gpt-6.3-astra / codex | 2026-12-20T21:33:08.247773+00:00 | 0 | — | — |
+| <a id="member-1"></a>1 | dev-z.4.1.7--1 | completed | gpt-6.3-astra / codex | 2026-12-20T21:46:29.933765+00:00 → 2026-12-20T21:49:01.127554+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.7--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.4.1.7--1/chat.md) |
+| <a id="member-mon"></a>mon | dev-z.4.1.7--mon | completed | gpt-6.3-astra / codex | 2026-12-20T21:33:08.247773+00:00 → 2026-12-20T21:46:30.444273+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.4.1.7--mon/chat.md) |
 
 ## Neighbors
 
@@ -26,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-z.4](bbugyi200.athena.dev-z.4.md) (session · 3) | ancestor | active 1, completed 2 |
 | [dev-z.4.1.1](bbugyi200.athena.dev-z.4.1.1.md) (session · 3) | dev-z.4.1 hood | completed 3 |
-| [dev-z.4.1.10](../agents/bbugyi200.athena.dev-z.4.1.10/README.md) | dev-z.4.1 hood | waiting |
+| [dev-z.4.1.10](bbugyi200.athena.dev-z.4.1.10.md) (session · 2) | dev-z.4.1 hood | active 1, completed 1 |
 | [dev-z.4.1.2](bbugyi200.athena.dev-z.4.1.2.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.3](bbugyi200.athena.dev-z.4.1.3.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.4](bbugyi200.athena.dev-z.4.1.4.md) (session · 3) | dev-z.4.1 hood | completed 3 |

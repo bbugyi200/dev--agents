@@ -13,7 +13,7 @@ flowchart TD
   n0 --> n1
   n2["dev-z.5.1.1--1 [completed]"]
   n0 --> n2
-  n3["dev-z.5.1.1--2 [active]"]
+  n3["dev-z.5.1.1--2 [completed]"]
   n0 --> n3
   n4["dev-z.5.1.1--mon-0 [completed]"]
   n0 --> n4
@@ -26,7 +26,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-plan"></a>plan | dev-z.5.1.1--plan | completed | gpt-6.3-astra / codex | 2026-12-20T19:38:11.871329+00:00 → 2026-12-20T19:54:00.259116+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.1--plan/chat.md) |
 | <a id="member-mon"></a>mon | dev-z.5.1.1--mon | completed | gpt-6.3-astra / codex | 2026-12-20T19:53:25.646248+00:00 → 2026-12-20T20:50:47.813431+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.5.1.1--mon/chat.md) |
 | <a id="member-1"></a>1 | dev-z.5.1.1--1 | completed | gpt-6.3-astra / codex | 2026-12-20T20:51:08.526945+00:00 → 2026-12-20T20:55:27.849571+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.1--1/chat.md) |
-| <a id="member-2"></a>2 | dev-z.5.1.1--2 | active | gpt-6.3-astra / codex | 2026-12-20T21:34:15.057002+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.1--2/prompt.md) | — |
+| <a id="member-2"></a>2 | dev-z.5.1.1--2 | completed | gpt-6.3-astra / codex | 2026-12-20T21:34:15.057002+00:00 → 2026-12-20T21:35:57.233782+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.1--2/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.1--2/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | dev-z.5.1.1--mon-0 | completed | gpt-6.3-astra / codex | 2026-12-20T20:54:35.085722+00:00 → 2026-12-20T21:34:15.589079+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.5.1.1--mon-0/chat.md) |
 
 ## Neighbors
@@ -35,7 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-z.5](bbugyi200.athena.dev-z.5.md) (session · 3) | ancestor | active 1, completed 2 |
 | [dev-z.5.1.2](bbugyi200.athena.dev-z.5.1.2.md) (session · 5) | dev-z.5.1 hood | completed 5 |
-| [dev-z.5.1.3](../agents/bbugyi200.athena.dev-z.5.1.3/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.3](bbugyi200.athena.dev-z.5.1.3.md) (session · 2) | dev-z.5.1 hood | active 1, completed 1 |
 | [dev-z.5.1.4](../agents/bbugyi200.athena.dev-z.5.1.4/README.md) | dev-z.5.1 hood | waiting |
 | [dev-z.5.1.5](../agents/bbugyi200.athena.dev-z.5.1.5/README.md) | dev-z.5.1 hood | waiting |
 | [dev-z.5.1.6](../agents/bbugyi200.athena.dev-z.5.1.6/README.md) | dev-z.5.1 hood | waiting |
