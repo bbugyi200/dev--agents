@@ -10,8 +10,8 @@
 
 - Bead: [dev-z.3.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.3.1.4.md)
 - Epic: [dev-z.3.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.3.1.md)
-- Model: gemini-4-hydrogen-xhigh
-- Provider: agy
+- Model: muse-spark-1.3-contributor
+- Provider: muse
 - Timing: 20261220065400
 - Commits: 0
 
@@ -26,7 +26,7 @@
 | [dev-z.3](../../sessions/bbugyi200.athena.dev-z.3.md) (session · 3) | ancestor | completed 3 |
 | [dev-z.3.1.1](../bbugyi200.athena.dev-z.3.1.1/README.md) | dev-z.3.1 hood | completed |
 | [dev-z.3.1.2](../bbugyi200.athena.dev-z.3.1.2/README.md) | dev-z.3.1 hood | completed |
-| [dev-z.3.1.3](../bbugyi200.athena.dev-z.3.1.3/README.md) | dev-z.3.1 hood | waiting |
+| [dev-z.3.1.3](../bbugyi200.athena.dev-z.3.1.3/README.md) | dev-z.3.1 hood | completed |
 | [dev-z.3.1.land](../bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z.3.1 hood | waiting |
 | [dev-z.3.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
