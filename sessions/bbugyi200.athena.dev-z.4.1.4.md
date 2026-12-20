@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.4.1.4](
 
 ```mermaid
 flowchart TD
-  n0["dev-z.4.1.4--1 [active]"]
+  n0["dev-z.4.1.4--1 [completed]"]
   n1["dev-z.4.1.4--mon [completed]"]
   n0 --> n1
   n2["dev-z.4.1.4--plan [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-1"></a>1 | dev-z.4.1.4--1 | active | gpt-6.3-astra / codex | 2026-12-20T20:47:22.516438+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.4--1/prompt.md) | — |
+| <a id="member-1"></a>1 | dev-z.4.1.4--1 | completed | gpt-6.3-astra / codex | 2026-12-20T20:47:22.516438+00:00 → 2026-12-20T20:51:18.872868+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.4--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.4.1.4--1/chat.md) |
 | <a id="member-mon"></a>mon | dev-z.4.1.4--mon | completed | gpt-6.3-astra / codex | 2026-12-20T20:37:01.743922+00:00 → 2026-12-20T20:47:23.042506+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.4.1.4--mon/chat.md) |
 | <a id="member-plan"></a>plan | dev-z.4.1.4--plan | completed | gpt-6.3-astra / codex | 2026-12-20T20:21:13.281744+00:00 → 2026-12-20T20:37:31.129938+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.4.1.4--plan/chat.md) |
 

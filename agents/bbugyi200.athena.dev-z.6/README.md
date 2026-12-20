@@ -65,7 +65,7 @@
 | [dev-z.4.1.10](../bbugyi200.athena.dev-z.4.1.10/README.md) | dev-z hood | waiting |
 | [dev-z.4.1.2](../../sessions/bbugyi200.athena.dev-z.4.1.2.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.4.1.3](../../sessions/bbugyi200.athena.dev-z.4.1.3.md) (session · 3) | dev-z hood | completed 3 |
-| [dev-z.4.1.4](../../sessions/bbugyi200.athena.dev-z.4.1.4.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.4.1.4](../../sessions/bbugyi200.athena.dev-z.4.1.4.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.4.1.5](../../sessions/bbugyi200.athena.dev-z.4.1.5.md) (session · 5) | dev-z hood | completed 4, failed 1 |
 | [dev-z.4.1.6](../bbugyi200.athena.dev-z.4.1.6/README.md) | dev-z hood | active |
 | [dev-z.4.1.7](../bbugyi200.athena.dev-z.4.1.7/README.md) | dev-z hood | waiting |
