@@ -10,8 +10,8 @@
 
 - Bead: [dev-z.1.1.8](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.8.md)
 - Epic: [dev-z.1.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: grok-4.6
+- Provider: grok
 - Timing: 20261219160312
 - Commits: 0
 
@@ -31,7 +31,7 @@
 | [dev-z.1.1.4](../bbugyi200.athena.dev-z.1.1.4/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.5](../bbugyi200.athena.dev-z.1.1.5/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.6](../bbugyi200.athena.dev-z.1.1.6/README.md) | dev-z.1.1 hood | completed |
-| [dev-z.1.1.7](../../sessions/bbugyi200.athena.dev-z.1.1.7.md) (session · 3) | dev-z.1.1 hood | active 1, completed 1, failed 1 |
+| [dev-z.1.1.7](../../sessions/bbugyi200.athena.dev-z.1.1.7.md) (session · 3) | dev-z.1.1 hood | completed 2, failed 1 |
 | [dev-z.1.1.9](../bbugyi200.athena.dev-z.1.1.9/README.md) | dev-z.1.1 hood | waiting |
 | [dev-z.1.1.land](../bbugyi200.athena.dev-z.1.1.land/README.md) | dev-z.1.1 hood | waiting |
 | [dev-z.1.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |

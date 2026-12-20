@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.1.1.7](
 ```mermaid
 flowchart TD
   n0["dev-z.1.1.7--plan [completed]"]
-  n1["dev-z.1.1.7--1 [active]"]
+  n1["dev-z.1.1.7--1 [completed]"]
   n0 --> n1
   n2["dev-z.1.1.7--mon [failed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-z.1.1.7--plan | completed | muse-spark-1.3-contributor / muse | 2026-12-20T00:24:52.033533+00:00 → 2026-12-20T00:41:35.218944+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1.1.7--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1.1.7--plan/chat.md) |
-| <a id="member-1"></a>1 | dev-z.1.1.7--1 | active | muse-spark-1.3-contributor / muse | 2026-12-20T00:43:07.666609+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1.1.7--1/prompt.md) | — |
+| <a id="member-1"></a>1 | dev-z.1.1.7--1 | completed | muse-spark-1.3-contributor / muse | 2026-12-20T00:43:07.666609+00:00 → 2026-12-20T00:55:37.637671+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1.1.7--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1.1.7--1/chat.md) |
 | <a id="member-mon"></a>mon | dev-z.1.1.7--mon | failed | muse-spark-1.3-contributor / muse | 2026-12-20T00:36:42.717154+00:00 → 2026-12-20T00:43:08.078030+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1.1.7--mon/chat.md) |
 
 ## Neighbors
