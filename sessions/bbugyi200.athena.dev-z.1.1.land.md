@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.1.1](ht
 
 ```mermaid
 flowchart TD
-  n0["dev-z.1.1.land--plan [active]"]
+  n0["dev-z.1.1.land--plan [dismissed]"]
   n1["dev-z.1.1.land--mon [completed]"]
   n0 --> n1
   n2["dev-z.1.1.land--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | dev-z.1.1.land--plan | active | opus / claude | 2026-12-20T01:53:22.561030+00:00 → 2026-12-20T02:50:52.481666+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1.1.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | dev-z.1.1.land--plan | dismissed | opus / claude | 2026-12-19T20:53:22.561030 → 2026-12-19T21:50:52.789400 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1.1.land--plan/chat.md) |
 | <a id="member-mon"></a>mon | dev-z.1.1.land--mon | completed | opus / claude | 2026-12-20T02:50:47.116104+00:00 → 2026-12-20T02:53:19.408378+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1.1.land--mon/chat.md) |
 | <a id="member-gate"></a>gate | dev-z.1.1.land--gate | completed | opus / claude | 2026-12-20T02:50:42.484385+00:00 → 2026-12-20T02:50:48.570417+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1.1.land--gate/chat.md) |
 
@@ -28,7 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-z.1](bbugyi200.athena.dev-z.1.md) (session · 3) | ancestor | active 1, completed 2 |
-| [dev-z.1.1.1](bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z.1.1 hood | active 1, completed 1 |
+| [dev-z.1.1.1](bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z.1.1 hood | completed 1, dismissed 1 |
 | [dev-z.1.1.10](../agents/bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.11.1](../agents/bbugyi200.athena.dev-z.1.1.11.1/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.11.2](../agents/bbugyi200.athena.dev-z.1.1.11.2/README.md) | dev-z.1.1 hood | completed |

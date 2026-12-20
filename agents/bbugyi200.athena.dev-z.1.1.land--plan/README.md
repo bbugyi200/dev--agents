@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.1.1.land](../../sessions/bbugyi200.athena.dev-z.1.1.land.md) / dev-z.1.1.land--plan
 
-**Global name:** `bbugyi200.athena.dev-z.1.1.land--plan` · **State:** active · **Source run:** `run-2392e2b2cb48ab8d1ad892d4280cbd69`
+**Global name:** `bbugyi200.athena.dev-z.1.1.land--plan` · **State:** dismissed · **Source run:** `run-2392e2b2cb48ab8d1ad892d4280cbd69`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
@@ -11,7 +11,7 @@
 - Bead: [dev-z.1.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-20T01:53:22.561030+00:00 → 2026-12-20T02:50:52.481666+00:00
+- Timing: 2026-12-19T20:53:22.561030 → 2026-12-19T21:50:52.789400
 - Commits: 0
 
 ## Files
@@ -23,7 +23,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-z.1](../../sessions/bbugyi200.athena.dev-z.1.md) (session · 3) | ancestor | active 1, completed 2 |
-| [dev-z.1.1.1](../../sessions/bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z.1.1 hood | active 1, completed 1 |
+| [dev-z.1.1.1](../../sessions/bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z.1.1 hood | completed 1, dismissed 1 |
 | [dev-z.1.1.10](../bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.11.1](../bbugyi200.athena.dev-z.1.1.11.1/README.md) | dev-z.1.1 hood | completed |
 | [dev-z.1.1.11.2](../bbugyi200.athena.dev-z.1.1.11.2/README.md) | dev-z.1.1 hood | completed |

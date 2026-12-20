@@ -31,9 +31,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.3.1.2](../agents/bbugyi200.athena.dev-z.3.1.2/README.md) | descendant | completed |
 | [dev-z.3.1.3](../agents/bbugyi200.athena.dev-z.3.1.3/README.md) | descendant | completed |
 | [dev-z.3.1.4](../agents/bbugyi200.athena.dev-z.3.1.4/README.md) | descendant | completed |
-| [dev-z.3.1.land](bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [dev-z.3.1.land](bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | descendant | completed 3 |
 | [dev-z.1](bbugyi200.athena.dev-z.1.md) (session · 3) | dev-z hood | active 1, completed 2 |
-| [dev-z.1.1.1](bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z hood | active 1, completed 1 |
+| [dev-z.1.1.1](bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z hood | completed 1, dismissed 1 |
 | [dev-z.1.1.10](../agents/bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z hood | completed |
 | [dev-z.1.1.11.1](../agents/bbugyi200.athena.dev-z.1.1.11.1/README.md) | dev-z hood | completed |
 | [dev-z.1.1.11.2](../agents/bbugyi200.athena.dev-z.1.1.11.2/README.md) | dev-z hood | completed |
@@ -47,7 +47,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.1.1.7](bbugyi200.athena.dev-z.1.1.7.md) (session · 3) | dev-z hood | completed 2, failed 1 |
 | [dev-z.1.1.8](../agents/bbugyi200.athena.dev-z.1.1.8/README.md) | dev-z hood | completed |
 | [dev-z.1.1.9](../agents/bbugyi200.athena.dev-z.1.1.9/README.md) | dev-z hood | completed |
-| [dev-z.1.1.land](bbugyi200.athena.dev-z.1.1.land.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.1.1.land](bbugyi200.athena.dev-z.1.1.land.md) (session · 3) | dev-z hood | completed 2, dismissed 1 |
 | [dev-z.2](bbugyi200.athena.dev-z.2.md) (session · 3) | dev-z hood | active 1, completed 2 |
 | [dev-z.2.1.1](../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | dev-z hood | completed |
 | [dev-z.2.1.10](../agents/bbugyi200.athena.dev-z.2.1.10/README.md) | dev-z hood | completed |
