@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.2.1.11
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 27 · Bead: [dev-z.2.1.11](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.2.1.11.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 28 · Bead: [dev-z.2.1.11](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.2.1.11.md)
 
 ## Lineage
 
@@ -15,52 +15,54 @@ flowchart TD
   n0 --> n2
   n3["dev-z.2.1.11--mon-8 [failed]"]
   n0 --> n3
-  n4["dev-z.2.1.11--8 [completed]"]
+  n4["dev-z.2.1.11--d [completed]"]
   n0 --> n4
-  n5["dev-z.2.1.11--3 [completed]"]
+  n5["dev-z.2.1.11--8 [completed]"]
   n0 --> n5
-  n6["dev-z.2.1.11--mon-b [active]"]
+  n6["dev-z.2.1.11--3 [completed]"]
   n0 --> n6
-  n7["dev-z.2.1.11--mon-6 [failed]"]
+  n7["dev-z.2.1.11--mon-b [completed]"]
   n0 --> n7
-  n8["dev-z.2.1.11--esc_62881aeb [completed]"]
+  n8["dev-z.2.1.11--mon-6 [failed]"]
   n0 --> n8
-  n9["dev-z.2.1.11--mon-0 [failed]"]
+  n9["dev-z.2.1.11--esc_62881aeb [completed]"]
   n0 --> n9
-  n10["dev-z.2.1.11--plan [completed]"]
+  n10["dev-z.2.1.11--mon-0 [failed]"]
   n0 --> n10
-  n11["dev-z.2.1.11--7 [completed]"]
+  n11["dev-z.2.1.11--plan [completed]"]
   n0 --> n11
-  n12["dev-z.2.1.11--mon-5 [failed]"]
+  n12["dev-z.2.1.11--7 [completed]"]
   n0 --> n12
-  n13["dev-z.2.1.11--mon-2 [failed]"]
+  n13["dev-z.2.1.11--mon-5 [failed]"]
   n0 --> n13
-  n14["dev-z.2.1.11--4 [completed]"]
+  n14["dev-z.2.1.11--mon-2 [failed]"]
   n0 --> n14
-  n15["dev-z.2.1.11--mon-7 [failed]"]
+  n15["dev-z.2.1.11--4 [completed]"]
   n0 --> n15
-  n16["dev-z.2.1.11--mon-4 [failed]"]
+  n16["dev-z.2.1.11--mon-7 [failed]"]
   n0 --> n16
-  n17["dev-z.2.1.11--mon-3 [failed]"]
+  n17["dev-z.2.1.11--mon-4 [failed]"]
   n0 --> n17
-  n18["dev-z.2.1.11--c [completed]"]
+  n18["dev-z.2.1.11--mon-3 [failed]"]
   n0 --> n18
-  n19["dev-z.2.1.11--5 [completed]"]
+  n19["dev-z.2.1.11--c [completed]"]
   n0 --> n19
-  n20["dev-z.2.1.11--mon-9 [failed]"]
+  n20["dev-z.2.1.11--5 [completed]"]
   n0 --> n20
-  n21["dev-z.2.1.11--1 [completed]"]
+  n21["dev-z.2.1.11--mon-9 [failed]"]
   n0 --> n21
-  n22["dev-z.2.1.11--9 [completed]"]
+  n22["dev-z.2.1.11--1 [completed]"]
   n0 --> n22
-  n23["dev-z.2.1.11--mon [failed]"]
+  n23["dev-z.2.1.11--9 [completed]"]
   n0 --> n23
-  n24["dev-z.2.1.11--a [completed]"]
+  n24["dev-z.2.1.11--mon [failed]"]
   n0 --> n24
-  n25["dev-z.2.1.11--mon-1 [failed]"]
+  n25["dev-z.2.1.11--a [completed]"]
   n0 --> n25
-  n26["dev-z.2.1.11--6 [completed]"]
+  n26["dev-z.2.1.11--mon-1 [failed]"]
   n0 --> n26
+  n27["dev-z.2.1.11--6 [completed]"]
+  n0 --> n27
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -71,9 +73,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-b"></a>b | dev-z.2.1.11--b | completed | gpt-6.3-astra / codex | 2026-12-20T08:43:15.591106+00:00 → 2026-12-20T08:50:01.961722+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--b/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--b/chat.md) |
 | <a id="member-mon-a"></a>mon-a | dev-z.2.1.11--mon-a | failed | gpt-6.3-astra / codex | 2026-12-20T08:49:11.483635+00:00 → 2026-12-20T08:58:02.777647+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-a/chat.md) |
 | <a id="member-mon-8"></a>mon-8 | dev-z.2.1.11--mon-8 | failed | gpt-6.3-astra / codex | 2026-12-20T07:24:22.064020+00:00 → 2026-12-20T08:23:16.437719+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-8/chat.md) |
+| <a id="member-d"></a>d | dev-z.2.1.11--d | completed | gpt-6.3-astra / codex | 2026-12-20T09:20:46.256148+00:00 → 2026-12-20T09:22:43.923325+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--d/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--d/chat.md) |
 | <a id="member-8"></a>8 | dev-z.2.1.11--8 | completed | gpt-6-luna / codex | 2026-12-20T06:35:18.031952+00:00 → 2026-12-20T06:39:54.227487+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--8/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--8/chat.md) |
 | <a id="member-3"></a>3 | dev-z.2.1.11--3 | completed | gpt-6-luna / codex | 2026-12-20T05:12:38.182407+00:00 → 2026-12-20T05:19:13.004532+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--3/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--3/chat.md) |
-| <a id="member-mon-b"></a>mon-b | dev-z.2.1.11--mon-b | active | gpt-6.3-astra / codex | 2026-12-20T09:02:57.365812+00:00 | 0 | — | — |
+| <a id="member-mon-b"></a>mon-b | dev-z.2.1.11--mon-b | completed | gpt-6.3-astra / codex | 2026-12-20T09:02:57.365812+00:00 → 2026-12-20T09:20:46.566305+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-b/chat.md) |
 | <a id="member-mon-6"></a>mon-6 | dev-z.2.1.11--mon-6 | failed | gpt-6-luna / codex | 2026-12-20T06:32:06.868680+00:00 → 2026-12-20T06:35:18.300520+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-6/chat.md) |
 | <a id="member-esc_62881aeb"></a>esc\_62881aeb | dev-z.2.1.11--esc\_62881aeb | completed | gpt-6.3-astra / codex | 2026-12-20T07:10:26.278719+00:00 → 2026-12-20T07:25:20.142108+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.2.1.11--esc_62881aeb/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--esc_62881aeb/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | dev-z.2.1.11--mon-0 | failed | gpt-6-luna / codex | 2026-12-20T04:49:06.274441+00:00 → 2026-12-20T04:59:11.496692+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.2.1.11--mon-0/chat.md) |
@@ -102,7 +105,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.2](bbugyi200.athena.dev-z.2.md) (session · 3) | ancestor | active 1, completed 2 |
 | [dev-z.2.1.1](../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.10](../agents/bbugyi200.athena.dev-z.2.1.10/README.md) | dev-z.2.1 hood | completed |
-| [dev-z.2.1.12](../agents/bbugyi200.athena.dev-z.2.1.12/README.md) | dev-z.2.1 hood | waiting |
+| [dev-z.2.1.12](bbugyi200.athena.dev-z.2.1.12.md) (session · 5) | dev-z.2.1 hood | completed 5 |
 | [dev-z.2.1.2](../agents/bbugyi200.athena.dev-z.2.1.2/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.3](../agents/bbugyi200.athena.dev-z.2.1.3/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.4](../agents/bbugyi200.athena.dev-z.2.1.4/README.md) | dev-z.2.1 hood | completed |
@@ -111,6 +114,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.2.1.7](../agents/bbugyi200.athena.dev-z.2.1.7/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.8](../agents/bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.9](../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z.2.1 hood | completed |
-| [dev-z.2.1.land](../agents/bbugyi200.athena.dev-z.2.1.land/README.md) | dev-z.2.1 hood | waiting |
+| [dev-z.2.1.land](bbugyi200.athena.dev-z.2.1.land.md) (session · 3) | dev-z.2.1 hood | active 2, completed 1 |
 | [dev-z.2.](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
