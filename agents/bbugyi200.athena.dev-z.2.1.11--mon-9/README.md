@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.2.1.11](../../sessions/bbugyi200.athena.dev-z.2.1.11.md) / dev-z.2.1.11--mon-9
 
-**Global name:** `bbugyi200.athena.dev-z.2.1.11--mon-9` · **State:** active · **Source run:** `run-b72934d64be9dd77e758c2bff24adc02`
+**Global name:** `bbugyi200.athena.dev-z.2.1.11--mon-9` · **State:** failed · **Source run:** `run-b72934d64be9dd77e758c2bff24adc02`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
@@ -11,8 +11,12 @@
 - Bead: [dev-z.2.1.11](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.2.1.11.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-20T08:31:55.451752+00:00
+- Timing: 2026-12-20T08:31:55.451752+00:00 → 2026-12-20T08:43:15.692545+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
