@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-z
 
-**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 194 · **Sessions:** 32 · **States:** active 8, completed 151, dismissed 2, failed 26, waiting 7
+**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 194 · **Sessions:** 32 · **States:** active 8, completed 152, dismissed 2, failed 26, waiting 6
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -159,7 +159,7 @@
 | [dev-z.2--mon](../../../../../../sessions/bbugyi200.athena.dev-z.2.md#member-mon) | completed | gpt-6.3-astra / codex | 2026-12-19T21:09:18.448874+00:00 → 2026-12-19T21:13:27.158530+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-z.2--mon/chat.md) |
 | [dev-z.4.1.10--mon](../../../../../../sessions/bbugyi200.athena.dev-z.4.1.10.md#member-mon) | failed | gpt-6.3-astra / codex | 2026-12-20T22:03:00.718039+00:00 → 2026-12-20T22:19:25.337977+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-z.4.1.10--mon/chat.md) |
 | [dev-z.4.1.1--plan](../../../../../../sessions/bbugyi200.athena.dev-z.4.1.1.md#member-plan) | completed | gpt-6.3-astra / codex | 2026-12-20T19:21:27.742790+00:00 → 2026-12-20T19:39:14.288702+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.4.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.4.1.1--plan/chat.md) |
-| [dev-z.6.1.5](../../../../../../agents/bbugyi200.athena.dev-z.6.1.5/README.md) | waiting | gpt-6-luna / codex | 20261221073325 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.6.1.5/prompt.md) |
+| [dev-z.6.1.5](../../../../../../agents/bbugyi200.athena.dev-z.6.1.5/README.md) | completed | gpt-6-luna / codex | 2026-12-21T16:00:40.552977+00:00 → 2026-12-21T18:10:29.431975+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.6.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.6.1.5/chat.md) |
 | [dev-z.2.1.11--mon-9](../../../../../../sessions/bbugyi200.athena.dev-z.2.1.11.md#member-mon-9) | failed | gpt-6.3-astra / codex | 2026-12-20T08:31:55.451752+00:00 → 2026-12-20T08:43:15.692545+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-z.2.1.11--mon-9/chat.md) |
 | [dev-z.5.1.4--1](../../../../../../sessions/bbugyi200.athena.dev-z.5.1.4.md#member-1) | completed | grok-4.6 / grok | 2026-12-21T00:39:57.571789+00:00 → 2026-12-21T00:54:31.163436+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.5.1.4--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.5.1.4--1/chat.md) |
 | [dev-z.5.1.6--mon-5](../../../../../../sessions/bbugyi200.athena.dev-z.5.1.6.md#member-mon-5) | failed | gpt-6-luna / codex | 2026-12-21T04:51:24.524946+00:00 → 2026-12-21T05:30:22.020667+00:00 | 0 | — |
