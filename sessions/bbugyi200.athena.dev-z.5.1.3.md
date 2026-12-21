@@ -43,7 +43,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.5.1.1](bbugyi200.athena.dev-z.5.1.1.md) (session · 5) | dev-z.5.1 hood | completed 5 |
 | [dev-z.5.1.2](bbugyi200.athena.dev-z.5.1.2.md) (session · 5) | dev-z.5.1 hood | completed 5 |
 | [dev-z.5.1.4](bbugyi200.athena.dev-z.5.1.4.md) (session · 2) | dev-z.5.1 hood | active 1, completed 1 |
-| [dev-z.5.1.5](../agents/bbugyi200.athena.dev-z.5.1.5/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.5](../agents/bbugyi200.athena.dev-z.5.1.5/README.md) | dev-z.5.1 hood | completed |
 | [dev-z.5.1.6](../agents/bbugyi200.athena.dev-z.5.1.6/README.md) | dev-z.5.1 hood | waiting |
 | [dev-z.5.1.7](../agents/bbugyi200.athena.dev-z.5.1.7/README.md) | dev-z.5.1 hood | waiting |
 | [dev-z.5.1.land](../agents/bbugyi200.athena.dev-z.5.1.land/README.md) | dev-z.5.1 hood | waiting |
