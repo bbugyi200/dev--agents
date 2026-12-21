@@ -24,5 +24,5 @@
 |---|---|---|
 | [dev-1d.1.1](../../sessions/bbugyi200.athena.dev-1d.1.1.md) (session · 2) | descendant | completed 2 |
 | [dev-1d.1.2](../bbugyi200.athena.dev-1d.1.2/README.md) | descendant | completed |
-| [dev-1d.1.3](../bbugyi200.athena.dev-1d.1.3/README.md) | descendant | waiting |
+| [dev-1d.1.3](../bbugyi200.athena.dev-1d.1.3/README.md) | descendant | completed |
 | [dev-1d.1.land](../bbugyi200.athena.dev-1d.1.land/README.md) | descendant | waiting |
