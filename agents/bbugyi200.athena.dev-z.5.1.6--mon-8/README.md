@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.5.1.6](../../sessions/bbugyi200.athena.dev-z.5.1.6.md) / dev-z.5.1.6--mon-8
 
-**Global name:** `bbugyi200.athena.dev-z.5.1.6--mon-8` · **State:** active · **Source run:** `run-18ca1d8193361de882738a18ec12bf9a`
+**Global name:** `bbugyi200.athena.dev-z.5.1.6--mon-8` · **State:** completed · **Source run:** `run-18ca1d8193361de882738a18ec12bf9a`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
@@ -11,7 +11,7 @@
 - Bead: [dev-z.5.1.6](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.6.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-21T07:49:09.313692+00:00
+- Timing: 2026-12-21T07:49:09.313692+00:00 → 2026-12-21T08:35:17.160952+00:00
 - Commits: 0
 
 ## Neighbors
@@ -24,7 +24,7 @@
 | [dev-z.5.1.3](../../sessions/bbugyi200.athena.dev-z.5.1.3.md) (session · 7) | dev-z.5.1 hood | completed 7 |
 | [dev-z.5.1.4](../../sessions/bbugyi200.athena.dev-z.5.1.4.md) (session · 5) | dev-z.5.1 hood | completed 4, failed 1 |
 | [dev-z.5.1.5](../bbugyi200.athena.dev-z.5.1.5/README.md) | dev-z.5.1 hood | completed |
-| [dev-z.5.1.7](../bbugyi200.athena.dev-z.5.1.7/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.7](../../sessions/bbugyi200.athena.dev-z.5.1.7.md) (session · 2) | dev-z.5.1 hood | active 2 |
 | [dev-z.5.1.land](../bbugyi200.athena.dev-z.5.1.land/README.md) | dev-z.5.1 hood | waiting |
 | [dev-z.5.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
