@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.6.1.9](../../sessions/bbugyi200.athena.dev-z.6.1.9.md) / dev-z.6.1.9--mon
 
-**Global name:** `bbugyi200.athena.dev-z.6.1.9--mon` · **State:** active · **Source run:** `run-d2436cf64efac209042a198f957117e4`
+**Global name:** `bbugyi200.athena.dev-z.6.1.9--mon` · **State:** failed · **Source run:** `run-d2436cf64efac209042a198f957117e4`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
@@ -12,7 +12,7 @@
 - Epic: [dev-z.6.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.6.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-21T18:48:50.626178+00:00
+- Timing: 2026-12-21T18:48:50.626178+00:00 → 2026-12-21T19:27:33.534076+00:00
 - Commits: 0
 
 ## Neighbors
