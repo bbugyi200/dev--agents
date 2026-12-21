@@ -27,4 +27,4 @@
 | [dev-1f.2](../bbugyi200.athena.dev-1f.2/README.md) | dev-1f hood | completed |
 | [dev-1f.3](../bbugyi200.athena.dev-1f.3/README.md) | dev-1f hood | completed |
 | [dev-1f.4](../bbugyi200.athena.dev-1f.4/README.md) | dev-1f hood | completed |
-| [dev-1f.land](../bbugyi200.athena.dev-1f.land/README.md) | dev-1f hood | waiting |
+| [dev-1f.land](../../sessions/bbugyi200.athena.dev-1f.land.md) (session · 3) | dev-1f hood | active 2, completed 1 |
