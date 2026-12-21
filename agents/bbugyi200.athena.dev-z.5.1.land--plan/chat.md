@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** dev-z.5.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_z_5_1_land__plan-261220_143727.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_z_5_1_land__code-261220_143727.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/mac_capture_bare_target_preload.md
 
 
