@@ -81,6 +81,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.5.1.3](bbugyi200.athena.dev-z.5.1.3.md) (session · 7) | dev-z hood | completed 7 |
 | [dev-z.5.1.4](bbugyi200.athena.dev-z.5.1.4.md) (session · 5) | dev-z hood | completed 4, failed 1 |
 | [dev-z.5.1.5](../agents/bbugyi200.athena.dev-z.5.1.5/README.md) | dev-z hood | completed |
-| [dev-z.5.1.6](bbugyi200.athena.dev-z.5.1.6.md) (session · 3) | dev-z hood | active 1, completed 1, failed 1 |
+| [dev-z.5.1.6](bbugyi200.athena.dev-z.5.1.6.md) (session · 6) | dev-z hood | active 1, completed 3, failed 2 |
 | [dev-z.5.1.7](../agents/bbugyi200.athena.dev-z.5.1.7/README.md) | dev-z hood | waiting |
 | … and 3 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |
