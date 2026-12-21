@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** dev-1d.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_1d_1_land__plan-261221_134126.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_1d_1_land__code-261221_134126.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_task_link_agent_marks.md
 
 

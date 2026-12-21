@@ -12,7 +12,7 @@
 | [1p7](hoods/1p7/README.md) | 1 | 0 | completed 1 |
 | [chop](hoods/chop/README.md) | 2 | 0 | active 1, completed 1 |
 | [dev-1](hoods/dev-1/README.md) | 8 | 2 | active 2, completed 4, dismissed 2 |
-| [dev-1d](hoods/dev-1d/README.md) | 11 | 3 | active 2, completed 9 |
+| [dev-1d](hoods/dev-1d/README.md) | 11 | 3 | completed 11 |
 | [dev-1e](hoods/dev-1e/README.md) | 21 | 3 | active 1, completed 14, failed 5, waiting 1 |
 | [dev-1f](hoods/dev-1f/README.md) | 8 | 1 | active 2, completed 6 |
 | [dev-1g](hoods/dev-1g/README.md) | 6 | 1 | completed 5, failed 1 |
