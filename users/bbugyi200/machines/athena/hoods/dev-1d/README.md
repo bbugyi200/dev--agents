@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-1d
 
-**Global hood:** `bbugyi200.athena.dev-1d` · **Runs:** 9 · **Sessions:** 2 · **States:** completed 6, waiting 3
+**Global hood:** `bbugyi200.athena.dev-1d` · **Runs:** 9 · **Sessions:** 2 · **States:** completed 7, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -14,4 +14,4 @@
 | [dev-1d.1.land](../../../../../../agents/bbugyi200.athena.dev-1d.1.land/README.md) | waiting | gpt-6.3-astra / codex | 20261221134126 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1d.1.land/prompt.md) |
 | [dev-1d.1.1--plan](../../../../../../sessions/bbugyi200.athena.dev-1d.1.1.md#member-plan) | completed | gpt-6-luna / codex | 2026-12-21T18:45:20.794216+00:00 → 2026-12-21T19:48:47.056226+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1d.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-1d.1.1--plan/chat.md) |
 | [dev-1d--plan](../../../../../../sessions/bbugyi200.athena.dev-1d.md#member-plan) | completed | opus / claude | 2026-12-21T18:10:30.117691+00:00 → 2026-12-21T18:38:46.293885+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1d--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-1d--plan/chat.md) |
-| [dev-1d.1.2](../../../../../../agents/bbugyi200.athena.dev-1d.1.2/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261221134124 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1d.1.2/prompt.md) |
+| [dev-1d.1.2](../../../../../../agents/bbugyi200.athena.dev-1d.1.2/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-21T20:10:32.851331+00:00 → 2026-12-21T21:01:19.496831+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1d.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-1d.1.2/chat.md) |
