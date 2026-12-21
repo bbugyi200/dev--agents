@@ -2,23 +2,29 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.5.1.4
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 2 · Bead: [dev-z.5.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.4.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 4 · Bead: [dev-z.5.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.4.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["dev-z.5.1.4--plan [completed]"]
-  n1["dev-z.5.1.4--mon [active]"]
+  n0["dev-z.5.1.4--mon-0 [active]"]
+  n1["dev-z.5.1.4--plan [completed]"]
   n0 --> n1
+  n2["dev-z.5.1.4--1 [completed]"]
+  n0 --> n2
+  n3["dev-z.5.1.4--mon [failed]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
+| <a id="member-mon-0"></a>mon-0 | dev-z.5.1.4--mon-0 | active | grok-4.6 / grok | 2026-12-21T00:53:33.801477+00:00 | 0 | — | — |
 | <a id="member-plan"></a>plan | dev-z.5.1.4--plan | completed | grok-4.6 / grok | 2026-12-20T23:28:48.499719+00:00 → 2026-12-21T00:12:43.939274+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.4--plan/chat.md) |
-| <a id="member-mon"></a>mon | dev-z.5.1.4--mon | active | grok-4.6 / grok | 2026-12-21T00:11:28.148900+00:00 | 0 | — | — |
+| <a id="member-1"></a>1 | dev-z.5.1.4--1 | completed | grok-4.6 / grok | 2026-12-21T00:39:57.571789+00:00 → 2026-12-21T00:54:31.163436+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.4--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.4--1/chat.md) |
+| <a id="member-mon"></a>mon | dev-z.5.1.4--mon | failed | grok-4.6 / grok | 2026-12-21T00:11:28.148900+00:00 → 2026-12-21T00:39:57.759153+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.5.1.4--mon/chat.md) |
 
 ## Neighbors
 
