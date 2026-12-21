@@ -1,0 +1,7 @@
+- **PLAN:**
+  [202612/agent_evidence_links.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/agent_evidence_links.md)
+- **AGENTS:**
+  - [bbugyi200.athena.dev-1f.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.1/README.md)
+
+#gh:gh_bbugyi200__dev %id(dev-1f.1, bead=dev-1f.1) %clan(dev-1f, tribe=epic,
+summary_script=sase_clan_summary_epic) %model:@medium %auto #bd/work_phase_bead:dev-1f.1
