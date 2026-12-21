@@ -72,5 +72,5 @@
 | [dev-z.4.1.8](../../sessions/bbugyi200.athena.dev-z.4.1.8.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.4.1.9](../../sessions/bbugyi200.athena.dev-z.4.1.9.md) (session · 3) | dev-z hood | completed 2, failed 1 |
 | [dev-z.4.1.land](../../sessions/bbugyi200.athena.dev-z.4.1.land.md) (session · 4) | dev-z hood | active 3, completed 1 |
-| [dev-z.5](../../sessions/bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | active 1, completed 2 |
-| … and 9 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |
+| [dev-z.4.1.land](../bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z hood | active |
+| … and 10 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |

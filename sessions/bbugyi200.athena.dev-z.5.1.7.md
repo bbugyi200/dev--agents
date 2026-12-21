@@ -2,15 +2,17 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.5.1.7
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 2 · Bead: [dev-z.5.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.7.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.5.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.7.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["dev-z.5.1.7--esc_7188fb2f [active]"]
-  n1["dev-z.5.1.7--plan [active]"]
+  n1["dev-z.5.1.7--plan [completed]"]
   n0 --> n1
+  n2["dev-z.5.1.7--mon [active]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,7 +20,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-esc_7188fb2f"></a>esc\_7188fb2f | dev-z.5.1.7--esc\_7188fb2f | active | gpt-6.3-astra / codex | 2026-12-21T08:45:04.812707+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.7--esc_7188fb2f/prompt.md) | — |
-| <a id="member-plan"></a>plan | dev-z.5.1.7--plan | active | gpt-6-luna / codex | 2026-12-21T08:38:21.516896+00:00 → 2026-12-21T08:41:28.457530+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.7--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.7--plan/chat.md) |
+| <a id="member-plan"></a>plan | dev-z.5.1.7--plan | completed | opus / claude | 2026-12-21T10:12:59.711104+00:00 → 2026-12-21T10:19:29.768396+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.5.1.7--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.5.1.7--plan/chat.md) |
+| <a id="member-mon"></a>mon | dev-z.5.1.7--mon | active | opus / claude | 2026-12-21T10:18:26.841144+00:00 | 0 | — | — |
 
 ## Neighbors
 

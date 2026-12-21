@@ -34,5 +34,6 @@
 | [dev-z.4.1.7](../../sessions/bbugyi200.athena.dev-z.4.1.7.md) (session · 3) | dev-z.4.1 hood | completed 3 |
 | [dev-z.4.1.9](../../sessions/bbugyi200.athena.dev-z.4.1.9.md) (session · 3) | dev-z.4.1 hood | completed 2, failed 1 |
 | [dev-z.4.1.land](../../sessions/bbugyi200.athena.dev-z.4.1.land.md) (session · 4) | dev-z.4.1 hood | active 3, completed 1 |
+| [dev-z.4.1.land](../bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z.4.1 hood | active |
 | [dev-z.4.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |

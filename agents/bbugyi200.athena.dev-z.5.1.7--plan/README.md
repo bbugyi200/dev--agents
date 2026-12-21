@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.5.1.7](../../sessions/bbugyi200.athena.dev-z.5.1.7.md) / dev-z.5.1.7--plan
 
-**Global name:** `bbugyi200.athena.dev-z.5.1.7--plan` · **State:** active · **Source run:** `run-a08a3086547875c0345142b0a03a75a7`
+**Global name:** `bbugyi200.athena.dev-z.5.1.7--plan` · **State:** completed · **Source run:** `run-7492e6726ba8fe521c61e6eb6ad5a45f`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
 ## Summary
 
 - Bead: [dev-z.5.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.7.md)
-- Epic: [dev-z.5.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 2026-12-21T08:38:21.516896+00:00 → 2026-12-21T08:41:28.457530+00:00
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-21T10:12:59.711104+00:00 → 2026-12-21T10:19:29.768396+00:00
 - Commits: 0
 
 ## Files
