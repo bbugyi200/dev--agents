@@ -22,6 +22,6 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.dev-1c.cdx](../bbugyi200.athena.research.dev-1c.cdx/README.md) | research.dev-1c hood | completed |
-| [research.dev-1c.cld](../bbugyi200.athena.research.dev-1c.cld/README.md) | research.dev-1c hood | active |
+| [research.dev-1c.cld](../bbugyi200.athena.research.dev-1c.cld/README.md) | research.dev-1c hood | completed |
 | [research.dev-1c.final](../bbugyi200.athena.research.dev-1c.final/README.md) | research.dev-1c hood | waiting |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
