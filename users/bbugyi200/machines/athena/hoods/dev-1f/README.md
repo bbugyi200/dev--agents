@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-1f
 
-**Global hood:** `bbugyi200.athena.dev-1f` · **Runs:** 6 · **Sessions:** 0 · **States:** active 1, completed 1, waiting 4
+**Global hood:** `bbugyi200.athena.dev-1f` · **Runs:** 6 · **Sessions:** 0 · **States:** completed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [dev-1f.2](../../../../../../agents/bbugyi200.athena.dev-1f.2/README.md) | active | gpt-6-luna / codex | 2026-12-21T19:04:05.313345+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1f.2/prompt.md) |
+| [dev-1f.2](../../../../../../agents/bbugyi200.athena.dev-1f.2/README.md) | completed | gpt-6-luna / codex | 2026-12-21T19:04:05.313345+00:00 → 2026-12-21T20:30:40.215056+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1f.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-1f.2/chat.md) |
 | [dev-1f.4](../../../../../../agents/bbugyi200.athena.dev-1f.4/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261221134804 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1f.4/prompt.md) |
 | [dev-1f.5](../../../../../../agents/bbugyi200.athena.dev-1f.5/README.md) | waiting | gpt-6-luna / codex | 20261221134805 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1f.5/prompt.md) |
 | [dev-1f.1](../../../../../../agents/bbugyi200.athena.dev-1f.1/README.md) | completed | gpt-6-luna / codex | 2026-12-21T19:11:58.881735+00:00 → 2026-12-21T20:01:20.084743+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-1f.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-1f.1/chat.md) |
