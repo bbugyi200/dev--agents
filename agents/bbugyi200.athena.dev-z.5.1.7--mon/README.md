@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.5.1.7](../../sessions/bbugyi200.athena.dev-z.5.1.7.md) / dev-z.5.1.7--mon
 
-**Global name:** `bbugyi200.athena.dev-z.5.1.7--mon` · **State:** active · **Source run:** `run-ff280e5f9e213279f9ef784b1d836921`
+**Global name:** `bbugyi200.athena.dev-z.5.1.7--mon` · **State:** completed · **Source run:** `run-ff280e5f9e213279f9ef784b1d836921`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
@@ -11,8 +11,12 @@
 - Bead: [dev-z.5.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.5.1.7.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-21T10:18:26.841144+00:00
+- Timing: 2026-12-21T10:18:26.841144+00:00 → 2026-12-21T11:01:12.743195+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -25,6 +29,6 @@
 | [dev-z.5.1.4](../../sessions/bbugyi200.athena.dev-z.5.1.4.md) (session · 5) | dev-z.5.1 hood | completed 4, failed 1 |
 | [dev-z.5.1.5](../bbugyi200.athena.dev-z.5.1.5/README.md) | dev-z.5.1 hood | completed |
 | [dev-z.5.1.6](../../sessions/bbugyi200.athena.dev-z.5.1.6.md) (session · 21) | dev-z.5.1 hood | completed 12, failed 9 |
-| [dev-z.5.1.land](../bbugyi200.athena.dev-z.5.1.land/README.md) | dev-z.5.1 hood | waiting |
+| [dev-z.5.1.land](../../sessions/bbugyi200.athena.dev-z.5.1.land.md) (session · 3) | dev-z.5.1 hood | active 2, completed 1 |
 | [dev-z.5.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
