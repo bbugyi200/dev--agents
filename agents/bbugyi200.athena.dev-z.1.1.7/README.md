@@ -1,38 +1,6 @@
-# Agent: dev-z.1.1.7
+# Moved to sessions/bbugyi200.athena.dev-z.1.1.7.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.1.1.7
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.dev-z.1.1.7` · **State:** waiting · **Source run:** `run-3199a7a1f3841c88d2990de35191598f`
-
-**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
-
-## Summary
-
-- Bead: [dev-z.1.1.7](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.7.md)
-- Epic: [dev-z.1.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.1.1.md)
-- Model: muse-spark-1.3-contributor
-- Provider: muse
-- Timing: 20261219160311
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [dev-z.1](../../sessions/bbugyi200.athena.dev-z.1.md) (session · 3) | ancestor | active 1, completed 2 |
-| [dev-z.1.1.1](../../sessions/bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z.1.1 hood | active 1, completed 1 |
-| [dev-z.1.1.10](../bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z.1.1 hood | waiting |
-| [dev-z.1.1.2](../bbugyi200.athena.dev-z.1.1.2/README.md) | dev-z.1.1 hood | completed |
-| [dev-z.1.1.3](../bbugyi200.athena.dev-z.1.1.3/README.md) | dev-z.1.1 hood | completed |
-| [dev-z.1.1.4](../bbugyi200.athena.dev-z.1.1.4/README.md) | dev-z.1.1 hood | completed |
-| [dev-z.1.1.5](../bbugyi200.athena.dev-z.1.1.5/README.md) | dev-z.1.1 hood | completed |
-| [dev-z.1.1.6](../bbugyi200.athena.dev-z.1.1.6/README.md) | dev-z.1.1 hood | completed |
-| [dev-z.1.1.8](../bbugyi200.athena.dev-z.1.1.8/README.md) | dev-z.1.1 hood | waiting |
-| [dev-z.1.1.9](../bbugyi200.athena.dev-z.1.1.9/README.md) | dev-z.1.1 hood | waiting |
-| [dev-z.1.1.land](../bbugyi200.athena.dev-z.1.1.land/README.md) | dev-z.1.1 hood | waiting |
-| [dev-z.1.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
-| [dev-z.](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.athena.dev-z.1.1.7.md`](../../sessions/bbugyi200.athena.dev-z.1.1.7.md).
+First turn: [`agents/bbugyi200.athena.dev-z.1.1.7--plan/README.md`](../bbugyi200.athena.dev-z.1.1.7--plan/README.md).

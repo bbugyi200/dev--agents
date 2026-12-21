@@ -85,5 +85,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.5.1.6](bbugyi200.athena.dev-z.5.1.6.md) (session · 21) | dev-z hood | completed 12, failed 9 |
 | [dev-z.5.1.7](bbugyi200.athena.dev-z.5.1.7.md) (session · 4) | dev-z hood | active 1, completed 3 |
 | [dev-z.5.1.land](bbugyi200.athena.dev-z.5.1.land.md) (session · 3) | dev-z hood | completed 3 |
-| [dev-z.6](../agents/bbugyi200.athena.dev-z.6/README.md) | dev-z hood | waiting |
-| [dev-z.land](../agents/bbugyi200.athena.dev-z.land/README.md) | dev-z hood | waiting |
+| [dev-z.6](bbugyi200.athena.dev-z.6.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.6.1.1](bbugyi200.athena.dev-z.6.1.1.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.6.1.10](../agents/bbugyi200.athena.dev-z.6.1.10/README.md) | dev-z hood | waiting |
+| [dev-z.6.1.2](../agents/bbugyi200.athena.dev-z.6.1.2/README.md) | dev-z hood | completed |
+| [dev-z.6.1.3](../agents/bbugyi200.athena.dev-z.6.1.3/README.md) | dev-z hood | active |
+| [dev-z.6.1.4](../agents/bbugyi200.athena.dev-z.6.1.4/README.md) | dev-z hood | waiting |
+| [dev-z.6.1.5](../agents/bbugyi200.athena.dev-z.6.1.5/README.md) | dev-z hood | waiting |
+| … and 6 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |
