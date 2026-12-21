@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.4.1.land
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.4.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 4 · Bead: [dev-z.4.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.4.1.md)
 
 ## Lineage
 
@@ -13,6 +13,8 @@ flowchart TD
   n0 --> n1
   n2["dev-z.4.1.land--gate [completed]"]
   n0 --> n2
+  n3["dev-z.4.1.land--mon [active]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -20,8 +22,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-z.4.1.land--plan | active | opus / claude | 2026-12-20T22:28:35.048411+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.4.1.land--plan/chat.md) |
-| <a id="member-code"></a>code | dev-z.4.1.land--code | active | gpt-6.3-astra / codex | 2026-12-20T23:11:09.496323+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | dev-z.4.1.land--code | active | gpt-6.3-astra / codex | 2026-12-20T23:11:09.496323+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.4.1.land--code/chat.md) |
 | <a id="member-gate"></a>gate | dev-z.4.1.land--gate | completed | opus / claude | 2026-12-20T23:10:27.596054+00:00 → 2026-12-20T23:10:34.900839+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.4.1.land--gate/chat.md) |
+| <a id="member-mon"></a>mon | dev-z.4.1.land--mon | active | gpt-6.3-astra / codex | 2026-12-20T23:28:57.695645+00:00 | 0 | — | — |
 
 ## Variables
 

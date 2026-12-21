@@ -14,6 +14,10 @@
 - Timing: 2026-12-20T23:11:09.496323+00:00
 - Commits: 0
 
+## Files
+
+[Chat](chat.md)
+
 ## Neighbors
 
 | Agent | Relation | State |
