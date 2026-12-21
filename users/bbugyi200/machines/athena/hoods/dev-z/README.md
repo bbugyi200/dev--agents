@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-z
 
-**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 194 · **Sessions:** 32 · **States:** active 8, completed 152, dismissed 2, failed 26, waiting 6
+**Global hood:** `bbugyi200.athena.dev-z` · **Runs:** 194 · **Sessions:** 32 · **States:** active 8, completed 153, dismissed 2, failed 26, waiting 5
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -198,5 +198,5 @@
 | [dev-z.4.1.5--1](../../../../../../sessions/bbugyi200.athena.dev-z.4.1.5.md#member-1) | completed | gpt-6.3-astra / codex | 2026-12-20T20:26:36.504492+00:00 → 2026-12-20T20:34:22.994189+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.4.1.5--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.4.1.5--1/chat.md) |
 | [dev-z.4.1.5--mon](../../../../../../sessions/bbugyi200.athena.dev-z.4.1.5.md#member-mon) | failed | gpt-6.3-astra / codex | 2026-12-20T20:11:16.914922+00:00 → 2026-12-20T20:26:36.561000+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-z.4.1.5--mon/chat.md) |
 | [dev-z.5.1.7--mon](../../../../../../sessions/bbugyi200.athena.dev-z.5.1.7.md#member-mon) | completed | opus / claude | 2026-12-21T10:18:26.841144+00:00 → 2026-12-21T11:01:12.743195+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-z.5.1.7--mon/chat.md) |
-| [dev-z.6.1.7](../../../../../../agents/bbugyi200.athena.dev-z.6.1.7/README.md) | waiting | grok-4.6 / grok | 20261221073326 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.6.1.7/prompt.md) |
+| [dev-z.6.1.7](../../../../../../agents/bbugyi200.athena.dev-z.6.1.7/README.md) | completed | grok-4.6 / grok | 2026-12-21T18:11:03.509523+00:00 → 2026-12-21T18:19:33.733100+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.6.1.7/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.6.1.7/chat.md) |
 | [dev-z.2.1.9](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-19T23:59:38.367078+00:00 → 2026-12-20T01:22:42.374615+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-z.2.1.9/chat.md) |
