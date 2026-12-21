@@ -25,6 +25,6 @@
 |---|---|---|
 | [dev-1f.1](../bbugyi200.athena.dev-1f.1/README.md) | dev-1f hood | completed |
 | [dev-1f.3](../bbugyi200.athena.dev-1f.3/README.md) | dev-1f hood | completed |
-| [dev-1f.4](../bbugyi200.athena.dev-1f.4/README.md) | dev-1f hood | waiting |
-| [dev-1f.5](../bbugyi200.athena.dev-1f.5/README.md) | dev-1f hood | waiting |
+| [dev-1f.4](../bbugyi200.athena.dev-1f.4/README.md) | dev-1f hood | completed |
+| [dev-1f.5](../bbugyi200.athena.dev-1f.5/README.md) | dev-1f hood | completed |
 | [dev-1f.land](../bbugyi200.athena.dev-1f.land/README.md) | dev-1f hood | waiting |
