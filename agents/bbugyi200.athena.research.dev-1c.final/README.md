@@ -43,5 +43,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.dev-1c.cdx](../bbugyi200.athena.research.dev-1c.cdx/README.md) | research.dev-1c hood | completed |
 | [research.dev-1c.cld](../bbugyi200.athena.research.dev-1c.cld/README.md) | research.dev-1c hood | completed |
-| [research.dev-1c.plan](../bbugyi200.athena.research.dev-1c.plan/README.md) | research.dev-1c hood | waiting |
+| [research.dev-1c.plan](../bbugyi200.athena.research.dev-1c.plan/README.md) | research.dev-1c hood | dismissed |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
