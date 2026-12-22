@@ -1,0 +1,80 @@
+# Session: dev-z.land
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.land
+
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/README.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["dev-z.land--code [active]"]
+  n1["dev-z.land--gate [completed]"]
+  n0 --> n1
+  n2["dev-z.land--plan [active]"]
+  n0 --> n2
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-code"></a>code | dev-z.land--code | active | opus / claude | 2026-12-22T06:08:43.153396+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | dev-z.land--gate | completed | opus / claude | 2026-12-22T06:08:01.843654+00:00 → 2026-12-22T06:08:09.666015+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.land--gate/chat.md) |
+| <a id="member-plan"></a>plan | dev-z.land--plan | active | opus / claude | 2026-12-22T05:46:56.212070+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.land--plan/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-z.1](bbugyi200.athena.dev-z.1.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.1.1.1](bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z hood | completed 1, dismissed 1 |
+| [dev-z.1.1.10](../agents/bbugyi200.athena.dev-z.1.1.10/README.md) | dev-z hood | completed |
+| [dev-z.1.1.11.1](../agents/bbugyi200.athena.dev-z.1.1.11.1/README.md) | dev-z hood | completed |
+| [dev-z.1.1.11.2](../agents/bbugyi200.athena.dev-z.1.1.11.2/README.md) | dev-z hood | completed |
+| [dev-z.1.1.11.3](../agents/bbugyi200.athena.dev-z.1.1.11.3/README.md) | dev-z hood | completed |
+| [dev-z.1.1.11.land](../agents/bbugyi200.athena.dev-z.1.1.11.land/README.md) | dev-z hood | completed |
+| [dev-z.1.1.2](../agents/bbugyi200.athena.dev-z.1.1.2/README.md) | dev-z hood | completed |
+| [dev-z.1.1.3](../agents/bbugyi200.athena.dev-z.1.1.3/README.md) | dev-z hood | completed |
+| [dev-z.1.1.4](../agents/bbugyi200.athena.dev-z.1.1.4/README.md) | dev-z hood | completed |
+| [dev-z.1.1.5](../agents/bbugyi200.athena.dev-z.1.1.5/README.md) | dev-z hood | completed |
+| [dev-z.1.1.6](../agents/bbugyi200.athena.dev-z.1.1.6/README.md) | dev-z hood | completed |
+| [dev-z.1.1.7](bbugyi200.athena.dev-z.1.1.7.md) (session · 3) | dev-z hood | completed 2, failed 1 |
+| [dev-z.1.1.8](../agents/bbugyi200.athena.dev-z.1.1.8/README.md) | dev-z hood | completed |
+| [dev-z.1.1.9](../agents/bbugyi200.athena.dev-z.1.1.9/README.md) | dev-z hood | completed |
+| [dev-z.1.1.land](bbugyi200.athena.dev-z.1.1.land.md) (session · 3) | dev-z hood | completed 2, dismissed 1 |
+| [dev-z.2](bbugyi200.athena.dev-z.2.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.2.1.1](../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | dev-z hood | completed |
+| [dev-z.2.1.10](../agents/bbugyi200.athena.dev-z.2.1.10/README.md) | dev-z hood | completed |
+| [dev-z.2.1.11](bbugyi200.athena.dev-z.2.1.11.md) (session · 28) | dev-z hood | completed 16, failed 12 |
+| [dev-z.2.1.12](bbugyi200.athena.dev-z.2.1.12.md) (session · 5) | dev-z hood | completed 5 |
+| [dev-z.2.1.2](../agents/bbugyi200.athena.dev-z.2.1.2/README.md) | dev-z hood | completed |
+| [dev-z.2.1.3](../agents/bbugyi200.athena.dev-z.2.1.3/README.md) | dev-z hood | completed |
+| [dev-z.2.1.4](../agents/bbugyi200.athena.dev-z.2.1.4/README.md) | dev-z hood | completed |
+| [dev-z.2.1.5](../agents/bbugyi200.athena.dev-z.2.1.5/README.md) | dev-z hood | completed |
+| [dev-z.2.1.6](../agents/bbugyi200.athena.dev-z.2.1.6/README.md) | dev-z hood | completed |
+| [dev-z.2.1.7](../agents/bbugyi200.athena.dev-z.2.1.7/README.md) | dev-z hood | completed |
+| [dev-z.2.1.8](../agents/bbugyi200.athena.dev-z.2.1.8/README.md) | dev-z hood | completed |
+| [dev-z.2.1.9](../agents/bbugyi200.athena.dev-z.2.1.9/README.md) | dev-z hood | completed |
+| [dev-z.2.1.land](bbugyi200.athena.dev-z.2.1.land.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.3](bbugyi200.athena.dev-z.3.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.3.1.1](../agents/bbugyi200.athena.dev-z.3.1.1/README.md) | dev-z hood | completed |
+| [dev-z.3.1.2](../agents/bbugyi200.athena.dev-z.3.1.2/README.md) | dev-z hood | completed |
+| [dev-z.3.1.3](../agents/bbugyi200.athena.dev-z.3.1.3/README.md) | dev-z hood | completed |
+| [dev-z.3.1.4](../agents/bbugyi200.athena.dev-z.3.1.4/README.md) | dev-z hood | completed |
+| [dev-z.3.1.land](bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.3.1.land](../agents/bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z hood | completed |
+| [dev-z.4](bbugyi200.athena.dev-z.4.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.4.1.1](bbugyi200.athena.dev-z.4.1.1.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.4.1.10](bbugyi200.athena.dev-z.4.1.10.md) (session · 3) | dev-z hood | completed 2, failed 1 |
+| [dev-z.4.1.2](bbugyi200.athena.dev-z.4.1.2.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.4.1.3](bbugyi200.athena.dev-z.4.1.3.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.4.1.4](bbugyi200.athena.dev-z.4.1.4.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.4.1.5](bbugyi200.athena.dev-z.4.1.5.md) (session · 5) | dev-z hood | completed 4, failed 1 |
+| [dev-z.4.1.6](bbugyi200.athena.dev-z.4.1.6.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.4.1.7](bbugyi200.athena.dev-z.4.1.7.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.4.1.8](bbugyi200.athena.dev-z.4.1.8.md) (session · 3) | dev-z hood | completed 3 |
+| [dev-z.4.1.9](bbugyi200.athena.dev-z.4.1.9.md) (session · 3) | dev-z hood | completed 2, failed 1 |
+| [dev-z.4.1.land](bbugyi200.athena.dev-z.4.1.land.md) (session · 4) | dev-z hood | active 3, completed 1 |
+| [dev-z.4.1.land](../agents/bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z hood | completed |
+| … and 21 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | dev-z hood | — |
