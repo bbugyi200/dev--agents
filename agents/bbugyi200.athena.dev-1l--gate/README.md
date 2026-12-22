@@ -23,6 +23,6 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-1l.1.1](../bbugyi200.athena.dev-1l.1.1/README.md) | descendant | completed |
-| [dev-1l.1.2](../bbugyi200.athena.dev-1l.1.2/README.md) | descendant | waiting |
+| [dev-1l.1.2](../bbugyi200.athena.dev-1l.1.2/README.md) | descendant | completed |
 | [dev-1l.1.3](../bbugyi200.athena.dev-1l.1.3/README.md) | descendant | waiting |
 | [dev-1l.1.land](../bbugyi200.athena.dev-1l.1.land/README.md) | descendant | waiting |

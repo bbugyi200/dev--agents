@@ -25,6 +25,6 @@
 |---|---|---|
 | [dev-1l](../../sessions/bbugyi200.athena.dev-1l.md) (session · 3) | ancestor | completed 3 |
 | [dev-1l.1.1](../bbugyi200.athena.dev-1l.1.1/README.md) | dev-1l.1 hood | completed |
-| [dev-1l.1.2](../bbugyi200.athena.dev-1l.1.2/README.md) | dev-1l.1 hood | waiting |
+| [dev-1l.1.2](../bbugyi200.athena.dev-1l.1.2/README.md) | dev-1l.1 hood | completed |
 | [dev-1l.1.land](../bbugyi200.athena.dev-1l.1.land/README.md) | dev-1l.1 hood | waiting |
 | [dev-1l.](../../users/bbugyi200/machines/athena/hoods/dev-1l/README.md) | ancestor hood | — |
