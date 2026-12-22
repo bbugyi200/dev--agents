@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** dev-z.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_z_land__plan-261220_144640.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_z_land__code-261220_144640.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/dev_z_bracket_glyph_landing.md
 
 
