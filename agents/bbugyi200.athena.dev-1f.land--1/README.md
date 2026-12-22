@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| dev | [`06bf311`](https://github.com/bbugyi200/dev/commit/06bf31181eeb9cfb25bf2a5d336c79e41420df43) | docs(readme): link public research index headings for bob-cli and sase-bob | 2026-12-21 20:07:30 EST |
+| — | `06bf311` | docs(readme): link public research index headings for bob-cli and sase-bob | 2026-12-21 20:07:30 EST |
 
 ## Neighbors
 

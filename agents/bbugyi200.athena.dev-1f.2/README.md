@@ -27,4 +27,4 @@
 | [dev-1f.3](../bbugyi200.athena.dev-1f.3/README.md) | dev-1f hood | completed |
 | [dev-1f.4](../bbugyi200.athena.dev-1f.4/README.md) | dev-1f hood | completed |
 | [dev-1f.5](../bbugyi200.athena.dev-1f.5/README.md) | dev-1f hood | completed |
-| [dev-1f.land](../../sessions/bbugyi200.athena.dev-1f.land.md) (session · 7) | dev-1f hood | active 2, completed 4, failed 1 |
+| [dev-1f.land](../../sessions/bbugyi200.athena.dev-1f.land.md) (session · 7) | dev-1f hood | active 1, completed 5, failed 1 |
