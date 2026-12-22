@@ -11,7 +11,7 @@ flowchart TD
   n0["dev-1e.1.2--plan [completed]"]
   n1["dev-1e.1.2--6 [completed]"]
   n0 --> n1
-  n2["dev-1e.1.2--mon-5 [active]"]
+  n2["dev-1e.1.2--mon-5 [failed]"]
   n0 --> n2
   n3["dev-1e.1.2--mon-0 [failed]"]
   n0 --> n3
@@ -43,7 +43,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-1e.1.2--plan | completed | gpt-6-luna / codex | 2026-12-21T20:30:42.865565+00:00 → 2026-12-21T21:05:46.383648+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-1e.1.2--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-1e.1.2--plan/chat.md) |
 | <a id="member-6"></a>6 | dev-1e.1.2--6 | completed | gpt-6-luna / codex | 2026-12-21T21:56:49.453809+00:00 → 2026-12-21T22:04:41.881705+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-1e.1.2--6/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-1e.1.2--6/chat.md) |
-| <a id="member-mon-5"></a>mon-5 | dev-1e.1.2--mon-5 | active | gpt-6-luna / codex | 2026-12-21T22:03:31.806267+00:00 | 0 | — | — |
+| <a id="member-mon-5"></a>mon-5 | dev-1e.1.2--mon-5 | failed | gpt-6-luna / codex | 2026-12-21T22:03:31.806267+00:00 → 2026-12-21T22:12:21.110952+00:00 | 0 | — | — |
 | <a id="member-mon-0"></a>mon-0 | dev-1e.1.2--mon-0 | failed | gpt-6-luna / codex | 2026-12-21T21:14:32.451182+00:00 → 2026-12-21T21:20:05.606432+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-1e.1.2--mon-0/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | dev-1e.1.2--mon-1 | failed | gpt-6-luna / codex | 2026-12-21T21:24:16.116124+00:00 → 2026-12-21T21:26:51.722651+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-1e.1.2--mon-1/chat.md) |
 | <a id="member-5"></a>5 | dev-1e.1.2--5 | completed | gpt-6-luna / codex | 2026-12-21T21:42:47.567490+00:00 → 2026-12-21T21:55:46.411489+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-1e.1.2--5/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-1e.1.2--5/chat.md) |

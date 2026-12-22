@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-1e](../../users/bbugyi200/machines/athena/hoods/dev-1e/README.md) / [dev-1e.1.2](../../sessions/bbugyi200.athena.dev-1e.1.2.md) / dev-1e.1.2--mon-5
 
-**Global name:** `bbugyi200.athena.dev-1e.1.2--mon-5` · **State:** active · **Source run:** `run-2fbb30f7f39530d92373a5d591cc911c`
+**Global name:** `bbugyi200.athena.dev-1e.1.2--mon-5` · **State:** failed · **Source run:** `run-2fbb30f7f39530d92373a5d591cc911c`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-1e
 
@@ -12,7 +12,7 @@
 - Epic: [dev-1e.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-1e/dev-1e.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-21T22:03:31.806267+00:00
+- Timing: 2026-12-21T22:03:31.806267+00:00 → 2026-12-21T22:12:21.110952+00:00
 - Commits: 0
 
 ## Neighbors
