@@ -36,7 +36,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.6.1.6](../agents/bbugyi200.athena.dev-z.6.1.6/README.md) | dev-z.6.1 hood | completed |
 | [dev-z.6.1.7](../agents/bbugyi200.athena.dev-z.6.1.7/README.md) | dev-z.6.1 hood | completed |
 | [dev-z.6.1.8](../agents/bbugyi200.athena.dev-z.6.1.8/README.md) | dev-z.6.1 hood | completed |
-| [dev-z.6.1.9](bbugyi200.athena.dev-z.6.1.9.md) (session · 8) | dev-z.6.1 hood | active 1, completed 5, failed 2 |
+| [dev-z.6.1.9](bbugyi200.athena.dev-z.6.1.9.md) (session · 18) | dev-z.6.1 hood | active 1, completed 11, failed 6 |
 | [dev-z.6.1.land](../agents/bbugyi200.athena.dev-z.6.1.land/README.md) | dev-z.6.1 hood | waiting |
 | [dev-z.6.](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) (roster for dev-z) | ancestor hood | — |
 | [dev-z.](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) | ancestor hood | — |
