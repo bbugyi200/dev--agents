@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-1e](../../users/bbugyi200/machines/athena/hoods/dev-1e/README.md) / [dev-1e.1.land](../../sessions/bbugyi200.athena.dev-1e.1.land.md) / dev-1e.1.land--plan
 
-**Global name:** `bbugyi200.athena.dev-1e.1.land--plan` · **State:** active · **Source run:** `run-18d84341af9cfa41ec1c8036ac17dffc`
+**Global name:** `bbugyi200.athena.dev-1e.1.land--plan` · **State:** dismissed · **Source run:** `run-18d84341af9cfa41ec1c8036ac17dffc`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-1e
 
@@ -11,7 +11,7 @@
 - Bead: [dev-1e.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-1e/dev-1e.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-22T04:23:52.068239+00:00 → 2026-12-22T04:34:50.767569+00:00
+- Timing: 2026-12-21T23:23:52.068239 → 2026-12-21T23:34:51.009217
 - Commits: 0
 
 ## Files
