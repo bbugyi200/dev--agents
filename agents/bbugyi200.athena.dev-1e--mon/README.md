@@ -23,5 +23,5 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-1e.1.1](../../sessions/bbugyi200.athena.dev-1e.1.1.md) (session · 3) | descendant | completed 2, failed 1 |
-| [dev-1e.1.2](../../sessions/bbugyi200.athena.dev-1e.1.2.md) (session · 14) | descendant | completed 9, failed 5 |
+| [dev-1e.1.2](../../sessions/bbugyi200.athena.dev-1e.1.2.md) (session · 28) | descendant | completed 16, failed 12 |
 | [dev-1e.1.land](../bbugyi200.athena.dev-1e.1.land/README.md) | descendant | waiting |
