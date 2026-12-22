@@ -25,6 +25,6 @@
 |---|---|---|
 | [dev-1e](../../sessions/bbugyi200.athena.dev-1e.md) (session · 3) | ancestor | completed 3 |
 | [dev-1e.1.3.2](../../sessions/bbugyi200.athena.dev-1e.1.3.2.md) (session · 7) | dev-1e.1.3 hood | completed 6, failed 1 |
-| [dev-1e.1.3.land](../../sessions/bbugyi200.athena.dev-1e.1.3.land.md) (session · 3) | dev-1e.1.3 hood | active 2, completed 1 |
+| [dev-1e.1.3.land](../../sessions/bbugyi200.athena.dev-1e.1.3.land.md) (session · 4) | dev-1e.1.3 hood | active 1, completed 3 |
 | [dev-1e.1.](../../users/bbugyi200/machines/athena/hoods/dev-1e/README.md) (roster for dev-1e) | ancestor hood | — |
 | [dev-1e.](../../users/bbugyi200/machines/athena/hoods/dev-1e/README.md) | ancestor hood | — |
