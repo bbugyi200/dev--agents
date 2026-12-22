@@ -32,5 +32,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-1e.1.2](bbugyi200.athena.dev-1e.1.2.md) (session · 28) | dev-1e.1 hood | completed 16, failed 12 |
 | [dev-1e.1.3.1](../agents/bbugyi200.athena.dev-1e.1.3.1/README.md) | dev-1e.1 hood | completed |
 | [dev-1e.1.3.2](bbugyi200.athena.dev-1e.1.3.2.md) (session · 7) | dev-1e.1 hood | completed 6, failed 1 |
-| [dev-1e.1.3.land](bbugyi200.athena.dev-1e.1.3.land.md) (session · 4) | dev-1e.1 hood | active 1, completed 3 |
+| [dev-1e.1.3.land](bbugyi200.athena.dev-1e.1.3.land.md) (session · 4) | dev-1e.1 hood | completed 3, failed 1 |
 | [dev-1e.](../users/bbugyi200/machines/athena/hoods/dev-1e/README.md) | ancestor hood | — |

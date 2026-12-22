@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-1e](../../users/bbugyi200/machines/athena/hoods/dev-1e/README.md) / [dev-1e.1.3.land](../../sessions/bbugyi200.athena.dev-1e.1.3.land.md) / dev-1e.1.3.land--mon
 
-**Global name:** `bbugyi200.athena.dev-1e.1.3.land--mon` · **State:** active · **Source run:** `run-c01987f9ecd865b8012c4858bf3f7145`
+**Global name:** `bbugyi200.athena.dev-1e.1.3.land--mon` · **State:** failed · **Source run:** `run-c01987f9ecd865b8012c4858bf3f7145`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-1e
 
@@ -11,7 +11,7 @@
 - Bead: [dev-1e.1.3](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-1e/dev-1e.1.3.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-22T18:22:32.540479+00:00
+- Timing: 2026-12-22T18:22:32.540479+00:00 → 2026-12-22T20:56:48.358513+00:00
 - Commits: 0
 
 ## Neighbors
