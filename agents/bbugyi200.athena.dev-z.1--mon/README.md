@@ -72,7 +72,7 @@
 | [dev-z.4.1.9](../../sessions/bbugyi200.athena.dev-z.4.1.9.md) (session · 3) | dev-z hood | completed 2, failed 1 |
 | [dev-z.4.1.land](../../sessions/bbugyi200.athena.dev-z.4.1.land.md) (session · 4) | dev-z hood | active 3, completed 1 |
 | [dev-z.4.1.land](../bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z hood | completed |
-| [dev-z.5](../../sessions/bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.5](../../sessions/bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | completed 2, dismissed 1 |
 | [dev-z.5.1.1](../../sessions/bbugyi200.athena.dev-z.5.1.1.md) (session · 5) | dev-z hood | completed 5 |
 | [dev-z.5.1.2](../../sessions/bbugyi200.athena.dev-z.5.1.2.md) (session · 5) | dev-z hood | completed 5 |
 | [dev-z.5.1.3](../../sessions/bbugyi200.athena.dev-z.5.1.3.md) (session · 7) | dev-z hood | completed 7 |

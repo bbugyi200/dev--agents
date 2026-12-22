@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 3 · Bead: [dev-z.1](http
 
 ```mermaid
 flowchart TD
-  n0["dev-z.1--plan [active]"]
+  n0["dev-z.1--plan [dismissed]"]
   n1["dev-z.1--gate [completed]"]
   n0 --> n1
   n2["dev-z.1--mon [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | dev-z.1--plan | active | gpt-6.3-astra / codex | 2026-12-19T20:52:39.232777+00:00 → 2026-12-19T21:01:27.666020+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1--plan/chat.md) |
+| <a id="member-plan"></a>plan | dev-z.1--plan | dismissed | gpt-6.3-astra / codex | 2026-12-19T15:52:39.232777 → 2026-12-19T16:01:27.965944 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.1--plan/chat.md) |
 | <a id="member-gate"></a>gate | dev-z.1--gate | completed | gpt-6.3-astra / codex | 2026-12-19T21:01:16.619838+00:00 → 2026-12-19T21:01:23.413724+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1--gate/chat.md) |
 | <a id="member-mon"></a>mon | dev-z.1--mon | completed | gpt-6.3-astra / codex | 2026-12-19T21:01:21.673974+00:00 → 2026-12-19T21:08:58.552272+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.1--mon/chat.md) |
 
@@ -76,7 +76,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.4.1.9](bbugyi200.athena.dev-z.4.1.9.md) (session · 3) | dev-z hood | completed 2, failed 1 |
 | [dev-z.4.1.land](bbugyi200.athena.dev-z.4.1.land.md) (session · 4) | dev-z hood | active 3, completed 1 |
 | [dev-z.4.1.land](../agents/bbugyi200.athena.dev-z.4.1.land/README.md) | dev-z hood | completed |
-| [dev-z.5](bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.5](bbugyi200.athena.dev-z.5.md) (session · 3) | dev-z hood | completed 2, dismissed 1 |
 | [dev-z.5.1.1](bbugyi200.athena.dev-z.5.1.1.md) (session · 5) | dev-z hood | completed 5 |
 | [dev-z.5.1.2](bbugyi200.athena.dev-z.5.1.2.md) (session · 5) | dev-z hood | completed 5 |
 | [dev-z.5.1.3](bbugyi200.athena.dev-z.5.1.3.md) (session · 7) | dev-z hood | completed 7 |
