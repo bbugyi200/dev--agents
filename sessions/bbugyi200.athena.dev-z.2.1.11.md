@@ -102,7 +102,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-z.2](bbugyi200.athena.dev-z.2.md) (session · 3) | ancestor | active 1, completed 2 |
+| [dev-z.2](bbugyi200.athena.dev-z.2.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [dev-z.2.1.1](../agents/bbugyi200.athena.dev-z.2.1.1/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.10](../agents/bbugyi200.athena.dev-z.2.1.10/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.12](bbugyi200.athena.dev-z.2.1.12.md) (session · 5) | dev-z.2.1 hood | completed 5 |

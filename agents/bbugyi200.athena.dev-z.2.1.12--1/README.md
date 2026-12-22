@@ -22,7 +22,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-z.2](../../sessions/bbugyi200.athena.dev-z.2.md) (session · 3) | ancestor | active 1, completed 2 |
+| [dev-z.2](../../sessions/bbugyi200.athena.dev-z.2.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [dev-z.2.1.1](../bbugyi200.athena.dev-z.2.1.1/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.10](../bbugyi200.athena.dev-z.2.1.10/README.md) | dev-z.2.1 hood | completed |
 | [dev-z.2.1.11](../../sessions/bbugyi200.athena.dev-z.2.1.11.md) (session · 28) | dev-z.2.1 hood | completed 16, failed 12 |

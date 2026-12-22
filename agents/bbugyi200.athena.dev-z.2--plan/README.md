@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-z](../../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / [dev-z.2](../../sessions/bbugyi200.athena.dev-z.2.md) / dev-z.2--plan
 
-**Global name:** `bbugyi200.athena.dev-z.2--plan` · **State:** active · **Source run:** `run-74b4b77aac3cbfe20c563dfd8c239b1c`
+**Global name:** `bbugyi200.athena.dev-z.2--plan` · **State:** dismissed · **Source run:** `run-74b4b77aac3cbfe20c563dfd8c239b1c`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-z
 
@@ -12,7 +12,7 @@
 - Epic: [dev-z](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/README.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-19T20:52:29.039104+00:00 → 2026-12-19T21:09:23.387260+00:00
+- Timing: 2026-12-19T15:52:29.039104 → 2026-12-19T16:09:23.665438
 - Commits: 0
 
 ## Files
@@ -59,7 +59,7 @@
 | [dev-z.3.1.4](../bbugyi200.athena.dev-z.3.1.4/README.md) | dev-z hood | completed |
 | [dev-z.3.1.land](../../sessions/bbugyi200.athena.dev-z.3.1.land.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.3.1.land](../bbugyi200.athena.dev-z.3.1.land/README.md) | dev-z hood | completed |
-| [dev-z.4](../../sessions/bbugyi200.athena.dev-z.4.md) (session · 3) | dev-z hood | active 1, completed 2 |
+| [dev-z.4](../../sessions/bbugyi200.athena.dev-z.4.md) (session · 3) | dev-z hood | completed 2, dismissed 1 |
 | [dev-z.4.1.1](../../sessions/bbugyi200.athena.dev-z.4.1.1.md) (session · 3) | dev-z hood | completed 3 |
 | [dev-z.4.1.10](../../sessions/bbugyi200.athena.dev-z.4.1.10.md) (session · 3) | dev-z hood | completed 2, failed 1 |
 | [dev-z.4.1.2](../../sessions/bbugyi200.athena.dev-z.4.1.2.md) (session · 3) | dev-z hood | completed 3 |
