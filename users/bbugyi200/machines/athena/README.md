@@ -17,7 +17,7 @@
 | [dev-1f](hoods/dev-1f/README.md) | 12 | 1 | active 2, completed 9, failed 1 |
 | [dev-1g](hoods/dev-1g/README.md) | 6 | 1 | completed 5, failed 1 |
 | [dev-1j](hoods/dev-1j/README.md) | 4 | 1 | completed 4 |
-| [dev-1l](hoods/dev-1l/README.md) | 7 | 1 | completed 5, waiting 2 |
+| [dev-1l](hoods/dev-1l/README.md) | 7 | 1 | completed 6, waiting 1 |
 | [dev-2](hoods/dev-2/README.md) | 17 | 3 | active 1, completed 16 |
 | [dev-p](hoods/dev-p/README.md) | 11 | 2 | completed 10, dismissed 1 |
 | [dev-q](hoods/dev-q/README.md) | 74 | 17 | completed 61, dismissed 6, failed 6, waiting 1 |

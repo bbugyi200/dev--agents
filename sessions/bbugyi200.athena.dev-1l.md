@@ -29,5 +29,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-1l.1.1](../agents/bbugyi200.athena.dev-1l.1.1/README.md) | descendant | completed |
 | [dev-1l.1.2](../agents/bbugyi200.athena.dev-1l.1.2/README.md) | descendant | completed |
-| [dev-1l.1.3](../agents/bbugyi200.athena.dev-1l.1.3/README.md) | descendant | waiting |
+| [dev-1l.1.3](../agents/bbugyi200.athena.dev-1l.1.3/README.md) | descendant | completed |
 | [dev-1l.1.land](../agents/bbugyi200.athena.dev-1l.1.land/README.md) | descendant | waiting |
