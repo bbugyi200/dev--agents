@@ -29,4 +29,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-1e.1.1](bbugyi200.athena.dev-1e.1.1.md) (session · 3) | descendant | completed 2, failed 1 |
 | [dev-1e.1.2](bbugyi200.athena.dev-1e.1.2.md) (session · 28) | descendant | completed 16, failed 12 |
-| [dev-1e.1.land](../agents/bbugyi200.athena.dev-1e.1.land/README.md) | descendant | waiting |
+| [dev-1e.1.land](bbugyi200.athena.dev-1e.1.land.md) (session · 3) | descendant | active 2, completed 1 |
