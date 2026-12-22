@@ -28,7 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-z.6.1.1](bbugyi200.athena.dev-z.6.1.1.md) (session · 3) | descendant | completed 3 |
-| [dev-z.6.1.10](../agents/bbugyi200.athena.dev-z.6.1.10/README.md) | descendant | waiting |
+| [dev-z.6.1.10](../agents/bbugyi200.athena.dev-z.6.1.10/README.md) | descendant | completed |
 | [dev-z.6.1.2](../agents/bbugyi200.athena.dev-z.6.1.2/README.md) | descendant | completed |
 | [dev-z.6.1.3](../agents/bbugyi200.athena.dev-z.6.1.3/README.md) | descendant | completed |
 | [dev-z.6.1.4](../agents/bbugyi200.athena.dev-z.6.1.4/README.md) | descendant | completed |
@@ -36,7 +36,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-z.6.1.6](../agents/bbugyi200.athena.dev-z.6.1.6/README.md) | descendant | completed |
 | [dev-z.6.1.7](../agents/bbugyi200.athena.dev-z.6.1.7/README.md) | descendant | completed |
 | [dev-z.6.1.8](../agents/bbugyi200.athena.dev-z.6.1.8/README.md) | descendant | completed |
-| [dev-z.6.1.9](bbugyi200.athena.dev-z.6.1.9.md) (session · 18) | descendant | active 1, completed 11, failed 6 |
+| [dev-z.6.1.9](bbugyi200.athena.dev-z.6.1.9.md) (session · 19) | descendant | completed 13, failed 6 |
 | [dev-z.6.1.land](../agents/bbugyi200.athena.dev-z.6.1.land/README.md) | descendant | waiting |
 | [dev-z.1](bbugyi200.athena.dev-z.1.md) (session · 3) | dev-z hood | active 1, completed 2 |
 | [dev-z.1.1.1](bbugyi200.athena.dev-z.1.1.1.md) (session · 2) | dev-z hood | completed 1, dismissed 1 |

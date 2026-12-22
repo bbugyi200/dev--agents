@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-z](../users/bbugyi200/machines/athena/hoods/dev-z/README.md) / dev-z.6.1.9
 
-Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 18 · Bead: [dev-z.6.1.9](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.6.1.9.md)
+Owner: `bbugyi200.athena` · Hood: `dev-z` · Members: 19 · Bead: [dev-z.6.1.9](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-z/dev-z.6.1.9.md)
 
 ## Lineage
 
@@ -29,7 +29,7 @@ flowchart TD
   n0 --> n9
   n10["dev-z.6.1.9--2 [completed]"]
   n0 --> n10
-  n11["dev-z.6.1.9--mon-7 [active]"]
+  n11["dev-z.6.1.9--mon-7 [completed]"]
   n0 --> n11
   n12["dev-z.6.1.9--mon-4 [failed]"]
   n0 --> n12
@@ -43,6 +43,8 @@ flowchart TD
   n0 --> n16
   n17["dev-z.6.1.9--plan [completed]"]
   n0 --> n17
+  n18["dev-z.6.1.9--9 [completed]"]
+  n0 --> n18
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -60,13 +62,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon-5"></a>mon-5 | dev-z.6.1.9--mon-5 | failed | grok-4.6 / grok | 2026-12-21T23:10:20.898251+00:00 → 2026-12-21T23:40:29.434874+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--mon-5/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | dev-z.6.1.9--mon-2 | failed | grok-4.6 / grok | 2026-12-21T21:31:30.447188+00:00 → 2026-12-21T21:51:51.508989+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--mon-2/chat.md) |
 | <a id="member-2"></a>2 | dev-z.6.1.9--2 | completed | grok-4.6 / grok | 2026-12-21T20:28:14.569610+00:00 → 2026-12-21T20:40:55.711770+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.6.1.9--2/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--2/chat.md) |
-| <a id="member-mon-7"></a>mon-7 | dev-z.6.1.9--mon-7 | active | grok-4.6 / grok | 2026-12-22T00:43:09.049969+00:00 | 0 | — | — |
+| <a id="member-mon-7"></a>mon-7 | dev-z.6.1.9--mon-7 | completed | grok-4.6 / grok | 2026-12-22T00:43:09.049969+00:00 → 2026-12-22T01:21:45.617712+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--mon-7/chat.md) |
 | <a id="member-mon-4"></a>mon-4 | dev-z.6.1.9--mon-4 | failed | grok-4.6 / grok | 2026-12-21T22:18:19.071796+00:00 → 2026-12-21T22:35:45.660564+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--mon-4/chat.md) |
 | <a id="member-3"></a>3 | dev-z.6.1.9--3 | completed | grok-4.6 / grok | 2026-12-21T21:25:48.256468+00:00 → 2026-12-21T21:32:51.665728+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.6.1.9--3/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--3/chat.md) |
 | <a id="member-1"></a>1 | dev-z.6.1.9--1 | completed | grok-4.6 / grok | 2026-12-21T19:27:33.032435+00:00 → 2026-12-21T19:48:00.861962+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.6.1.9--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--1/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | dev-z.6.1.9--mon-0 | failed | grok-4.6 / grok | 2026-12-21T19:47:13.360629+00:00 → 2026-12-21T20:28:14.651200+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--mon-0/chat.md) |
 | <a id="member-mon"></a>mon | dev-z.6.1.9--mon | failed | grok-4.6 / grok | 2026-12-21T18:48:50.626178+00:00 → 2026-12-21T19:27:33.534076+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--mon/chat.md) |
 | <a id="member-plan"></a>plan | dev-z.6.1.9--plan | completed | grok-4.6 / grok | 2026-12-21T18:14:18.949304+00:00 → 2026-12-21T18:49:45.419673+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.6.1.9--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--plan/chat.md) |
+| <a id="member-9"></a>9 | dev-z.6.1.9--9 | completed | grok-4.6 / grok | 2026-12-22T01:21:52.922951+00:00 → 2026-12-22T01:24:13.967899+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-z.6.1.9--9/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-z.6.1.9--9/chat.md) |
 
 ## Neighbors
 
@@ -74,7 +77,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-z.6](bbugyi200.athena.dev-z.6.md) (session · 3) | ancestor | completed 3 |
 | [dev-z.6.1.1](bbugyi200.athena.dev-z.6.1.1.md) (session · 3) | dev-z.6.1 hood | completed 3 |
-| [dev-z.6.1.10](../agents/bbugyi200.athena.dev-z.6.1.10/README.md) | dev-z.6.1 hood | waiting |
+| [dev-z.6.1.10](../agents/bbugyi200.athena.dev-z.6.1.10/README.md) | dev-z.6.1 hood | completed |
 | [dev-z.6.1.2](../agents/bbugyi200.athena.dev-z.6.1.2/README.md) | dev-z.6.1 hood | completed |
 | [dev-z.6.1.3](../agents/bbugyi200.athena.dev-z.6.1.3/README.md) | dev-z.6.1 hood | completed |
 | [dev-z.6.1.4](../agents/bbugyi200.athena.dev-z.6.1.4/README.md) | dev-z.6.1 hood | completed |
