@@ -1,10 +1,10 @@
 # Agent: research.9e.grk
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.9e.grk
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.9e](../../users/bbugyi200/machines/apollo/hoods/research.9e/README.md) / research.9e.grk
 
 **Global name:** `bbugyi200.apollo.research.9e.grk` · **State:** completed · **Source run:** `run-e7987ed2e48d22a810f4126e7b0b20c7`
 
-**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** research
+**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** research.9e
 
 ## Summary
 
@@ -47,10 +47,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9e.image](../bbugyi200.apollo.research.9e.image/README.md) | research.9e hood | completed |
 | [research.9e.linker](../bbugyi200.apollo.research.9e.linker/README.md) | research.9e hood | completed |
 | [research.9e.mus](../bbugyi200.apollo.research.9e.mus/README.md) | research.9e hood | completed |
-| [research.80.cdx](../bbugyi200.apollo.research.80.cdx/README.md) | research hood | completed |
-| [research.80.cld](../bbugyi200.apollo.research.80.cld/README.md) | research hood | completed |
-| [research.80.final](../bbugyi200.apollo.research.80.final/README.md) | research hood | completed |
-| [research.80.grk](../bbugyi200.apollo.research.80.grk/README.md) | research hood | completed |
-| [research.80.image](../bbugyi200.apollo.research.80.image/README.md) | research hood | completed |
-| [research.80.linker](../bbugyi200.apollo.research.80.linker/README.md) | research hood | completed |
-| [research.80.mus](../bbugyi200.apollo.research.80.mus/README.md) | research hood | completed |
+| [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
