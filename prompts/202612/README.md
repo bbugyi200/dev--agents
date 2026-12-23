@@ -55,6 +55,7 @@
 | [dev-1f.land.md](dev-1f.land.md) | %queue(weight=1) #fork:dev-1f.land--code %model:muse-spark-1.3-contributor@xhigh | - | [bbugyi200.athena.dev-1f.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1f.land.md) | 0 |
 | [dev-1g.md](dev-1g.md) | %model:claude/opus@xhigh #gh:gh_bbugyi200__dev %id(esc_7c7d4920, session=dev-1g, | - | [bbugyi200.athena.dev-1g](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md) | 0 |
 | [dev-1j.md](dev-1j.md) | %model:@medium #gh:gh_bbugyi200__dev [@plan:202612/honest_recoverable_holds.md][1] | - | [bbugyi200.athena.dev-1j](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1j.md) | 1 |
+| [dev-1t.1.1.md](dev-1t.1.1.md) | %queue(weight=1) #fork:dev-1t.1.1--plan %model:opus@xhigh | - | [bbugyi200.apollo.dev-1t.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1t.1.1.md) | 0 |
 | [dev-1v.md](dev-1v.md) | %queue(weight=0.3) #fork:dev-1v--0 %model:opus@xhigh | - | [bbugyi200.apollo.dev-1v](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1v.md) | 0 |
 | [dev-2.6.md](dev-2.6.md) | fork:dev-2.6 %model:opus %effort:xhigh | - | [bbugyi200.athena.dev-2.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2.6.md) | 0 |
 | [dev-p.1.md](dev-p.1.md) | fork:dev-p.1 %model:gpt-6.3-astra %effort:xhigh | - | [bbugyi200.athena.dev-p.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-p.1.md) | 0 |
