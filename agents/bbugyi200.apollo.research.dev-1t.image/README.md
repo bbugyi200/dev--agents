@@ -25,7 +25,7 @@
 | [research.dev-1t.cld](../bbugyi200.apollo.research.dev-1t.cld/README.md) | research.dev-1t hood | completed |
 | [research.dev-1t.final](../bbugyi200.apollo.research.dev-1t.final/README.md) | research.dev-1t hood | waiting |
 | [research.dev-1t.gem](../bbugyi200.apollo.research.dev-1t.gem/README.md) | research.dev-1t hood | completed |
-| [research.dev-1t.grk](../bbugyi200.apollo.research.dev-1t.grk/README.md) | research.dev-1t hood | active |
+| [research.dev-1t.grk](../bbugyi200.apollo.research.dev-1t.grk/README.md) | research.dev-1t hood | completed |
 | [research.dev-1t.linker](../bbugyi200.apollo.research.dev-1t.linker/README.md) | research.dev-1t hood | waiting |
 | [research.dev-1t.plan](../bbugyi200.apollo.research.dev-1t.plan/README.md) | research.dev-1t hood | waiting |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
