@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.dev-1t.cdx](../bbugyi200.apollo.research.dev-1t.cdx/README.md) | research.dev-1t hood | completed |
 | [research.dev-1t.cld](../bbugyi200.apollo.research.dev-1t.cld/README.md) | research.dev-1t hood | completed |
-| [research.dev-1t.final](../bbugyi200.apollo.research.dev-1t.final/README.md) | research.dev-1t hood | waiting |
+| [research.dev-1t.final](../bbugyi200.apollo.research.dev-1t.final/README.md) | research.dev-1t hood | completed |
 | [research.dev-1t.grk](../bbugyi200.apollo.research.dev-1t.grk/README.md) | research.dev-1t hood | completed |
 | [research.dev-1t.image](../bbugyi200.apollo.research.dev-1t.image/README.md) | research.dev-1t hood | waiting |
 | [research.dev-1t.linker](../bbugyi200.apollo.research.dev-1t.linker/README.md) | research.dev-1t hood | waiting |

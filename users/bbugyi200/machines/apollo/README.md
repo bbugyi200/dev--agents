@@ -14,4 +14,4 @@
 | [k5](hoods/k5/README.md) | 2 | 1 | completed 2 |
 | [research.80](hoods/research.80/README.md) | 7 | 0 | completed 7 |
 | [research.9e](hoods/research.9e/README.md) | 8 | 0 | completed 8 |
-| [research.dev-1t](hoods/research.dev-1t/README.md) | 8 | 0 | completed 4, waiting 4 |
+| [research.dev-1t](hoods/research.dev-1t/README.md) | 8 | 0 | completed 5, waiting 3 |
