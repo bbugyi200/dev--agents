@@ -2,10 +2,11 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** dev · **Hoods:** 9 · **Runs:** 38
+**Project:** dev · **Hoods:** 10 · **Runs:** 45
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
+| [dev-1v](hoods/dev-1v/README.md) | 3 | 1 | completed 3 |
 | [j0](hoods/j0/README.md) | 1 | 0 | completed 1 |
 | [j1](hoods/j1/README.md) | 1 | 0 | completed 1 |
 | [jb](hoods/jb/README.md) | 6 | 2 | completed 6 |
@@ -14,4 +15,4 @@
 | [k5](hoods/k5/README.md) | 2 | 1 | completed 2 |
 | [research.80](hoods/research.80/README.md) | 7 | 0 | completed 7 |
 | [research.9e](hoods/research.9e/README.md) | 8 | 0 | completed 8 |
-| [research.dev-1t](hoods/research.dev-1t/README.md) | 8 | 0 | completed 5, waiting 3 |
+| [research.dev-1t](hoods/research.dev-1t/README.md) | 12 | 2 | completed 12 |
