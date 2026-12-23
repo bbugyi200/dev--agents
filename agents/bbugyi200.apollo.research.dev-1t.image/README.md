@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.dev-1t](../../users/bbugyi200/machines/apollo/hoods/research.dev-1t/README.md) / research.dev-1t.image
 
-**Global name:** `bbugyi200.apollo.research.dev-1t.image` · **State:** waiting · **Source run:** `run-38bf555dc04b058334df048c52208460`
+**Global name:** `bbugyi200.apollo.research.dev-1t.image` · **State:** completed · **Source run:** `run-38bf555dc04b058334df048c52208460`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** research.dev-1t
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261223143203
+- Timing: 20261223143203 → 2026-12-23T20:22:14.759878+00:00
 - Commits: 0
 
 ## Files
