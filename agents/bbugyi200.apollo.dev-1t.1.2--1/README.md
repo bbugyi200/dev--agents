@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-1t](../../users/bbugyi200/machines/apollo/hoods/dev-1t/README.md) / [dev-1t.1.2](../../sessions/bbugyi200.apollo.dev-1t.1.2.md) / dev-1t.1.2--1
 
-**Global name:** `bbugyi200.apollo.dev-1t.1.2--1` · **State:** active · **Source run:** `run-dab935e931c26ba2261292d2669bff72`
+**Global name:** `bbugyi200.apollo.dev-1t.1.2--1` · **State:** completed · **Source run:** `run-dab935e931c26ba2261292d2669bff72`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-1t
 
@@ -12,19 +12,19 @@
 - Epic: [dev-1t.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-1t/dev-1t.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-23T22:20:56.406041+00:00
+- Timing: 2026-12-23T22:20:56.406041+00:00 → 2026-12-23T23:24:42.980286+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [dev-1t.1.1](../../sessions/bbugyi200.apollo.dev-1t.1.1.md) (session · 3) | dev-1t.1 hood | completed 3 |
-| [dev-1t.1.3](../bbugyi200.apollo.dev-1t.1.3/README.md) | dev-1t.1 hood | waiting |
+| [dev-1t.1.3](../bbugyi200.apollo.dev-1t.1.3/README.md) | dev-1t.1 hood | completed |
 | [dev-1t.1.4](../bbugyi200.apollo.dev-1t.1.4/README.md) | dev-1t.1 hood | waiting |
 | [dev-1t.1.5](../bbugyi200.apollo.dev-1t.1.5/README.md) | dev-1t.1 hood | waiting |
 | [dev-1t.1.land](../bbugyi200.apollo.dev-1t.1.land/README.md) | dev-1t.1 hood | waiting |
