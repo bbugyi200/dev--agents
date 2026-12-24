@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-1t.1.1](bbugyi200.apollo.dev-1t.1.1.md) (session · 3) | dev-1t.1 hood | completed 3 |
 | [dev-1t.1.3](../agents/bbugyi200.apollo.dev-1t.1.3/README.md) | dev-1t.1 hood | completed |
-| [dev-1t.1.4](../agents/bbugyi200.apollo.dev-1t.1.4/README.md) | dev-1t.1 hood | waiting |
+| [dev-1t.1.4](../agents/bbugyi200.apollo.dev-1t.1.4/README.md) | dev-1t.1 hood | completed |
 | [dev-1t.1.5](../agents/bbugyi200.apollo.dev-1t.1.5/README.md) | dev-1t.1 hood | waiting |
 | [dev-1t.1.land](../agents/bbugyi200.apollo.dev-1t.1.land/README.md) | dev-1t.1 hood | waiting |
 | [dev-1t.](../users/bbugyi200/machines/apollo/hoods/dev-1t/README.md) | ancestor hood | — |

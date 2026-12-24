@@ -6,7 +6,7 @@
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
-| [dev-1t](hoods/dev-1t/README.md) | 10 | 2 | completed 7, waiting 3 |
+| [dev-1t](hoods/dev-1t/README.md) | 10 | 2 | completed 8, waiting 2 |
 | [dev-1u](hoods/dev-1u/README.md) | 8 | 1 | completed 8 |
 | [dev-1v](hoods/dev-1v/README.md) | 3 | 1 | completed 3 |
 | [j0](hoods/j0/README.md) | 1 | 0 | completed 1 |
