@@ -61,6 +61,7 @@
 | [dev-1u.md](dev-1u.md) | fork:dev-1u %model:opus %effort:xhigh | - | [bbugyi200.apollo.dev-1u](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1u.md) | 0 |
 | [dev-1v.md](dev-1v.md) | %queue(weight=0.3) #fork:dev-1v--0 %model:opus@xhigh | - | [bbugyi200.apollo.dev-1v](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1v.md) | 0 |
 | [dev-2.6.md](dev-2.6.md) | fork:dev-2.6 %model:opus %effort:xhigh | - | [bbugyi200.athena.dev-2.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2.6.md) | 0 |
+| [dev-25.md](dev-25.md) | %model:@medium #gh:gh_bbugyi200__dev [@plan:202612/agent_refusal_row_loop.md][1] | - | [bbugyi200.athena.dev-25](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-25.md) | 1 |
 | [dev-p.1.md](dev-p.1.md) | fork:dev-p.1 %model:gpt-6.3-astra %effort:xhigh | - | [bbugyi200.athena.dev-p.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-p.1.md) | 0 |
 | [dev-q.1.md](dev-q.1.md) | %queue(weight=1) #fork:dev-q.1--plan %model:gpt-6-luna@xhigh | - | [bbugyi200.athena.dev-q.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.1.md) | 0 |
 | [dev-q.2.md](dev-q.2.md) | fork:dev-q.2 %model:muse-spark-1.3-contributor %effort:high | - | [bbugyi200.athena.dev-q.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.2.md) | 0 |
