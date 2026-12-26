@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.dev-2c](../../users/bbugyi200/machines/athena/hoods/research.dev-2c/README.md) / research.dev-2c.cdx
 
-**Global name:** `bbugyi200.athena.research.dev-2c.cdx` · **State:** active · **Source run:** `run-c8bb4c11299aa9ee9aa2b0cd9f47bd32`
+**Global name:** `bbugyi200.athena.research.dev-2c.cdx` · **State:** completed · **Source run:** `run-c8bb4c11299aa9ee9aa2b0cd9f47bd32`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** research.dev-2c
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-26T20:02:11.286358+00:00
+- Timing: 2026-12-26T20:02:11.286358+00:00 → 2026-12-26T20:18:52.943246+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -42,8 +42,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.dev-2c.cld](../bbugyi200.athena.research.dev-2c.cld/README.md) | research.dev-2c hood | completed |
 | [research.dev-2c.final](../bbugyi200.athena.research.dev-2c.final/README.md) | research.dev-2c hood | waiting |
-| [research.dev-2c.gem](../bbugyi200.athena.research.dev-2c.gem/README.md) | research.dev-2c hood | active |
-| [research.dev-2c.grk](../bbugyi200.athena.research.dev-2c.grk/README.md) | research.dev-2c hood | active |
+| [research.dev-2c.gem](../bbugyi200.athena.research.dev-2c.gem/README.md) | research.dev-2c hood | completed |
+| [research.dev-2c.grk](../bbugyi200.athena.research.dev-2c.grk/README.md) | research.dev-2c hood | completed |
 | [research.dev-2c.image](../bbugyi200.athena.research.dev-2c.image/README.md) | research.dev-2c hood | waiting |
 | [research.dev-2c.linker](../bbugyi200.athena.research.dev-2c.linker/README.md) | research.dev-2c hood | waiting |
 | [research.dev-2c.plan](../bbugyi200.athena.research.dev-2c.plan/README.md) | research.dev-2c hood | waiting |
