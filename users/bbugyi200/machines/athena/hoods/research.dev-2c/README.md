@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.dev-2c
 
-**Global hood:** `bbugyi200.athena.research.dev-2c` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
+**Global hood:** `bbugyi200.athena.research.dev-2c` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [research.dev-2c.cdx](../../../../../../agents/bbugyi200.athena.research.dev-2c.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-26T20:02:11.286358+00:00 → 2026-12-26T20:18:52.943246+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.dev-2c.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.dev-2c.cdx/chat.md) |
 | [research.dev-2c.plan](../../../../../../agents/bbugyi200.athena.research.dev-2c.plan/README.md) | waiting | opus / claude | 20261226150035 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.dev-2c.plan/prompt.md) |
 | [research.dev-2c.linker](../../../../../../agents/bbugyi200.athena.research.dev-2c.linker/README.md) | waiting | opus / claude | 20261226150034 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.dev-2c.linker/prompt.md) |
-| [research.dev-2c.image](../../../../../../agents/bbugyi200.athena.research.dev-2c.image/README.md) | waiting | gpt-6.3-astra / codex | 20261226150033 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.dev-2c.image/prompt.md) |
+| [research.dev-2c.image](../../../../../../agents/bbugyi200.athena.research.dev-2c.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-26T20:33:38.755035+00:00 → 2026-12-26T20:41:28.320469+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.dev-2c.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.dev-2c.image/chat.md) |

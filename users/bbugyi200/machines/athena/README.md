@@ -31,4 +31,4 @@
 | [research.79](hoods/research.79/README.md) | 9 | 1 | completed 9 |
 | [research.7c](hoods/research.7c/README.md) | 9 | 1 | completed 9 |
 | [research.dev-1c](hoods/research.dev-1c/README.md) | 4 | 0 | completed 3, dismissed 1 |
-| [research.dev-2c](hoods/research.dev-2c/README.md) | 8 | 0 | completed 5, waiting 3 |
+| [research.dev-2c](hoods/research.dev-2c/README.md) | 8 | 0 | completed 6, waiting 2 |
