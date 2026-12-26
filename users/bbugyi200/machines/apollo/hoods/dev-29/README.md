@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / dev-29
 
-**Global hood:** `bbugyi200.apollo.dev-29` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 5, waiting 3
+**Global hood:** `bbugyi200.apollo.dev-29` · **Runs:** 9 · **Sessions:** 1 · **States:** completed 6, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -14,4 +14,4 @@
 | [dev-29.1.3](../../../../../../agents/bbugyi200.apollo.dev-29.1.3/README.md) | waiting | opus / claude | 20261226133612 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-29.1.3/prompt.md) |
 | [dev-29.1.land](../../../../../../agents/bbugyi200.apollo.dev-29.1.land/README.md) | waiting | gpt-6.3-astra / codex | 20261226133614 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-29.1.land/prompt.md) |
 | [dev-29--review](../../../../../../sessions/bbugyi200.apollo.dev-29.md#member-review) | completed | gpt-6.3-astra / codex | 2026-12-26T18:18:45.608661+00:00 → 2026-12-26T18:31:55.190673+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-29--review/chat.md) |
-| [dev-29.1.1](../../../../../../agents/bbugyi200.apollo.dev-29.1.1/README.md) | active | opus / claude | 2026-12-26T18:37:36.876686+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-29.1.1/prompt.md) |
+| [dev-29.1.1](../../../../../../agents/bbugyi200.apollo.dev-29.1.1/README.md) | completed | opus / claude | 2026-12-26T18:37:36.876686+00:00 → 2026-12-26T20:51:53.284328+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-29.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-29.1.1/chat.md) |

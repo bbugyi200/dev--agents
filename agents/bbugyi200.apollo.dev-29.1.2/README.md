@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-29](../../sessions/bbugyi200.apollo.dev-29.md) (session · 4) | ancestor | completed 4 |
-| [dev-29.1.1](../bbugyi200.apollo.dev-29.1.1/README.md) | dev-29.1 hood | active |
+| [dev-29.1.1](../bbugyi200.apollo.dev-29.1.1/README.md) | dev-29.1 hood | completed |
 | [dev-29.1.3](../bbugyi200.apollo.dev-29.1.3/README.md) | dev-29.1 hood | waiting |
 | [dev-29.1.4](../bbugyi200.apollo.dev-29.1.4/README.md) | dev-29.1 hood | waiting |
 | [dev-29.1.land](../bbugyi200.apollo.dev-29.1.land/README.md) | dev-29.1 hood | waiting |
