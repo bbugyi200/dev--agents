@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-2c](../../users/bbugyi200/machines/athena/hoods/dev-2c/README.md) / [dev-2c.1.7](../../sessions/bbugyi200.athena.dev-2c.1.7.md) / dev-2c.1.7--2
 
-**Global name:** `bbugyi200.athena.dev-2c.1.7--2` · **State:** active · **Source run:** `run-3e9f7efdf5d95c97009ed9dc39412e3a`
+**Global name:** `bbugyi200.athena.dev-2c.1.7--2` · **State:** completed · **Source run:** `run-3e9f7efdf5d95c97009ed9dc39412e3a`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-2c
 
@@ -12,12 +12,12 @@
 - Epic: [dev-2c.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2c/dev-2c.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T11:45:42.326291+00:00
+- Timing: 2026-12-27T11:45:42.326291+00:00 → 2026-12-27T11:48:00.982428+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -29,5 +29,5 @@
 | [dev-2c.1.4](../bbugyi200.athena.dev-2c.1.4/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.5](../bbugyi200.athena.dev-2c.1.5/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.6](../bbugyi200.athena.dev-2c.1.6/README.md) | dev-2c.1 hood | completed |
-| [dev-2c.1.land](../bbugyi200.athena.dev-2c.1.land/README.md) | dev-2c.1 hood | waiting |
+| [dev-2c.1.land](../../sessions/bbugyi200.athena.dev-2c.1.land.md) (session · 3) | dev-2c.1 hood | active 2, completed 1 |
 | [dev-2c.](../../users/bbugyi200/machines/athena/hoods/dev-2c/README.md) | ancestor hood | — |
