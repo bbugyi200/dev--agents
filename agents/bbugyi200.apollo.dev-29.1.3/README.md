@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-29](../../users/bbugyi200/machines/apollo/hoods/dev-29/README.md) / dev-29.1.3
 
-**Global name:** `bbugyi200.apollo.dev-29.1.3` · **State:** waiting · **Source run:** `run-a85881471974c30a77360b830f80a5bf`
+**Global name:** `bbugyi200.apollo.dev-29.1.3` · **State:** completed · **Source run:** `run-a85881471974c30a77360b830f80a5bf`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-29
 
@@ -12,12 +12,12 @@
 - Epic: [dev-29.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-29/dev-29.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226133612
+- Timing: 2026-12-26T20:52:14.845247+00:00 → 2026-12-27T02:14:45.332249+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

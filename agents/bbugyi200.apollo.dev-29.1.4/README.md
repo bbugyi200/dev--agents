@@ -26,6 +26,6 @@
 | [dev-29](../../sessions/bbugyi200.apollo.dev-29.md) (session · 4) | ancestor | completed 4 |
 | [dev-29.1.1](../bbugyi200.apollo.dev-29.1.1/README.md) | dev-29.1 hood | completed |
 | [dev-29.1.2](../bbugyi200.apollo.dev-29.1.2/README.md) | dev-29.1 hood | completed |
-| [dev-29.1.3](../bbugyi200.apollo.dev-29.1.3/README.md) | dev-29.1 hood | waiting |
+| [dev-29.1.3](../bbugyi200.apollo.dev-29.1.3/README.md) | dev-29.1 hood | completed |
 | [dev-29.1.land](../bbugyi200.apollo.dev-29.1.land/README.md) | dev-29.1 hood | waiting |
 | [dev-29.](../../users/bbugyi200/machines/apollo/hoods/dev-29/README.md) | ancestor hood | — |
