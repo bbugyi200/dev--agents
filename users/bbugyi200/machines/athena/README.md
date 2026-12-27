@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** dev · **Hoods:** 27 · **Runs:** 510
+**Project:** dev · **Hoods:** 27 · **Runs:** 514
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -21,7 +21,7 @@
 | [dev-2](hoods/dev-2/README.md) | 17 | 3 | active 1, completed 16 |
 | [dev-25](hoods/dev-25/README.md) | 4 | 1 | completed 4 |
 | [dev-2a](hoods/dev-2a/README.md) | 2 | 1 | completed 2 |
-| [dev-2c](hoods/dev-2c/README.md) | 8 | 0 | completed 6, waiting 2 |
+| [dev-2c](hoods/dev-2c/README.md) | 12 | 1 | active 1, completed 10, waiting 1 |
 | [dev-p](hoods/dev-p/README.md) | 11 | 2 | completed 10, dismissed 1 |
 | [dev-q](hoods/dev-q/README.md) | 74 | 17 | completed 61, dismissed 6, failed 6, waiting 1 |
 | [dev-z](hoods/dev-z/README.md) | 214 | 34 | active 4, completed 172, dismissed 6, failed 32 |
@@ -32,4 +32,4 @@
 | [research.79](hoods/research.79/README.md) | 9 | 1 | completed 9 |
 | [research.7c](hoods/research.7c/README.md) | 9 | 1 | completed 9 |
 | [research.dev-1c](hoods/research.dev-1c/README.md) | 4 | 0 | completed 3, dismissed 1 |
-| [research.dev-2c](hoods/research.dev-2c/README.md) | 10 | 1 | active 1, completed 9 |
+| [research.dev-2c](hoods/research.dev-2c/README.md) | 10 | 1 | completed 10 |
