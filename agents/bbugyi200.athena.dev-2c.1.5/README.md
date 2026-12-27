@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-2c.1.1](../bbugyi200.athena.dev-2c.1.1/README.md) | dev-2c.1 hood | completed |
-| [dev-2c.1.2](../bbugyi200.athena.dev-2c.1.2/README.md) | dev-2c.1 hood | waiting |
+| [dev-2c.1.2](../bbugyi200.athena.dev-2c.1.2/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.3](../bbugyi200.athena.dev-2c.1.3/README.md) | dev-2c.1 hood | waiting |
 | [dev-2c.1.4](../bbugyi200.athena.dev-2c.1.4/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.6](../bbugyi200.athena.dev-2c.1.6/README.md) | dev-2c.1 hood | waiting |
