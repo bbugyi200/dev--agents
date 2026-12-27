@@ -46,5 +46,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.dev-2c.grk](../bbugyi200.athena.research.dev-2c.grk/README.md) | research.dev-2c hood | completed |
 | [research.dev-2c.image](../bbugyi200.athena.research.dev-2c.image/README.md) | research.dev-2c hood | completed |
 | [research.dev-2c.linker](../bbugyi200.athena.research.dev-2c.linker/README.md) | research.dev-2c hood | completed |
-| [research.dev-2c.plan](../../sessions/bbugyi200.athena.research.dev-2c.plan.md) (session · 3) | research.dev-2c hood | active 1, completed 2 |
+| [research.dev-2c.plan](../../sessions/bbugyi200.athena.research.dev-2c.plan.md) (session · 3) | research.dev-2c hood | completed 3 |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |

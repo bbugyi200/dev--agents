@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `research.dev-2c` · Members: 3 · Bead: [dev
 
 ```mermaid
 flowchart TD
-  n0["research.dev-2c.plan--mon [active]"]
+  n0["research.dev-2c.plan--mon [completed]"]
   n1["research.dev-2c.plan--gate [completed]"]
   n0 --> n1
   n2["research.dev-2c.plan--plan [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | research.dev-2c.plan--mon | active | opus / claude | 2026-12-26T20:49:39.700861+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | research.dev-2c.plan--mon | completed | opus / claude | 2026-12-26T20:49:39.700861+00:00 → 2026-12-26T20:54:30.391088+00:00 | 0 | — | — |
 | <a id="member-gate"></a>gate | research.dev-2c.plan--gate | completed | opus / claude | 2026-12-26T20:49:27.645912+00:00 → 2026-12-26T20:49:43.537533+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.dev-2c.plan--gate/chat.md) |
 | <a id="member-plan"></a>plan | research.dev-2c.plan--plan | completed | opus / claude | 2026-12-26T20:33:48.632927+00:00 → 2026-12-26T20:44:50.229442+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.dev-2c.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.dev-2c.plan--plan/chat.md) |
 
