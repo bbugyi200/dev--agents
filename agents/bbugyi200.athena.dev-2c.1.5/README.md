@@ -29,5 +29,5 @@
 | [dev-2c.1.4](../bbugyi200.athena.dev-2c.1.4/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.6](../bbugyi200.athena.dev-2c.1.6/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.7](../../sessions/bbugyi200.athena.dev-2c.1.7.md) (session · 5) | dev-2c.1 hood | completed 5 |
-| [dev-2c.1.land](../../sessions/bbugyi200.athena.dev-2c.1.land.md) (session · 3) | dev-2c.1 hood | active 2, completed 1 |
+| [dev-2c.1.land](../../sessions/bbugyi200.athena.dev-2c.1.land.md) (session · 5) | dev-2c.1 hood | completed 5 |
 | [dev-2c.](../../users/bbugyi200/machines/athena/hoods/dev-2c/README.md) | ancestor hood | — |

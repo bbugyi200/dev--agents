@@ -39,5 +39,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-2c.1.4](../agents/bbugyi200.athena.dev-2c.1.4/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.5](../agents/bbugyi200.athena.dev-2c.1.5/README.md) | dev-2c.1 hood | completed |
 | [dev-2c.1.6](../agents/bbugyi200.athena.dev-2c.1.6/README.md) | dev-2c.1 hood | completed |
-| [dev-2c.1.land](bbugyi200.athena.dev-2c.1.land.md) (session · 3) | dev-2c.1 hood | active 2, completed 1 |
+| [dev-2c.1.land](bbugyi200.athena.dev-2c.1.land.md) (session · 5) | dev-2c.1 hood | completed 5 |
 | [dev-2c.](../users/bbugyi200/machines/athena/hoods/dev-2c/README.md) | ancestor hood | — |
