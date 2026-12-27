@@ -1,0 +1,16 @@
+# Hood: dev-2c
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-2c
+
+**Global hood:** `bbugyi200.athena.dev-2c` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 1, waiting 7
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [dev-2c.1.6](../../../../../../agents/bbugyi200.athena.dev-2c.1.6/README.md) | waiting | opus / claude | 20261226155233 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.6/prompt.md) |
+| [dev-2c.1.4](../../../../../../agents/bbugyi200.athena.dev-2c.1.4/README.md) | waiting | opus / claude | 20261226155231 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.4/prompt.md) |
+| [dev-2c.1.7](../../../../../../agents/bbugyi200.athena.dev-2c.1.7/README.md) | waiting | opus / claude | 20261226155234 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.7/prompt.md) |
+| [dev-2c.1.5](../../../../../../agents/bbugyi200.athena.dev-2c.1.5/README.md) | waiting | opus / claude | 20261226155232 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.5/prompt.md) |
+| [dev-2c.1.1](../../../../../../agents/bbugyi200.athena.dev-2c.1.1/README.md) | completed | opus / claude | 2026-12-26T20:53:35.406923+00:00 → 2026-12-27T00:06:03.402025+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-2c.1.1/chat.md) |
+| [dev-2c.1.land](../../../../../../agents/bbugyi200.athena.dev-2c.1.land/README.md) | waiting | opus / claude | 20261226155235 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.land/prompt.md) |
+| [dev-2c.1.2](../../../../../../agents/bbugyi200.athena.dev-2c.1.2/README.md) | waiting | opus / claude | 20261226155229 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.2/prompt.md) |
+| [dev-2c.1.3](../../../../../../agents/bbugyi200.athena.dev-2c.1.3/README.md) | waiting | opus / claude | 20261226155230 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-2c.1.3/prompt.md) |
