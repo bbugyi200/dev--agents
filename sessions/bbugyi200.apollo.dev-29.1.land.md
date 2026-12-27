@@ -8,10 +8,10 @@ Owner: `bbugyi200.apollo` · Hood: `dev-29` · Members: 3 · Bead: [dev-29.1](ht
 
 ```mermaid
 flowchart TD
-  n0["dev-29.1.land--code [active]"]
+  n0["dev-29.1.land--code [completed]"]
   n1["dev-29.1.land--gate [completed]"]
   n0 --> n1
-  n2["dev-29.1.land--plan [active]"]
+  n2["dev-29.1.land--plan [completed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | dev-29.1.land--code | active | opus / claude | 2026-12-27T04:28:10.747173+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | dev-29.1.land--code | completed | opus / claude | 2026-12-27T04:28:10.747173+00:00 → 2026-12-27T08:04:20.173390+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-29.1.land--code/chat.md) |
 | <a id="member-gate"></a>gate | dev-29.1.land--gate | completed | gpt-6.3-astra / codex | 2026-12-27T04:27:22.478969+00:00 → 2026-12-27T04:27:29.153977+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-29.1.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | dev-29.1.land--plan | active | gpt-6.3-astra / codex | 2026-12-27T04:10:34.232773+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-29.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-29.1.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | dev-29.1.land--plan | completed | gpt-6.3-astra / codex | 2026-12-27T04:10:34.232773+00:00 → 2026-12-27T08:04:20.173390+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-29.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-29.1.land--plan/chat.md) |
 
 ## Neighbors
 

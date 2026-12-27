@@ -54,4 +54,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-29.1.2](../bbugyi200.apollo.dev-29.1.2/README.md) | descendant | completed |
 | [dev-29.1.3](../bbugyi200.apollo.dev-29.1.3/README.md) | descendant | completed |
 | [dev-29.1.4](../bbugyi200.apollo.dev-29.1.4/README.md) | descendant | completed |
-| [dev-29.1.land](../../sessions/bbugyi200.apollo.dev-29.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [dev-29.1.land](../../sessions/bbugyi200.apollo.dev-29.1.land.md) (session · 3) | descendant | completed 3 |

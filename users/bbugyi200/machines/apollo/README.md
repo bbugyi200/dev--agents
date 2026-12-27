@@ -10,7 +10,7 @@
 | [dev-1u](hoods/dev-1u/README.md) | 8 | 1 | completed 8 |
 | [dev-1v](hoods/dev-1v/README.md) | 3 | 1 | completed 3 |
 | [dev-28](hoods/dev-28/README.md) | 1 | 0 | completed 1 |
-| [dev-29](hoods/dev-29/README.md) | 11 | 2 | active 2, completed 9 |
+| [dev-29](hoods/dev-29/README.md) | 11 | 2 | completed 11 |
 | [j0](hoods/j0/README.md) | 1 | 0 | completed 1 |
 | [j1](hoods/j1/README.md) | 1 | 0 | completed 1 |
 | [jb](hoods/jb/README.md) | 6 | 2 | completed 6 |
