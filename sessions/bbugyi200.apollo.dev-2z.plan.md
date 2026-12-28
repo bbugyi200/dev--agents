@@ -28,6 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-2z.1.1](bbugyi200.apollo.dev-2z.1.1.md) (session · 2) | dev-2z hood | completed 1, failed 1 |
+| [dev-2z.1.1](../agents/bbugyi200.apollo.dev-2z.1.1/README.md) | dev-2z hood | completed |
 | [dev-2z.1.2](../agents/bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z hood | completed |
 | [dev-2z.1.3](../agents/bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z hood | completed |
 | [dev-2z.1.4](../agents/bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z hood | active |

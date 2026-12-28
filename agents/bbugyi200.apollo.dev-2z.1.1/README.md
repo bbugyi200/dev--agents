@@ -1,5 +1,31 @@
-# Moved to sessions/bbugyi200.apollo.dev-2z.1.1.md
+# Agent: dev-2z.1.1
 
-This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-2z](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) / dev-2z.1.1
 
-Session page: [`sessions/bbugyi200.apollo.dev-2z.1.1.md`](../../sessions/bbugyi200.apollo.dev-2z.1.1.md).
+**Global name:** `bbugyi200.apollo.dev-2z.1.1` · **State:** completed · **Source run:** `run-76a3cfba6b0773be4f65b6f20a52e657`
+
+**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-2z
+
+## Summary
+
+- Bead: [dev-2z.1.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2z/dev-2z.1.1.md)
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T15:52:24.487377+00:00 → 2026-12-28T21:53:23.278531+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z.1 hood | completed |
+| [dev-2z.1.3](../bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z.1 hood | completed |
+| [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z.1 hood | active |
+| [dev-2z.1.5](../bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.6](../bbugyi200.apollo.dev-2z.1.6/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.land](../bbugyi200.apollo.dev-2z.1.land/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) | ancestor hood | — |
