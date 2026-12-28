@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-2z](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) / dev-2z.gem
 
-**Global name:** `bbugyi200.apollo.dev-2z.gem` · **State:** active · **Source run:** `run-38d64db2d7126837890dd65fc734b790`
+**Global name:** `bbugyi200.apollo.dev-2z.gem` · **State:** completed · **Source run:** `run-38d64db2d7126837890dd65fc734b790`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-2z
 
@@ -10,18 +10,37 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-28T02:27:21.253780+00:00
+- Timing: 2026-12-28T02:27:21.253780+00:00 → 2026-12-28T02:45:46.761635+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/auto\_link\_ref\_research\_reports\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261227212606/auto\_link\_ref\_research\_reports\_\_gem-7022b731… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/auto_link_ref_research_reports__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261227212606/auto_link_ref_research_reports__gem-7022b731d5cf.md
+  ref: file:explicit:373391a07c05613612cf69b4
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_15/sase/repos/research/202612/auto_link_ref_research_reports__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-2z.cdx](../bbugyi200.apollo.dev-2z.cdx/README.md) | dev-2z hood | active |
+| [dev-2z.cdx](../bbugyi200.apollo.dev-2z.cdx/README.md) | dev-2z hood | completed |
 | [dev-2z.cld](../bbugyi200.apollo.dev-2z.cld/README.md) | dev-2z hood | completed |
 | [dev-2z.final](../bbugyi200.apollo.dev-2z.final/README.md) | dev-2z hood | waiting |
 | [dev-2z.grk](../bbugyi200.apollo.dev-2z.grk/README.md) | dev-2z hood | active |
