@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-35](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) / dev-35.image
 
-**Global name:** `bbugyi200.athena.dev-35.image` · **State:** waiting · **Source run:** `run-a3989a3570e4ff08751cc9e35ef9764a`
+**Global name:** `bbugyi200.athena.dev-35.image` · **State:** completed · **Source run:** `run-a3989a3570e4ff08751cc9e35ef9764a`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-35
 
@@ -10,12 +10,47 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261228133232
+- Timing: 2026-12-28T19:04:22.445830+00:00 → 2026-12-28T19:11:51.495669+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/obsidian\_agent\_log/obsidian\_agent\_log.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261228133232/obsidian\_agent\_log.diagrams-092fe… |
+| `diagrams` | {considered: 16, count: 3, manifest: 202612/obsidian\_agent\_log/obsidian\_agent\_log.diagrams.md, source\_ref: file:explicit:63f4b01198e3d6c6c5561ae8, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/obsidian_agent_log/obsidian_agent_log.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261228133232/obsidian_agent_log.diagrams-092feb156091.md
+  ref: file:explicit:3d1aa374bb95726169fa1f37
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/obsidian_agent_log/obsidian_agent_log.diagrams.md
+- kind: image
+  label: image:202612/obsidian_agent_log/obsidian_agent_log_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261228133232/obsidian_agent_log_infographic-895e4dd8576b.png
+  ref: file:explicit:3491fe2c68a2adb6049029dc
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/obsidian_agent_log/obsidian_agent_log_infographic.png
+```
+
+#### diagrams
+
+```yaml
+considered: 16
+count: 3
+manifest: 202612/obsidian_agent_log/obsidian_agent_log.diagrams.md
+source_ref: file:explicit:63f4b01198e3d6c6c5561ae8
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
