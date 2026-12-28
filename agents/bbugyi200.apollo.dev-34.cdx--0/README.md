@@ -22,9 +22,9 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-34.cld](../bbugyi200.apollo.dev-34.cld/README.md) | dev-34 hood | completed |
-| [dev-34.final](../bbugyi200.apollo.dev-34.final/README.md) | dev-34 hood | waiting |
+| [dev-34.final](../bbugyi200.apollo.dev-34.final/README.md) | dev-34 hood | dismissed |
 | [dev-34.gem](../bbugyi200.apollo.dev-34.gem/README.md) | dev-34 hood | completed |
 | [dev-34.grk](../bbugyi200.apollo.dev-34.grk/README.md) | dev-34 hood | completed |
-| [dev-34.image](../bbugyi200.apollo.dev-34.image/README.md) | dev-34 hood | waiting |
-| [dev-34.linker](../bbugyi200.apollo.dev-34.linker/README.md) | dev-34 hood | waiting |
-| [dev-34.plan](../bbugyi200.apollo.dev-34.plan/README.md) | dev-34 hood | waiting |
+| [dev-34.image](../bbugyi200.apollo.dev-34.image/README.md) | dev-34 hood | dismissed |
+| [dev-34.linker](../bbugyi200.apollo.dev-34.linker/README.md) | dev-34 hood | dismissed |
+| [dev-34.plan](../bbugyi200.apollo.dev-34.plan/README.md) | dev-34 hood | dismissed |

@@ -21,10 +21,10 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-34.cdx](../../sessions/bbugyi200.apollo.dev-34.cdx.md) (session · 3) | dev-34 hood | active 1, completed 1, failed 1 |
+| [dev-34.cdx](../../sessions/bbugyi200.apollo.dev-34.cdx.md) (session · 3) | dev-34 hood | completed 1, dismissed 1, failed 1 |
 | [dev-34.cld](../bbugyi200.apollo.dev-34.cld/README.md) | dev-34 hood | completed |
-| [dev-34.final](../bbugyi200.apollo.dev-34.final/README.md) | dev-34 hood | waiting |
+| [dev-34.final](../bbugyi200.apollo.dev-34.final/README.md) | dev-34 hood | dismissed |
 | [dev-34.grk](../bbugyi200.apollo.dev-34.grk/README.md) | dev-34 hood | completed |
-| [dev-34.image](../bbugyi200.apollo.dev-34.image/README.md) | dev-34 hood | waiting |
-| [dev-34.linker](../bbugyi200.apollo.dev-34.linker/README.md) | dev-34 hood | waiting |
-| [dev-34.plan](../bbugyi200.apollo.dev-34.plan/README.md) | dev-34 hood | waiting |
+| [dev-34.image](../bbugyi200.apollo.dev-34.image/README.md) | dev-34 hood | dismissed |
+| [dev-34.linker](../bbugyi200.apollo.dev-34.linker/README.md) | dev-34 hood | dismissed |
+| [dev-34.plan](../bbugyi200.apollo.dev-34.plan/README.md) | dev-34 hood | dismissed |

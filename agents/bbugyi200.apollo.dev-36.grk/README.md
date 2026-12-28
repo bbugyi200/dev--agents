@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-36](../../users/bbugyi200/machines/apollo/hoods/dev-36/README.md) / dev-36.grk
 
-**Global name:** `bbugyi200.apollo.dev-36.grk` · **State:** active · **Source run:** `run-c9fcd632cc3e0184f360b162fe32dcf6`
+**Global name:** `bbugyi200.apollo.dev-36.grk` · **State:** dismissed · **Source run:** `run-c9fcd632cc3e0184f360b162fe32dcf6`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-36
 
@@ -10,7 +10,7 @@
 
 - Model: grok-4.7
 - Provider: grok
-- Timing: 2026-12-28T18:53:26.833881+00:00
+- Timing: 2026-12-28T13:53:26.833881 → 2026-12-28T14:28:42.238568
 - Commits: 0
 - Variables: [1](#variables)
 
@@ -41,9 +41,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [dev-36.cdx](../bbugyi200.apollo.dev-36.cdx/README.md) | dev-36 hood | completed |
-| [dev-36.cld](../../sessions/bbugyi200.apollo.dev-36.cld.md) (session · 3) | dev-36 hood | active 1, completed 2 |
-| [dev-36.final](../bbugyi200.apollo.dev-36.final/README.md) | dev-36 hood | waiting |
+| [dev-36.cld](../../sessions/bbugyi200.apollo.dev-36.cld.md) (session · 3) | dev-36 hood | completed 2, dismissed 1 |
+| [dev-36.final](../bbugyi200.apollo.dev-36.final/README.md) | dev-36 hood | dismissed |
 | [dev-36.gem](../bbugyi200.apollo.dev-36.gem/README.md) | dev-36 hood | completed |
-| [dev-36.image](../bbugyi200.apollo.dev-36.image/README.md) | dev-36 hood | waiting |
-| [dev-36.linker](../bbugyi200.apollo.dev-36.linker/README.md) | dev-36 hood | waiting |
-| [dev-36.plan](../bbugyi200.apollo.dev-36.plan/README.md) | dev-36 hood | waiting |
+| [dev-36.image](../bbugyi200.apollo.dev-36.image/README.md) | dev-36 hood | dismissed |
+| [dev-36.linker](../bbugyi200.apollo.dev-36.linker/README.md) | dev-36 hood | dismissed |
+| [dev-36.plan](../bbugyi200.apollo.dev-36.plan/README.md) | dev-36 hood | dismissed |

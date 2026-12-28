@@ -40,10 +40,10 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-36.cld](../../sessions/bbugyi200.apollo.dev-36.cld.md) (session · 3) | dev-36 hood | active 1, completed 2 |
-| [dev-36.final](../bbugyi200.apollo.dev-36.final/README.md) | dev-36 hood | waiting |
+| [dev-36.cld](../../sessions/bbugyi200.apollo.dev-36.cld.md) (session · 3) | dev-36 hood | completed 2, dismissed 1 |
+| [dev-36.final](../bbugyi200.apollo.dev-36.final/README.md) | dev-36 hood | dismissed |
 | [dev-36.gem](../bbugyi200.apollo.dev-36.gem/README.md) | dev-36 hood | completed |
-| [dev-36.grk](../bbugyi200.apollo.dev-36.grk/README.md) | dev-36 hood | active |
-| [dev-36.image](../bbugyi200.apollo.dev-36.image/README.md) | dev-36 hood | waiting |
-| [dev-36.linker](../bbugyi200.apollo.dev-36.linker/README.md) | dev-36 hood | waiting |
-| [dev-36.plan](../bbugyi200.apollo.dev-36.plan/README.md) | dev-36 hood | waiting |
+| [dev-36.grk](../bbugyi200.apollo.dev-36.grk/README.md) | dev-36 hood | dismissed |
+| [dev-36.image](../bbugyi200.apollo.dev-36.image/README.md) | dev-36 hood | dismissed |
+| [dev-36.linker](../bbugyi200.apollo.dev-36.linker/README.md) | dev-36 hood | dismissed |
+| [dev-36.plan](../bbugyi200.apollo.dev-36.plan/README.md) | dev-36 hood | dismissed |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-34](../../users/bbugyi200/machines/apollo/hoods/dev-34/README.md) / [dev-34.cdx](../../sessions/bbugyi200.apollo.dev-34.cdx.md) / dev-34.cdx--1
 
-**Global name:** `bbugyi200.apollo.dev-34.cdx--1` · **State:** active · **Source run:** `run-a939931eddbc6612ac293f6f7d669438`
+**Global name:** `bbugyi200.apollo.dev-34.cdx--1` · **State:** dismissed · **Source run:** `run-a939931eddbc6612ac293f6f7d669438`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-34
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-28T19:25:57.260433+00:00
+- Timing: 2026-12-28T14:25:57.260433 → 2026-12-28T14:28:58.356917
 - Commits: 0
 - Variables: [1](#variables)
 
@@ -41,9 +41,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [dev-34.cld](../bbugyi200.apollo.dev-34.cld/README.md) | dev-34 hood | completed |
-| [dev-34.final](../bbugyi200.apollo.dev-34.final/README.md) | dev-34 hood | waiting |
+| [dev-34.final](../bbugyi200.apollo.dev-34.final/README.md) | dev-34 hood | dismissed |
 | [dev-34.gem](../bbugyi200.apollo.dev-34.gem/README.md) | dev-34 hood | completed |
 | [dev-34.grk](../bbugyi200.apollo.dev-34.grk/README.md) | dev-34 hood | completed |
-| [dev-34.image](../bbugyi200.apollo.dev-34.image/README.md) | dev-34 hood | waiting |
-| [dev-34.linker](../bbugyi200.apollo.dev-34.linker/README.md) | dev-34 hood | waiting |
-| [dev-34.plan](../bbugyi200.apollo.dev-34.plan/README.md) | dev-34 hood | waiting |
+| [dev-34.image](../bbugyi200.apollo.dev-34.image/README.md) | dev-34 hood | dismissed |
+| [dev-34.linker](../bbugyi200.apollo.dev-34.linker/README.md) | dev-34 hood | dismissed |
+| [dev-34.plan](../bbugyi200.apollo.dev-34.plan/README.md) | dev-34 hood | dismissed |
