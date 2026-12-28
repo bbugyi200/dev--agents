@@ -1,0 +1,37 @@
+# Agent: dev-35.1.6
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-35](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) / dev-35.1.6
+
+**Global name:** `bbugyi200.athena.dev-35.1.6` · **State:** waiting · **Source run:** `run-aec1cc9b24c8418c3bc584fba18e0a22`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-35
+
+## Summary
+
+- Bead: [dev-35.1.6](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-35/dev-35.1.6.md)
+- Epic: [dev-35.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-35/dev-35.1.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261228143204
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-35.1.1](../bbugyi200.athena.dev-35.1.1/README.md) | dev-35.1 hood | active |
+| [dev-35.1.10](../bbugyi200.athena.dev-35.1.10/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.11](../bbugyi200.athena.dev-35.1.11/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.2](../bbugyi200.athena.dev-35.1.2/README.md) | dev-35.1 hood | completed |
+| [dev-35.1.3](../bbugyi200.athena.dev-35.1.3/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.4](../bbugyi200.athena.dev-35.1.4/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.5](../bbugyi200.athena.dev-35.1.5/README.md) | dev-35.1 hood | active |
+| [dev-35.1.7](../bbugyi200.athena.dev-35.1.7/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.8](../bbugyi200.athena.dev-35.1.8/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.9](../bbugyi200.athena.dev-35.1.9/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.land](../bbugyi200.athena.dev-35.1.land/README.md) | dev-35.1 hood | waiting |
+| [dev-35.](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) | ancestor hood | — |
