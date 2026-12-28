@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-2z](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) / dev-2z.image
 
-**Global name:** `bbugyi200.apollo.dev-2z.image` · **State:** waiting · **Source run:** `run-071796a1913b3e1f9bc8a3c51cf21533`
+**Global name:** `bbugyi200.apollo.dev-2z.image` · **State:** completed · **Source run:** `run-071796a1913b3e1f9bc8a3c51cf21533`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-2z
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227212608
+- Timing: 2026-12-28T03:06:12.914879+00:00 → 2026-12-28T03:15:32.369666+00:00
 - Commits: 0
 - Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -56,10 +56,14 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-2z.1.1](../bbugyi200.apollo.dev-2z.1.1/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.3](../bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z hood | active |
 | [dev-2z.cdx](../bbugyi200.apollo.dev-2z.cdx/README.md) | dev-2z hood | completed |
 | [dev-2z.cld](../bbugyi200.apollo.dev-2z.cld/README.md) | dev-2z hood | completed |
 | [dev-2z.final](../bbugyi200.apollo.dev-2z.final/README.md) | dev-2z hood | completed |
 | [dev-2z.gem](../bbugyi200.apollo.dev-2z.gem/README.md) | dev-2z hood | completed |
 | [dev-2z.grk](../bbugyi200.apollo.dev-2z.grk/README.md) | dev-2z hood | completed |
-| [dev-2z.linker](../bbugyi200.apollo.dev-2z.linker/README.md) | dev-2z hood | waiting |
-| [dev-2z.plan](../bbugyi200.apollo.dev-2z.plan/README.md) | dev-2z hood | waiting |
+| [dev-2z.linker](../bbugyi200.apollo.dev-2z.linker/README.md) | dev-2z hood | completed |
+| [dev-2z.plan](../../sessions/bbugyi200.apollo.dev-2z.plan.md) (session · 3) | dev-2z hood | active 1, completed 2 |
