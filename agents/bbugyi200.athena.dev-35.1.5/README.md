@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-35](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) / dev-35.1.5
 
-**Global name:** `bbugyi200.athena.dev-35.1.5` · **State:** active · **Source run:** `run-9149c67d3c7d2cca0e3c28e87868b4f7`
+**Global name:** `bbugyi200.athena.dev-35.1.5` · **State:** completed · **Source run:** `run-9149c67d3c7d2cca0e3c28e87868b4f7`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-35
 
@@ -12,12 +12,12 @@
 - Epic: [dev-35.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-35/dev-35.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-28T20:40:34.762080+00:00
+- Timing: 2026-12-28T20:40:34.762080+00:00 → 2026-12-28T22:53:05.150400+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
