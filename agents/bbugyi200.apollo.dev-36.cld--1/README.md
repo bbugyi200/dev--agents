@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 2026-12-28T19:25:50.908561+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/machine\_capacity\_at\_a\_glance\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261228141706/machine\_capacity\_at\_a\_glance\_\_cld-dcc4c193b63f… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/machine_capacity_at_a_glance__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261228141706/machine_capacity_at_a_glance__cld-dcc4c193b63f.md
+  ref: file:explicit:7ee144f96e4783199f3b9c48
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_14/sase/repos/research/202612/machine_capacity_at_a_glance__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

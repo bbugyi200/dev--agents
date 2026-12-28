@@ -23,6 +23,26 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-0"></a>0 | dev-36.cld--0 | completed | opus / claude | 2026-12-28T18:53:15.573516+00:00 → 2026-12-28T19:10:19.154650+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-36.cld--0/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-36.cld--0/chat.md) |
 | <a id="member-mon"></a>mon | dev-36.cld--mon | completed | opus / claude | 2026-12-28T19:09:36.663923+00:00 → 2026-12-28T19:18:06.768970+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-36.cld--mon/chat.md) |
 
+## Variables
+
+| Role | Variable | Value |
+|---|---|---|
+| 1 | `artifacts` | \[{kind: markdown, label: research:202612/machine\_capacity\_at\_a\_glance\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261228141706/machine\_capacity\_at\_a\_glance\_\_cld-dcc4c193b63f… |
+
+#### artifacts
+
+**Role:** `1`
+
+```yaml
+- kind: markdown
+  label: research:202612/machine_capacity_at_a_glance__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261228141706/machine_capacity_at_a_glance__cld-dcc4c193b63f.md
+  ref: file:explicit:7ee144f96e4783199f3b9c48
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_14/sase/repos/research/202612/machine_capacity_at_a_glance__cld.md
+```
+
+Values are truncated for display; see each member's agent meta.json for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
