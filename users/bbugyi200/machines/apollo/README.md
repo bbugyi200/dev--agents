@@ -13,9 +13,9 @@
 | [dev-29](hoods/dev-29/README.md) | 11 | 2 | completed 11 |
 | [dev-2v](hoods/dev-2v/README.md) | 4 | 1 | completed 4 |
 | [dev-2w](hoods/dev-2w/README.md) | 1 | 0 | completed 1 |
-| [dev-2z](hoods/dev-2z/README.md) | 14 | 1 | active 2, completed 9, waiting 3 |
+| [dev-2z](hoods/dev-2z/README.md) | 14 | 1 | active 1, completed 10, waiting 3 |
 | [dev-30](hoods/dev-30/README.md) | 1 | 0 | completed 1 |
-| [dev-31](hoods/dev-31/README.md) | 8 | 0 | completed 4, waiting 4 |
+| [dev-31](hoods/dev-31/README.md) | 8 | 0 | completed 6, waiting 2 |
 | [j0](hoods/j0/README.md) | 1 | 0 | completed 1 |
 | [j1](hoods/j1/README.md) | 1 | 0 | completed 1 |
 | [jb](hoods/jb/README.md) | 6 | 2 | completed 6 |
