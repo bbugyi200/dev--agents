@@ -1,0 +1,28 @@
+# Agent: dev-2z.1.1--mon
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-2z](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) / [dev-2z.1.1](../../sessions/bbugyi200.apollo.dev-2z.1.1.md) / dev-2z.1.1--mon
+
+**Global name:** `bbugyi200.apollo.dev-2z.1.1--mon` · **State:** active · **Source run:** `run-c96e6c550d60e5050f4434e784531adf`
+
+**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-2z
+
+## Summary
+
+- Bead: [dev-2z.1.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2z/dev-2z.1.1.md)
+- Epic: [dev-2z.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2z/dev-2z.1.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-28T03:51:41.850425+00:00
+- Commits: 0
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z.1 hood | completed |
+| [dev-2z.1.3](../bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z.1 hood | active |
+| [dev-2z.1.5](../bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.6](../bbugyi200.apollo.dev-2z.1.6/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.land](../bbugyi200.apollo.dev-2z.1.land/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) | ancestor hood | — |

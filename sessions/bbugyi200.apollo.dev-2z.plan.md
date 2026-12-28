@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | dev-2z.plan--mon | completed | opus / claude | 2026-12-28T03:18:51.537418+00:00 → 2026-12-28T03:22:47.140536+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-2z.plan--mon | completed | opus / claude | 2026-12-28T03:18:51.537418+00:00 → 2026-12-28T03:22:47.140536+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-2z.plan--mon/chat.md) |
 | <a id="member-plan"></a>plan | dev-2z.plan--plan | completed | opus / claude | 2026-12-28T03:06:26.571152+00:00 → 2026-12-28T03:17:10.994480+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-2z.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-2z.plan--plan/chat.md) |
 | <a id="member-gate"></a>gate | dev-2z.plan--gate | completed | opus / claude | 2026-12-28T03:18:44.851039+00:00 → 2026-12-28T03:18:54.696499+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-2z.plan--gate/chat.md) |
 
@@ -27,10 +27,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-2z.1.1](../agents/bbugyi200.apollo.dev-2z.1.1/README.md) | dev-2z hood | waiting |
-| [dev-2z.1.2](../agents/bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.1](bbugyi200.apollo.dev-2z.1.1.md) (session · 2) | dev-2z hood | active 1, completed 1 |
+| [dev-2z.1.2](../agents/bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z hood | completed |
 | [dev-2z.1.3](../agents/bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z hood | waiting |
 | [dev-2z.1.4](../agents/bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z hood | active |
+| [dev-2z.1.5](../agents/bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.6](../agents/bbugyi200.apollo.dev-2z.1.6/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.land](../agents/bbugyi200.apollo.dev-2z.1.land/README.md) | dev-2z hood | waiting |
 | [dev-2z.cdx](../agents/bbugyi200.apollo.dev-2z.cdx/README.md) | dev-2z hood | completed |
 | [dev-2z.cld](../agents/bbugyi200.apollo.dev-2z.cld/README.md) | dev-2z hood | completed |
 | [dev-2z.final](../agents/bbugyi200.apollo.dev-2z.final/README.md) | dev-2z hood | completed |

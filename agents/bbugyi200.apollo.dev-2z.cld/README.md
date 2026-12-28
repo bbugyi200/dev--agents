@@ -40,10 +40,13 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-2z.1.1](../bbugyi200.apollo.dev-2z.1.1/README.md) | dev-2z hood | waiting |
-| [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.1](../../sessions/bbugyi200.apollo.dev-2z.1.1.md) (session · 2) | dev-2z hood | active 1, completed 1 |
+| [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z hood | completed |
 | [dev-2z.1.3](../bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z hood | waiting |
 | [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z hood | active |
+| [dev-2z.1.5](../bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.6](../bbugyi200.apollo.dev-2z.1.6/README.md) | dev-2z hood | waiting |
+| [dev-2z.1.land](../bbugyi200.apollo.dev-2z.1.land/README.md) | dev-2z hood | waiting |
 | [dev-2z.cdx](../bbugyi200.apollo.dev-2z.cdx/README.md) | dev-2z hood | completed |
 | [dev-2z.final](../bbugyi200.apollo.dev-2z.final/README.md) | dev-2z hood | completed |
 | [dev-2z.gem](../bbugyi200.apollo.dev-2z.gem/README.md) | dev-2z hood | completed |
