@@ -66,4 +66,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-2z.gem](../bbugyi200.apollo.dev-2z.gem/README.md) | dev-2z hood | completed |
 | [dev-2z.grk](../bbugyi200.apollo.dev-2z.grk/README.md) | dev-2z hood | completed |
 | [dev-2z.linker](../bbugyi200.apollo.dev-2z.linker/README.md) | dev-2z hood | completed |
-| [dev-2z.plan](../../sessions/bbugyi200.apollo.dev-2z.plan.md) (session · 3) | dev-2z hood | active 1, completed 2 |
+| [dev-2z.plan](../../sessions/bbugyi200.apollo.dev-2z.plan.md) (session · 3) | dev-2z hood | completed 3 |

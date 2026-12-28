@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `dev-2z` · Members: 3 · Bead: [dev-2z](http
 
 ```mermaid
 flowchart TD
-  n0["dev-2z.plan--mon [active]"]
+  n0["dev-2z.plan--mon [completed]"]
   n1["dev-2z.plan--plan [completed]"]
   n0 --> n1
   n2["dev-2z.plan--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | dev-2z.plan--mon | active | opus / claude | 2026-12-28T03:18:51.537418+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-2z.plan--mon | completed | opus / claude | 2026-12-28T03:18:51.537418+00:00 → 2026-12-28T03:22:47.140536+00:00 | 0 | — | — |
 | <a id="member-plan"></a>plan | dev-2z.plan--plan | completed | opus / claude | 2026-12-28T03:06:26.571152+00:00 → 2026-12-28T03:17:10.994480+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-2z.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-2z.plan--plan/chat.md) |
 | <a id="member-gate"></a>gate | dev-2z.plan--gate | completed | opus / claude | 2026-12-28T03:18:44.851039+00:00 → 2026-12-28T03:18:54.696499+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-2z.plan--gate/chat.md) |
 
