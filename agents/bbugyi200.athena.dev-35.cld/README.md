@@ -42,8 +42,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [dev-35.cdx](../bbugyi200.athena.dev-35.cdx/README.md) | dev-35 hood | completed |
 | [dev-35.final](../bbugyi200.athena.dev-35.final/README.md) | dev-35 hood | waiting |
-| [dev-35.gem](../bbugyi200.athena.dev-35.gem/README.md) | dev-35 hood | active |
-| [dev-35.grk](../bbugyi200.athena.dev-35.grk/README.md) | dev-35 hood | active |
+| [dev-35.gem](../bbugyi200.athena.dev-35.gem/README.md) | dev-35 hood | completed |
+| [dev-35.grk](../bbugyi200.athena.dev-35.grk/README.md) | dev-35 hood | completed |
 | [dev-35.image](../bbugyi200.athena.dev-35.image/README.md) | dev-35 hood | waiting |
 | [dev-35.linker](../bbugyi200.athena.dev-35.linker/README.md) | dev-35 hood | waiting |
 | [dev-35.plan](../bbugyi200.athena.dev-35.plan/README.md) | dev-35 hood | waiting |
