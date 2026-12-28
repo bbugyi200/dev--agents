@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-35` · Members: 2 · Bead: [dev-35](http
 ```mermaid
 flowchart TD
   n0["dev-35.plan--plan [completed]"]
-  n1["dev-35.plan--gate [active]"]
+  n1["dev-35.plan--gate [completed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-35.plan--plan | completed | opus / claude | 2026-12-28T19:04:36.155937+00:00 → 2026-12-28T19:16:09.814457+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-35.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-35.plan--plan/chat.md) |
-| <a id="member-gate"></a>gate | dev-35.plan--gate | active | opus / claude | 2026-12-28T19:16:03.744484+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | dev-35.plan--gate | completed | opus / claude | 2026-12-28T19:16:03.744484+00:00 → 2026-12-28T19:22:40.834678+00:00 | 0 | — | — |
 
 ## Neighbors
 

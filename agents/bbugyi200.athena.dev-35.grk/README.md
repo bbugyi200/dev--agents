@@ -46,4 +46,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-35.gem](../bbugyi200.athena.dev-35.gem/README.md) | dev-35 hood | completed |
 | [dev-35.image](../bbugyi200.athena.dev-35.image/README.md) | dev-35 hood | completed |
 | [dev-35.linker](../bbugyi200.athena.dev-35.linker/README.md) | dev-35 hood | completed |
-| [dev-35.plan](../../sessions/bbugyi200.athena.dev-35.plan.md) (session · 2) | dev-35 hood | active 1, completed 1 |
+| [dev-35.plan](../../sessions/bbugyi200.athena.dev-35.plan.md) (session · 2) | dev-35 hood | completed 2 |
