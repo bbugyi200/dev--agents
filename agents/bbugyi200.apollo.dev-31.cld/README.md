@@ -46,4 +46,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-31.grk](../bbugyi200.apollo.dev-31.grk/README.md) | dev-31 hood | completed |
 | [dev-31.image](../bbugyi200.apollo.dev-31.image/README.md) | dev-31 hood | completed |
 | [dev-31.linker](../bbugyi200.apollo.dev-31.linker/README.md) | dev-31 hood | completed |
-| [dev-31.plan](../../sessions/bbugyi200.apollo.dev-31.plan.md) (session · 2) | dev-31 hood | completed 2 |
+| [dev-31.plan](../../sessions/bbugyi200.apollo.dev-31.plan.md) (session · 7) | dev-31 hood | completed 6, failed 1 |
