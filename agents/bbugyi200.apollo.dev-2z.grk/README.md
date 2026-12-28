@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-2z](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) / dev-2z.grk
 
-**Global name:** `bbugyi200.apollo.dev-2z.grk` · **State:** active · **Source run:** `run-755aa06a585f3554d1b223f1d0e339ca`
+**Global name:** `bbugyi200.apollo.dev-2z.grk` · **State:** completed · **Source run:** `run-755aa06a585f3554d1b223f1d0e339ca`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-2z
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.7
 - Provider: grok
-- Timing: 2026-12-28T02:27:14.694884+00:00
+- Timing: 2026-12-28T02:27:14.694884+00:00 → 2026-12-28T02:48:01.691615+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 

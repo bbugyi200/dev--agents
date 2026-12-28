@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-2z.cdx](../bbugyi200.apollo.dev-2z.cdx/README.md) | dev-2z hood | completed |
 | [dev-2z.final](../bbugyi200.apollo.dev-2z.final/README.md) | dev-2z hood | waiting |
 | [dev-2z.gem](../bbugyi200.apollo.dev-2z.gem/README.md) | dev-2z hood | completed |
-| [dev-2z.grk](../bbugyi200.apollo.dev-2z.grk/README.md) | dev-2z hood | active |
+| [dev-2z.grk](../bbugyi200.apollo.dev-2z.grk/README.md) | dev-2z hood | completed |
 | [dev-2z.image](../bbugyi200.apollo.dev-2z.image/README.md) | dev-2z hood | waiting |
 | [dev-2z.linker](../bbugyi200.apollo.dev-2z.linker/README.md) | dev-2z hood | waiting |
 | [dev-2z.plan](../bbugyi200.apollo.dev-2z.plan/README.md) | dev-2z hood | waiting |
