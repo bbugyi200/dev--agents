@@ -1,0 +1,30 @@
+# Agent: dev-35.final
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-35](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) / dev-35.final
+
+**Global name:** `bbugyi200.athena.dev-35.final` · **State:** waiting · **Source run:** `run-492b19323ee330a11082f62aaf091297`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-35
+
+## Summary
+
+- Model: opus
+- Provider: claude
+- Timing: 20261228133231
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-35.cdx](../bbugyi200.athena.dev-35.cdx/README.md) | dev-35 hood | completed |
+| [dev-35.cld](../bbugyi200.athena.dev-35.cld/README.md) | dev-35 hood | completed |
+| [dev-35.gem](../bbugyi200.athena.dev-35.gem/README.md) | dev-35 hood | active |
+| [dev-35.grk](../bbugyi200.athena.dev-35.grk/README.md) | dev-35 hood | active |
+| [dev-35.image](../bbugyi200.athena.dev-35.image/README.md) | dev-35 hood | waiting |
+| [dev-35.linker](../bbugyi200.athena.dev-35.linker/README.md) | dev-35 hood | waiting |
+| [dev-35.plan](../bbugyi200.athena.dev-35.plan/README.md) | dev-35 hood | waiting |
