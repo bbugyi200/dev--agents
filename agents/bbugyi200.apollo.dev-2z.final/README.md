@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-2z](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) / dev-2z.final
 
-**Global name:** `bbugyi200.apollo.dev-2z.final` · **State:** waiting · **Source run:** `run-9eebae99b56b1ddcb7ab0a45eb412fe8`
+**Global name:** `bbugyi200.apollo.dev-2z.final` · **State:** completed · **Source run:** `run-9eebae99b56b1ddcb7ab0a45eb412fe8`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-2z
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261227212607
+- Timing: 2026-12-28T02:48:22.840409+00:00 → 2026-12-28T02:59:01.242725+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_task\_report\_links/bob\_task\_report\_links\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261227212607/bob\_task\_report\_links\_\_final-… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_task_report_links/bob_task_report_links__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261227212607/bob_task_report_links__final-1026346f1bd4.md
+  ref: file:explicit:e4d291ca635a931e872c643f
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/bob_task_report_links/bob_task_report_links__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

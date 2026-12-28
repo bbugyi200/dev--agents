@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [dev-2z.cld](../bbugyi200.apollo.dev-2z.cld/README.md) | dev-2z hood | completed |
-| [dev-2z.final](../bbugyi200.apollo.dev-2z.final/README.md) | dev-2z hood | waiting |
+| [dev-2z.final](../bbugyi200.apollo.dev-2z.final/README.md) | dev-2z hood | completed |
 | [dev-2z.gem](../bbugyi200.apollo.dev-2z.gem/README.md) | dev-2z hood | completed |
 | [dev-2z.grk](../bbugyi200.apollo.dev-2z.grk/README.md) | dev-2z hood | completed |
 | [dev-2z.image](../bbugyi200.apollo.dev-2z.image/README.md) | dev-2z hood | waiting |
