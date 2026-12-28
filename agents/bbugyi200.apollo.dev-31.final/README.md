@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261227215022
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/recursive\_task\_snapshots/recursive\_task\_snapshots\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261227215022/recursive\_task\_snapshot… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/recursive_task_snapshots/recursive_task_snapshots__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261227215022/recursive_task_snapshots__final-6bf06e1c8ba7.md
+  ref: file:explicit:5acb8d46076fb8c720534b4e
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_12/sase/repos/research/202612/recursive_task_snapshots/recursive_task_snapshots__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
