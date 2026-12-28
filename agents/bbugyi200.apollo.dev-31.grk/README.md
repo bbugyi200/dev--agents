@@ -45,5 +45,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-31.final](../bbugyi200.apollo.dev-31.final/README.md) | dev-31 hood | completed |
 | [dev-31.gem](../bbugyi200.apollo.dev-31.gem/README.md) | dev-31 hood | completed |
 | [dev-31.image](../bbugyi200.apollo.dev-31.image/README.md) | dev-31 hood | completed |
-| [dev-31.linker](../bbugyi200.apollo.dev-31.linker/README.md) | dev-31 hood | waiting |
-| [dev-31.plan](../bbugyi200.apollo.dev-31.plan/README.md) | dev-31 hood | waiting |
+| [dev-31.linker](../bbugyi200.apollo.dev-31.linker/README.md) | dev-31 hood | completed |
+| [dev-31.plan](../../sessions/bbugyi200.apollo.dev-31.plan.md) (session · 2) | dev-31 hood | completed 2 |
