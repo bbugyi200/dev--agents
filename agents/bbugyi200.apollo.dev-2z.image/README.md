@@ -12,10 +12,45 @@
 - Provider: codex
 - Timing: 20261227212608
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/bob\_task\_report\_links/bob\_task\_report\_links.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261227212608/bob\_task\_report\_links.diagr… |
+| `diagrams` | {considered: 15, count: 3, manifest: 202612/bob\_task\_report\_links/bob\_task\_report\_links.diagrams.md, source\_ref: file:explicit:e4d291ca635a931e872c643f, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/bob_task_report_links/bob_task_report_links.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261227212608/bob_task_report_links.diagrams-b9c746dd8a1b.md
+  ref: file:explicit:4221d7c443887751153cb261
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/bob_task_report_links/bob_task_report_links.diagrams.md
+- kind: image
+  label: image:202612/bob_task_report_links/bob_task_report_links_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261227212608/bob_task_report_links_infographic-b78980193f1e.png
+  ref: file:explicit:3ef4665d73c217bf21d5ba91
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/bob_task_report_links/bob_task_report_links_infographic.png
+```
+
+#### diagrams
+
+```yaml
+considered: 15
+count: 3
+manifest: 202612/bob_task_report_links/bob_task_report_links.diagrams.md
+source_ref: file:explicit:e4d291ca635a931e872c643f
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
