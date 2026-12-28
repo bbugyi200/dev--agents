@@ -20,7 +20,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z.1 hood | completed |
-| [dev-2z.1.3](../bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.3](../bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z.1 hood | active |
 | [dev-2z.1.5](../bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | waiting |
 | [dev-2z.1.6](../bbugyi200.apollo.dev-2z.1.6/README.md) | dev-2z.1 hood | waiting |

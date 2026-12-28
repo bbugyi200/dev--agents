@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / dev-2z
 
-**Global hood:** `bbugyi200.apollo.dev-2z` · **Runs:** 18 · **Sessions:** 2 · **States:** active 2, completed 12, waiting 4
+**Global hood:** `bbugyi200.apollo.dev-2z` · **Runs:** 18 · **Sessions:** 2 · **States:** active 2, completed 13, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,7 +13,7 @@
 | [dev-2z.gem](../../../../../../agents/bbugyi200.apollo.dev-2z.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T02:27:21.253780+00:00 → 2026-12-28T02:45:46.761635+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.gem/chat.md) |
 | [dev-2z.1.2](../../../../../../agents/bbugyi200.apollo.dev-2z.1.2/README.md) | completed | gpt-6.3-astra / codex | 2026-12-28T03:30:39.779954+00:00 → 2026-12-28T04:37:34.717603+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.1.2/chat.md) |
 | [dev-2z.plan--mon](../../../../../../sessions/bbugyi200.apollo.dev-2z.plan.md#member-mon) | completed | opus / claude | 2026-12-28T03:18:51.537418+00:00 → 2026-12-28T03:22:47.140536+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.plan--mon/chat.md) |
-| [dev-2z.1.3](../../../../../../agents/bbugyi200.apollo.dev-2z.1.3/README.md) | waiting | gpt-6.3-astra / codex | 20261227222029 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.1.3/prompt.md) |
+| [dev-2z.1.3](../../../../../../agents/bbugyi200.apollo.dev-2z.1.3/README.md) | completed | gpt-6.3-astra / codex | 2026-12-28T03:43:26.381519+00:00 → 2026-12-28T05:27:10.507842+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.1.3/chat.md) |
 | [dev-2z.grk](../../../../../../agents/bbugyi200.apollo.dev-2z.grk/README.md) | completed | grok-4.7 / grok | 2026-12-28T02:27:14.694884+00:00 → 2026-12-28T02:48:01.691615+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.grk/chat.md) |
 | [dev-2z.linker](../../../../../../agents/bbugyi200.apollo.dev-2z.linker/README.md) | completed | opus / claude | 2026-12-28T03:16:56.860138+00:00 → 2026-12-28T03:21:17.812624+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.linker/chat.md) |
 | [dev-2z.final](../../../../../../agents/bbugyi200.apollo.dev-2z.final/README.md) | completed | opus / claude | 2026-12-28T02:48:22.840409+00:00 → 2026-12-28T02:59:01.242725+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.final/chat.md) |
