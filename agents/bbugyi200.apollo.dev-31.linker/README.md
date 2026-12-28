@@ -24,7 +24,7 @@
 | [dev-31.cdx](../bbugyi200.apollo.dev-31.cdx/README.md) | dev-31 hood | completed |
 | [dev-31.cld](../bbugyi200.apollo.dev-31.cld/README.md) | dev-31 hood | completed |
 | [dev-31.final](../bbugyi200.apollo.dev-31.final/README.md) | dev-31 hood | waiting |
-| [dev-31.gem](../bbugyi200.apollo.dev-31.gem/README.md) | dev-31 hood | active |
+| [dev-31.gem](../bbugyi200.apollo.dev-31.gem/README.md) | dev-31 hood | completed |
 | [dev-31.grk](../bbugyi200.apollo.dev-31.grk/README.md) | dev-31 hood | completed |
 | [dev-31.image](../bbugyi200.apollo.dev-31.image/README.md) | dev-31 hood | waiting |
 | [dev-31.plan](../bbugyi200.apollo.dev-31.plan/README.md) | dev-31 hood | waiting |
