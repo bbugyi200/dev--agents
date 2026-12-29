@@ -44,6 +44,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-3w.cld](../../sessions/bbugyi200.apollo.dev-3w.cld.md) (session · 3) | dev-3w hood | completed 3 |
 | [dev-3w.gem](../bbugyi200.apollo.dev-3w.gem/README.md) | dev-3w hood | completed |
 | [dev-3w.grk](../bbugyi200.apollo.dev-3w.grk/README.md) | dev-3w hood | completed |
-| [dev-3w.image](../bbugyi200.apollo.dev-3w.image/README.md) | dev-3w hood | waiting |
+| [dev-3w.image](../bbugyi200.apollo.dev-3w.image/README.md) | dev-3w hood | completed |
 | [dev-3w.linker](../bbugyi200.apollo.dev-3w.linker/README.md) | dev-3w hood | waiting |
 | [dev-3w.plan](../bbugyi200.apollo.dev-3w.plan/README.md) | dev-3w hood | waiting |

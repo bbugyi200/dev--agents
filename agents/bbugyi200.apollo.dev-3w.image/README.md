@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.image
 
-**Global name:** `bbugyi200.apollo.dev-3w.image` · **State:** waiting · **Source run:** `run-99ef1386385765e978a3d0e7cc7d9398`
+**Global name:** `bbugyi200.apollo.dev-3w.image` · **State:** completed · **Source run:** `run-99ef1386385765e978a3d0e7cc7d9398`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -10,12 +10,42 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261229121000
+- Timing: 2026-12-29T17:51:29.271342+00:00 → 2026-12-29T17:59:17.528808+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/area\_repos\_move\_to\_bugyi\_life/area\_repos\_move\_to\_bugyi\_life.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261229121000/area\_repos\_… |
+| `diagrams` | {considered: 17, count: 3, manifest: 202612/area\_repos\_move\_to\_bugyi\_life/area\_repos\_move\_to\_bugyi\_life.diagrams.md, source\_ref: file:explicit:d4e43fc13acc864d0de017a3, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/area_repos_move_to_bugyi_life/area_repos_move_to_bugyi_life.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261229121000/area_repos_move_to_bugyi_life.diagrams-013ced84f0cc.md
+  ref: file:explicit:793e3d3bd1b640d9121d65c9
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/area_repos_move_to_bugyi_life/area_repos_move_to_bugyi_life.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 17
+count: 3
+manifest: 202612/area_repos_move_to_bugyi_life/area_repos_move_to_bugyi_life.diagrams.md
+source_ref: file:explicit:d4e43fc13acc864d0de017a3
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
