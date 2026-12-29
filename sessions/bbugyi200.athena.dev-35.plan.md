@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-35.1.1](../agents/bbugyi200.athena.dev-35.1.1/README.md) | dev-35 hood | completed |
 | [dev-35.1.10](../agents/bbugyi200.athena.dev-35.1.10/README.md) | dev-35 hood | completed |
-| [dev-35.1.11](bbugyi200.athena.dev-35.1.11.md) (session · 6) | dev-35 hood | completed 5, waiting 1 |
+| [dev-35.1.11](bbugyi200.athena.dev-35.1.11.md) (session · 6) | dev-35 hood | completed 6 |
 | [dev-35.1.2](../agents/bbugyi200.athena.dev-35.1.2/README.md) | dev-35 hood | completed |
 | [dev-35.1.3](../agents/bbugyi200.athena.dev-35.1.3/README.md) | dev-35 hood | completed |
 | [dev-35.1.4](../agents/bbugyi200.athena.dev-35.1.4/README.md) | dev-35 hood | completed |
@@ -38,7 +38,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-35.1.7](../agents/bbugyi200.athena.dev-35.1.7/README.md) | dev-35 hood | completed |
 | [dev-35.1.8](../agents/bbugyi200.athena.dev-35.1.8/README.md) | dev-35 hood | completed |
 | [dev-35.1.9](../agents/bbugyi200.athena.dev-35.1.9/README.md) | dev-35 hood | completed |
-| [dev-35.1.land](../agents/bbugyi200.athena.dev-35.1.land/README.md) | dev-35 hood | waiting |
+| [dev-35.1.land](bbugyi200.athena.dev-35.1.land.md) (session · 3) | dev-35 hood | active 2, completed 1 |
 | [dev-35.cdx](../agents/bbugyi200.athena.dev-35.cdx/README.md) | dev-35 hood | completed |
 | [dev-35.cld](../agents/bbugyi200.athena.dev-35.cld/README.md) | dev-35 hood | completed |
 | [dev-35.final](../agents/bbugyi200.athena.dev-35.final/README.md) | dev-35 hood | completed |

@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-3m.cdx](../bbugyi200.athena.dev-3m.cdx/README.md) | dev-3m hood | active |
+| [dev-3m.cdx](../bbugyi200.athena.dev-3m.cdx/README.md) | dev-3m hood | completed |
 | [dev-3m.final](../bbugyi200.athena.dev-3m.final/README.md) | dev-3m hood | waiting |
 | [dev-3m.gem](../bbugyi200.athena.dev-3m.gem/README.md) | dev-3m hood | completed |
 | [dev-3m.grk](../bbugyi200.athena.dev-3m.grk/README.md) | dev-3m hood | completed |

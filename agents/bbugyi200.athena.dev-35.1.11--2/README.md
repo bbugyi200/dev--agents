@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-35](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) / [dev-35.1.11](../../sessions/bbugyi200.athena.dev-35.1.11.md) / dev-35.1.11--2
 
-**Global name:** `bbugyi200.athena.dev-35.1.11--2` · **State:** waiting · **Source run:** `run-49bc39526afc56356fff4112fd47077b`
+**Global name:** `bbugyi200.athena.dev-35.1.11--2` · **State:** completed · **Source run:** `run-49bc39526afc56356fff4112fd47077b`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-35
 
@@ -12,12 +12,12 @@
 - Epic: [dev-35.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-35/dev-35.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261229072203
+- Timing: 2026-12-29T12:34:54.074665+00:00 → 2026-12-29T12:38:04.149301+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -33,5 +33,5 @@
 | [dev-35.1.7](../bbugyi200.athena.dev-35.1.7/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.8](../bbugyi200.athena.dev-35.1.8/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.9](../bbugyi200.athena.dev-35.1.9/README.md) | dev-35.1 hood | completed |
-| [dev-35.1.land](../bbugyi200.athena.dev-35.1.land/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.land](../../sessions/bbugyi200.athena.dev-35.1.land.md) (session · 3) | dev-35.1 hood | active 2, completed 1 |
 | [dev-35.](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) | ancestor hood | — |

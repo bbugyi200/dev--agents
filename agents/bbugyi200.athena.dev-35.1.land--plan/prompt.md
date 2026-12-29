@@ -1,7 +1,7 @@
+%auto
 #gh:gh_bbugyi200__dev
 %id(land, clan=dev-35.1, bead=dev-35.1)
 %model:@xlarge
-%auto
 %w(dev-35.1.1,dev-35.1.2,dev-35.1.3,dev-35.1.4,dev-35.1.5,dev-35.1.7,dev-35.1.6,dev-35.1.8,dev-35.1.10,dev-35.1.9,dev-35.1.11, for_epic=false)
 %w(bead=dev-35.1.1)
 %w(bead=dev-35.1.2)

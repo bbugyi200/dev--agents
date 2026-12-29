@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-35.1.10](../bbugyi200.athena.dev-35.1.10/README.md) | dev-35.1 hood | completed |
-| [dev-35.1.11](../../sessions/bbugyi200.athena.dev-35.1.11.md) (session · 6) | dev-35.1 hood | completed 5, waiting 1 |
+| [dev-35.1.11](../../sessions/bbugyi200.athena.dev-35.1.11.md) (session · 6) | dev-35.1 hood | completed 6 |
 | [dev-35.1.2](../bbugyi200.athena.dev-35.1.2/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.3](../bbugyi200.athena.dev-35.1.3/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.4](../bbugyi200.athena.dev-35.1.4/README.md) | dev-35.1 hood | completed |
@@ -33,5 +33,5 @@
 | [dev-35.1.7](../bbugyi200.athena.dev-35.1.7/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.8](../bbugyi200.athena.dev-35.1.8/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.9](../bbugyi200.athena.dev-35.1.9/README.md) | dev-35.1 hood | completed |
-| [dev-35.1.land](../bbugyi200.athena.dev-35.1.land/README.md) | dev-35.1 hood | waiting |
+| [dev-35.1.land](../../sessions/bbugyi200.athena.dev-35.1.land.md) (session · 3) | dev-35.1 hood | active 2, completed 1 |
 | [dev-35.](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) | ancestor hood | — |
