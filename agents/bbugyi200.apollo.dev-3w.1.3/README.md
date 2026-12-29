@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.1.3
 
-**Global name:** `bbugyi200.apollo.dev-3w.1.3` · **State:** waiting · **Source run:** `run-4f896ae88c5a52264459474d68dcb58e`
+**Global name:** `bbugyi200.apollo.dev-3w.1.3` · **State:** completed · **Source run:** `run-4f896ae88c5a52264459474d68dcb58e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -12,12 +12,12 @@
 - Epic: [dev-3w.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261229130931
+- Timing: 2026-12-29T19:03:27.584231+00:00 → 2026-12-29T19:10:04.508592+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

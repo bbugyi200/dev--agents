@@ -10,8 +10,8 @@
 
 - Bead: [dev-3w.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.4.md)
 - Epic: [dev-3w.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.md)
-- Model: opus
-- Provider: claude
+- Model: gpt-6.3-astra
+- Provider: codex
 - Timing: 20261229130932
 - Commits: 0
 
@@ -25,7 +25,7 @@
 |---|---|---|
 | [dev-3w.1.1](../bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.2](../../sessions/bbugyi200.apollo.dev-3w.1.2.md) (session · 4) | dev-3w.1 hood | completed 4 |
-| [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | waiting |

@@ -53,7 +53,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [dev-3w.1.1](../bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w hood | completed |
 | [dev-3w.1.2](../../sessions/bbugyi200.apollo.dev-3w.1.2.md) (session · 4) | dev-3w hood | completed 4 |
-| [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w hood | completed |
 | [dev-3w.1.4](../bbugyi200.apollo.dev-3w.1.4/README.md) | dev-3w hood | waiting |
 | [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w hood | waiting |
 | [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w hood | waiting |
