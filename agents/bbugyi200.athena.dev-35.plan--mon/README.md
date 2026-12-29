@@ -33,7 +33,7 @@
 | [dev-35.1.7](../bbugyi200.athena.dev-35.1.7/README.md) | dev-35 hood | completed |
 | [dev-35.1.8](../bbugyi200.athena.dev-35.1.8/README.md) | dev-35 hood | completed |
 | [dev-35.1.9](../bbugyi200.athena.dev-35.1.9/README.md) | dev-35 hood | completed |
-| [dev-35.1.land](../../sessions/bbugyi200.athena.dev-35.1.land.md) (session · 3) | dev-35 hood | active 2, completed 1 |
+| [dev-35.1.land](../../sessions/bbugyi200.athena.dev-35.1.land.md) (session · 3) | dev-35 hood | completed 3 |
 | [dev-35.cdx](../bbugyi200.athena.dev-35.cdx/README.md) | dev-35 hood | completed |
 | [dev-35.cld](../bbugyi200.athena.dev-35.cld/README.md) | dev-35 hood | completed |
 | [dev-35.final](../bbugyi200.athena.dev-35.final/README.md) | dev-35 hood | completed |
