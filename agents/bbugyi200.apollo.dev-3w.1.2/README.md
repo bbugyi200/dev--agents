@@ -1,5 +1,34 @@
-# Moved to sessions/bbugyi200.apollo.dev-3w.1.2.md
+# Agent: dev-3w.1.2
 
-This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.1.2
 
-Session page: [`sessions/bbugyi200.apollo.dev-3w.1.2.md`](../../sessions/bbugyi200.apollo.dev-3w.1.2.md).
+**Global name:** `bbugyi200.apollo.dev-3w.1.2` · **State:** completed · **Source run:** `run-124133bda9e83eb96371ca3c1ae0c977`
+
+**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
+
+## Summary
+
+- Bead: [dev-3w.1.2](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.2.md)
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-29T19:19:39.384258+00:00 → 2026-12-29T19:22:09.949704+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-3w.1.1](../bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w.1 hood | completed |
+| [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w.1 hood | completed |
+| [dev-3w.1.4](../../sessions/bbugyi200.apollo.dev-3w.1.4.md) (session · 5) | dev-3w.1 hood | completed 3, failed 2 |
+| [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
+| [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
+| [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.8](../bbugyi200.apollo.dev-3w.1.8/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) | ancestor hood | — |

@@ -30,10 +30,11 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-3w.1.2](../../sessions/bbugyi200.apollo.dev-3w.1.2.md) (session · 4) | dev-3w.1 hood | completed 4 |
+| [dev-3w.1.2](../bbugyi200.apollo.dev-3w.1.2/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.4](../bbugyi200.apollo.dev-3w.1.4/README.md) | dev-3w.1 hood | waiting |
-| [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | waiting |
-| [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.4](../../sessions/bbugyi200.apollo.dev-3w.1.4.md) (session · 5) | dev-3w.1 hood | completed 3, failed 2 |
+| [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
+| [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.8](../bbugyi200.apollo.dev-3w.1.8/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |

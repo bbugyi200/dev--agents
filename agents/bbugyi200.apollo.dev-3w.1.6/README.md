@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.1.6
 
-**Global name:** `bbugyi200.apollo.dev-3w.1.6` · **State:** waiting · **Source run:** `run-ab13cec43adc16eaf72ace3b1f546392`
+**Global name:** `bbugyi200.apollo.dev-3w.1.6` · **State:** completed · **Source run:** `run-ab13cec43adc16eaf72ace3b1f546392`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -12,12 +12,12 @@
 - Epic: [dev-3w.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261229130934
+- Timing: 2026-12-29T20:50:57.898923+00:00 → 2026-12-29T20:59:38.248467+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -25,9 +25,10 @@
 |---|---|---|
 | [dev-3w.1.1](../bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.2](../../sessions/bbugyi200.apollo.dev-3w.1.2.md) (session · 4) | dev-3w.1 hood | completed 4 |
+| [dev-3w.1.2](../bbugyi200.apollo.dev-3w.1.2/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.4](../bbugyi200.apollo.dev-3w.1.4/README.md) | dev-3w.1 hood | waiting |
-| [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.4](../../sessions/bbugyi200.apollo.dev-3w.1.4.md) (session · 5) | dev-3w.1 hood | completed 3, failed 2 |
+| [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.8](../bbugyi200.apollo.dev-3w.1.8/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |

@@ -32,9 +32,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-3w.1.1](../agents/bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.3](../agents/bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.4](../agents/bbugyi200.apollo.dev-3w.1.4/README.md) | dev-3w.1 hood | waiting |
-| [dev-3w.1.5](../agents/bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | waiting |
-| [dev-3w.1.6](../agents/bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.4](bbugyi200.apollo.dev-3w.1.4.md) (session · 5) | dev-3w.1 hood | completed 3, failed 2 |
+| [dev-3w.1.5](../agents/bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
+| [dev-3w.1.6](../agents/bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.7](../agents/bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.8](../agents/bbugyi200.apollo.dev-3w.1.8/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.9](../agents/bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |
