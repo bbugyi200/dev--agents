@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.final
 
-**Global name:** `bbugyi200.apollo.dev-3w.final` · **State:** waiting · **Source run:** `run-a65e1197b1743e31d1af9d42b0571f4e`
+**Global name:** `bbugyi200.apollo.dev-3w.final` · **State:** completed · **Source run:** `run-a65e1197b1743e31d1af9d42b0571f4e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261229120959
+- Timing: 2026-12-29T17:36:48.745189+00:00 → 2026-12-29T17:50:42.272460+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/area\_repos\_move\_to\_bugyi\_life/area\_repos\_move\_to\_bugyi\_life\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261229120959/area\_repos\_mo… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/area_repos_move_to_bugyi_life/area_repos_move_to_bugyi_life__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261229120959/area_repos_move_to_bugyi_life__final-6ab46aea035f.md
+  ref: file:explicit:d4e43fc13acc864d0de017a3
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_10/sase/repos/research/202612/area_repos_move_to_bugyi_life/area_repos_move_to_bugyi_life__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

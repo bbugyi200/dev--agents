@@ -61,7 +61,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | Agent | Relation | State |
 |---|---|---|
 | [dev-3w.cdx](../agents/bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |
-| [dev-3w.final](../agents/bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | waiting |
+| [dev-3w.final](../agents/bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | completed |
 | [dev-3w.gem](../agents/bbugyi200.apollo.dev-3w.gem/README.md) | dev-3w hood | completed |
 | [dev-3w.grk](../agents/bbugyi200.apollo.dev-3w.grk/README.md) | dev-3w hood | completed |
 | [dev-3w.image](../agents/bbugyi200.apollo.dev-3w.image/README.md) | dev-3w hood | waiting |
