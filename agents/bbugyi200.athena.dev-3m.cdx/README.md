@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 2026-12-29T14:38:37.107066+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_bead\_recovery\_across\_plan\_launches\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261229093733/bob\_bead\_recovery\_across\_plan\_launch… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_bead_recovery_across_plan_launches__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261229093733/bob_bead_recovery_across_plan_launches__cdx-51940a42a365.md
+  ref: file:explicit:e0778388e0b0e66fba5d5628
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_14/sase/repos/research/202612/bob_bead_recovery_across_plan_launches__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [dev-3m.cld](../bbugyi200.athena.dev-3m.cld/README.md) | dev-3m hood | completed |
 | [dev-3m.final](../bbugyi200.athena.dev-3m.final/README.md) | dev-3m hood | waiting |
-| [dev-3m.gem](../bbugyi200.athena.dev-3m.gem/README.md) | dev-3m hood | active |
+| [dev-3m.gem](../bbugyi200.athena.dev-3m.gem/README.md) | dev-3m hood | completed |
 | [dev-3m.grk](../bbugyi200.athena.dev-3m.grk/README.md) | dev-3m hood | completed |
 | [dev-3m.image](../bbugyi200.athena.dev-3m.image/README.md) | dev-3m hood | waiting |
 | [dev-3m.linker](../bbugyi200.athena.dev-3m.linker/README.md) | dev-3m hood | waiting |
