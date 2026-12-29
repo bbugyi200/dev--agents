@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-3m](../../users/bbugyi200/machines/athena/hoods/dev-3m/README.md) / dev-3m.linker
 
-**Global name:** `bbugyi200.athena.dev-3m.linker` · **State:** waiting · **Source run:** `run-ac54cb2cc833a988640b954e89a7853e`
+**Global name:** `bbugyi200.athena.dev-3m.linker` · **State:** completed · **Source run:** `run-ac54cb2cc833a988640b954e89a7853e`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-3m
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261229093739
+- Timing: 2026-12-29T15:19:34.756697+00:00 → 2026-12-29T15:23:25.486513+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_failed\_run\_takeover/bob\_failed\_run\_takeover.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261229093739/bob\_failed\_run\_takeover-35d7ecd2… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_failed_run_takeover/bob_failed_run_takeover.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261229093739/bob_failed_run_takeover-35d7ecd24081.md
+  ref: file:explicit:8363e5d4c1653069a705349d
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/bob_failed_run_takeover/bob_failed_run_takeover.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -27,4 +46,4 @@
 | [dev-3m.gem](../bbugyi200.athena.dev-3m.gem/README.md) | dev-3m hood | completed |
 | [dev-3m.grk](../bbugyi200.athena.dev-3m.grk/README.md) | dev-3m hood | completed |
 | [dev-3m.image](../bbugyi200.athena.dev-3m.image/README.md) | dev-3m hood | completed |
-| [dev-3m.plan](../bbugyi200.athena.dev-3m.plan/README.md) | dev-3m hood | waiting |
+| [dev-3m.plan](../../sessions/bbugyi200.athena.dev-3m.plan.md) (session · 3) | dev-3m hood | active 1, completed 2 |
