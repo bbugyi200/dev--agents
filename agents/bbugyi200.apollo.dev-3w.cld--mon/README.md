@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / [dev-3w.cld](../../sessions/bbugyi200.apollo.dev-3w.cld.md) / dev-3w.cld--mon
 
-**Global name:** `bbugyi200.apollo.dev-3w.cld--mon` · **State:** active · **Source run:** `run-8feceeea59ce9692990e063ba908e2a6`
+**Global name:** `bbugyi200.apollo.dev-3w.cld--mon` · **State:** completed · **Source run:** `run-8feceeea59ce9692990e063ba908e2a6`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -10,8 +10,12 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-29T17:25:22.252363+00:00
+- Timing: 2026-12-29T17:25:22.252363+00:00 → 2026-12-29T17:35:11.282437+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 

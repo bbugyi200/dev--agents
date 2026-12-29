@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [dev-3w.cdx](../bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |
-| [dev-3w.cld](../../sessions/bbugyi200.apollo.dev-3w.cld.md) (session · 2) | dev-3w hood | active 1, completed 1 |
+| [dev-3w.cld](../../sessions/bbugyi200.apollo.dev-3w.cld.md) (session · 3) | dev-3w hood | completed 3 |
 | [dev-3w.final](../bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | waiting |
 | [dev-3w.gem](../bbugyi200.apollo.dev-3w.gem/README.md) | dev-3w hood | completed |
 | [dev-3w.image](../bbugyi200.apollo.dev-3w.image/README.md) | dev-3w hood | waiting |
