@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / dev-2z
 
-**Global hood:** `bbugyi200.apollo.dev-2z` · **Runs:** 19 · **Sessions:** 2 · **States:** active 1, completed 14, failed 1, waiting 3
+**Global hood:** `bbugyi200.apollo.dev-2z` · **Runs:** 19 · **Sessions:** 2 · **States:** completed 15, failed 1, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -18,7 +18,7 @@
 | [dev-2z.1.1](../../../../../../agents/bbugyi200.apollo.dev-2z.1.1/README.md) | completed | opus / claude | 2026-12-28T15:52:24.487377+00:00 → 2026-12-28T21:53:23.278531+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.1.1/chat.md) |
 | [dev-2z.linker](../../../../../../agents/bbugyi200.apollo.dev-2z.linker/README.md) | completed | opus / claude | 2026-12-28T03:16:56.860138+00:00 → 2026-12-28T03:21:17.812624+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.linker/chat.md) |
 | [dev-2z.final](../../../../../../agents/bbugyi200.apollo.dev-2z.final/README.md) | completed | opus / claude | 2026-12-28T02:48:22.840409+00:00 → 2026-12-28T02:59:01.242725+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.final/chat.md) |
-| [dev-2z.1.4](../../../../../../agents/bbugyi200.apollo.dev-2z.1.4/README.md) | active | gpt-6.3-astra / codex | 20261227222030 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.1.4/prompt.md) |
+| [dev-2z.1.4](../../../../../../agents/bbugyi200.apollo.dev-2z.1.4/README.md) | completed | gpt-6.3-astra / codex | 2026-12-29T01:26:18.216421+00:00 → 2026-12-29T04:35:57.440618+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.1.4/chat.md) |
 | [dev-2z.cdx](../../../../../../agents/bbugyi200.apollo.dev-2z.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-28T02:27:03.922085+00:00 → 2026-12-28T02:46:30.491531+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-2z.cdx/chat.md) |
 | [dev-2z.1.1--mon](../../../../../../sessions/bbugyi200.apollo.dev-2z.1.1.md#member-mon) | failed | gpt-6.3-astra / codex | 2026-12-28T03:51:41.850425+00:00 → 2026-12-28T06:53:31.337285+00:00 | 0 | — |
 | [dev-2z.1.6](../../../../../../agents/bbugyi200.apollo.dev-2z.1.6/README.md) | waiting | gpt-6.3-astra / codex | 20261227222032 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-2z.1.6/prompt.md) |

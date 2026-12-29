@@ -26,7 +26,7 @@
 | [dev-2z.1.1](../../sessions/bbugyi200.apollo.dev-2z.1.1.md) (session · 2) | dev-2z.1 hood | completed 1, failed 1 |
 | [dev-2z.1.1](../bbugyi200.apollo.dev-2z.1.1/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z.1 hood | completed |
-| [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z.1 hood | active |
+| [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.5](../bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | waiting |
 | [dev-2z.1.6](../bbugyi200.apollo.dev-2z.1.6/README.md) | dev-2z.1 hood | waiting |
 | [dev-2z.1.land](../bbugyi200.apollo.dev-2z.1.land/README.md) | dev-2z.1 hood | waiting |
