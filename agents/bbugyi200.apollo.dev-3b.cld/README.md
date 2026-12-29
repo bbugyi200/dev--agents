@@ -41,9 +41,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [dev-3b.cdx](../bbugyi200.apollo.dev-3b.cdx/README.md) | dev-3b hood | completed |
-| [dev-3b.final](../bbugyi200.apollo.dev-3b.final/README.md) | dev-3b hood | active |
+| [dev-3b.final](../bbugyi200.apollo.dev-3b.final/README.md) | dev-3b hood | completed |
 | [dev-3b.gem](../bbugyi200.apollo.dev-3b.gem/README.md) | dev-3b hood | completed |
 | [dev-3b.grk](../bbugyi200.apollo.dev-3b.grk/README.md) | dev-3b hood | completed |
-| [dev-3b.image](../bbugyi200.apollo.dev-3b.image/README.md) | dev-3b hood | waiting |
-| [dev-3b.linker](../bbugyi200.apollo.dev-3b.linker/README.md) | dev-3b hood | waiting |
-| [dev-3b.plan](../bbugyi200.apollo.dev-3b.plan/README.md) | dev-3b hood | waiting |
+| [dev-3b.image](../bbugyi200.apollo.dev-3b.image/README.md) | dev-3b hood | completed |
+| [dev-3b.linker](../bbugyi200.apollo.dev-3b.linker/README.md) | dev-3b hood | completed |
+| [dev-3b.plan](../bbugyi200.apollo.dev-3b.plan/README.md) | dev-3b hood | completed |
