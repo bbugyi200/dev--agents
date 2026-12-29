@@ -1,31 +1,6 @@
-# Agent: dev-3w.plan
+# Moved to sessions/bbugyi200.apollo.dev-3w.plan.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.plan
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.dev-3w.plan` · **State:** waiting · **Source run:** `run-51f2abfd66bdfb770c2805c8f6c87e99`
-
-**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
-
-## Summary
-
-- Bead: [dev-3w](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/README.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261229121002
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [dev-3w.cdx](../bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |
-| [dev-3w.cld](../../sessions/bbugyi200.apollo.dev-3w.cld.md) (session · 3) | dev-3w hood | completed 3 |
-| [dev-3w.final](../bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | completed |
-| [dev-3w.gem](../bbugyi200.apollo.dev-3w.gem/README.md) | dev-3w hood | completed |
-| [dev-3w.grk](../bbugyi200.apollo.dev-3w.grk/README.md) | dev-3w hood | completed |
-| [dev-3w.image](../bbugyi200.apollo.dev-3w.image/README.md) | dev-3w hood | completed |
-| [dev-3w.linker](../bbugyi200.apollo.dev-3w.linker/README.md) | dev-3w hood | waiting |
+Session page: [`sessions/bbugyi200.apollo.dev-3w.plan.md`](../../sessions/bbugyi200.apollo.dev-3w.plan.md).
+First turn: [`agents/bbugyi200.apollo.dev-3w.plan--plan/README.md`](../bbugyi200.apollo.dev-3w.plan--plan/README.md).
