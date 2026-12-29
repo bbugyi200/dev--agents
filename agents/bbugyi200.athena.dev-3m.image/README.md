@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-3m](../../users/bbugyi200/machines/athena/hoods/dev-3m/README.md) / dev-3m.image
 
-**Global name:** `bbugyi200.athena.dev-3m.image` · **State:** waiting · **Source run:** `run-5c42af1afa481efd166e8a72c1b315b1`
+**Global name:** `bbugyi200.athena.dev-3m.image` · **State:** completed · **Source run:** `run-5c42af1afa481efd166e8a72c1b315b1`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-3m
 
@@ -10,12 +10,42 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261229093738
+- Timing: 2026-12-29T15:10:07.489262+00:00 → 2026-12-29T15:19:02.981164+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/bob\_failed\_run\_takeover/bob\_failed\_run\_takeover.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261229093738/bob\_failed\_run\_takeover… |
+| `diagrams` | {considered: 16, count: 3, manifest: 202612/bob\_failed\_run\_takeover/bob\_failed\_run\_takeover.diagrams.md, source\_ref: file:explicit:404d9c0b41e8130bf47fe83d, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/bob_failed_run_takeover/bob_failed_run_takeover.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261229093738/bob_failed_run_takeover.diagrams-6deeaac96991.md
+  ref: file:explicit:92bcef99de05080cf282a864
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/bob_failed_run_takeover/bob_failed_run_takeover.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 16
+count: 3
+manifest: 202612/bob_failed_run_takeover/bob_failed_run_takeover.diagrams.md
+source_ref: file:explicit:404d9c0b41e8130bf47fe83d
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

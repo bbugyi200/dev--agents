@@ -44,6 +44,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-3m.cld](../bbugyi200.athena.dev-3m.cld/README.md) | dev-3m hood | completed |
 | [dev-3m.gem](../bbugyi200.athena.dev-3m.gem/README.md) | dev-3m hood | completed |
 | [dev-3m.grk](../bbugyi200.athena.dev-3m.grk/README.md) | dev-3m hood | completed |
-| [dev-3m.image](../bbugyi200.athena.dev-3m.image/README.md) | dev-3m hood | waiting |
+| [dev-3m.image](../bbugyi200.athena.dev-3m.image/README.md) | dev-3m hood | completed |
 | [dev-3m.linker](../bbugyi200.athena.dev-3m.linker/README.md) | dev-3m hood | waiting |
 | [dev-3m.plan](../bbugyi200.athena.dev-3m.plan/README.md) | dev-3m hood | waiting |
