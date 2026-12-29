@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-2z.1.2](../agents/bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.3](../agents/bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.4](../agents/bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z.1 hood | completed |
-| [dev-2z.1.5](../agents/bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.5](../agents/bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.6](../agents/bbugyi200.apollo.dev-2z.1.6/README.md) | dev-2z.1 hood | waiting |
 | [dev-2z.1.land](../agents/bbugyi200.apollo.dev-2z.1.land/README.md) | dev-2z.1 hood | waiting |
 | [dev-2z.](../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) | ancestor hood | — |

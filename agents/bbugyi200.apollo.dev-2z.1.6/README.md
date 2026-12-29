@@ -10,8 +10,8 @@
 
 - Bead: [dev-2z.1.6](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2z/dev-2z.1.6.md)
 - Epic: [dev-2z.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2z/dev-2z.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: gemini-4-neon-xhigh
+- Provider: agy
 - Timing: 20261227222032
 - Commits: 0
 
@@ -28,6 +28,6 @@
 | [dev-2z.1.2](../bbugyi200.apollo.dev-2z.1.2/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.3](../bbugyi200.apollo.dev-2z.1.3/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.4](../bbugyi200.apollo.dev-2z.1.4/README.md) | dev-2z.1 hood | completed |
-| [dev-2z.1.5](../bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | waiting |
+| [dev-2z.1.5](../bbugyi200.apollo.dev-2z.1.5/README.md) | dev-2z.1 hood | completed |
 | [dev-2z.1.land](../bbugyi200.apollo.dev-2z.1.land/README.md) | dev-2z.1 hood | waiting |
 | [dev-2z.](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) | ancestor hood | — |

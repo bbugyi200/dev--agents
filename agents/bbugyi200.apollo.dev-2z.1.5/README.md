@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-2z](../../users/bbugyi200/machines/apollo/hoods/dev-2z/README.md) / dev-2z.1.5
 
-**Global name:** `bbugyi200.apollo.dev-2z.1.5` · **State:** waiting · **Source run:** `run-1469e93abbb3e72eead84989e61dbc90`
+**Global name:** `bbugyi200.apollo.dev-2z.1.5` · **State:** completed · **Source run:** `run-1469e93abbb3e72eead84989e61dbc90`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-2z
 
@@ -10,14 +10,14 @@
 
 - Bead: [dev-2z.1.5](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2z/dev-2z.1.5.md)
 - Epic: [dev-2z.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2z/dev-2z.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261227222031
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-29T05:33:52.590038+00:00 → 2026-12-29T07:42:51.710841+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
