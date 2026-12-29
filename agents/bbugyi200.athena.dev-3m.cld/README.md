@@ -1,0 +1,49 @@
+# Agent: dev-3m.cld
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-3m](../../users/bbugyi200/machines/athena/hoods/dev-3m/README.md) / dev-3m.cld
+
+**Global name:** `bbugyi200.athena.dev-3m.cld` · **State:** completed · **Source run:** `run-1e99cfca1b525f2ede0d1d271ea1ba87`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-3m
+
+## Summary
+
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-29T14:38:43.704416+00:00 → 2026-12-29T14:51:36.714444+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_bead\_takeover\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261229093734/bob\_bead\_takeover\_\_cld-e1b905b75971.md, ref: file:explici… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_bead_takeover__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261229093734/bob_bead_takeover__cld-e1b905b75971.md
+  ref: file:explicit:346c7a4ad44a2932280f1563
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_15/sase/repos/research/202612/bob_bead_takeover__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-3m.cdx](../bbugyi200.athena.dev-3m.cdx/README.md) | dev-3m hood | active |
+| [dev-3m.final](../bbugyi200.athena.dev-3m.final/README.md) | dev-3m hood | waiting |
+| [dev-3m.gem](../bbugyi200.athena.dev-3m.gem/README.md) | dev-3m hood | active |
+| [dev-3m.grk](../bbugyi200.athena.dev-3m.grk/README.md) | dev-3m hood | completed |
+| [dev-3m.image](../bbugyi200.athena.dev-3m.image/README.md) | dev-3m hood | waiting |
+| [dev-3m.linker](../bbugyi200.athena.dev-3m.linker/README.md) | dev-3m hood | waiting |
+| [dev-3m.plan](../bbugyi200.athena.dev-3m.plan/README.md) | dev-3m hood | waiting |
