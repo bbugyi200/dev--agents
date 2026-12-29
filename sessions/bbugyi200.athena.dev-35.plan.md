@@ -38,7 +38,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-35.1.7](../agents/bbugyi200.athena.dev-35.1.7/README.md) | dev-35 hood | completed |
 | [dev-35.1.8](../agents/bbugyi200.athena.dev-35.1.8/README.md) | dev-35 hood | completed |
 | [dev-35.1.9](../agents/bbugyi200.athena.dev-35.1.9/README.md) | dev-35 hood | completed |
-| [dev-35.1.land](bbugyi200.athena.dev-35.1.land.md) (session · 3) | dev-35 hood | completed 3 |
+| [dev-35.1.land](bbugyi200.athena.dev-35.1.land.md) (session · 7) | dev-35 hood | completed 6, failed 1 |
 | [dev-35.cdx](../agents/bbugyi200.athena.dev-35.cdx/README.md) | dev-35 hood | completed |
 | [dev-35.cld](../agents/bbugyi200.athena.dev-35.cld/README.md) | dev-35 hood | completed |
 | [dev-35.final](../agents/bbugyi200.athena.dev-35.final/README.md) | dev-35 hood | completed |

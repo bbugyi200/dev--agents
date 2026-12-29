@@ -33,5 +33,5 @@
 | [dev-35.1.6](../bbugyi200.athena.dev-35.1.6/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.7](../bbugyi200.athena.dev-35.1.7/README.md) | dev-35.1 hood | completed |
 | [dev-35.1.9](../bbugyi200.athena.dev-35.1.9/README.md) | dev-35.1 hood | completed |
-| [dev-35.1.land](../../sessions/bbugyi200.athena.dev-35.1.land.md) (session · 3) | dev-35.1 hood | completed 3 |
+| [dev-35.1.land](../../sessions/bbugyi200.athena.dev-35.1.land.md) (session · 7) | dev-35.1 hood | completed 6, failed 1 |
 | [dev-35.](../../users/bbugyi200/machines/athena/hoods/dev-35/README.md) | ancestor hood | — |
