@@ -60,10 +60,20 @@ Values are truncated for display; see each member's agent meta.json for the full
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-3w.1.1](../agents/bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w hood | completed |
+| [dev-3w.1.2](bbugyi200.apollo.dev-3w.1.2.md) (session · 4) | dev-3w hood | completed 4 |
+| [dev-3w.1.3](../agents/bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.4](../agents/bbugyi200.apollo.dev-3w.1.4/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.5](../agents/bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.6](../agents/bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.7](../agents/bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.8](../agents/bbugyi200.apollo.dev-3w.1.8/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.9](../agents/bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.land](../agents/bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w hood | waiting |
 | [dev-3w.cdx](../agents/bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |
 | [dev-3w.final](../agents/bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | completed |
 | [dev-3w.gem](../agents/bbugyi200.apollo.dev-3w.gem/README.md) | dev-3w hood | completed |
 | [dev-3w.grk](../agents/bbugyi200.apollo.dev-3w.grk/README.md) | dev-3w hood | completed |
 | [dev-3w.image](../agents/bbugyi200.apollo.dev-3w.image/README.md) | dev-3w hood | completed |
 | [dev-3w.linker](../agents/bbugyi200.apollo.dev-3w.linker/README.md) | dev-3w hood | completed |
-| [dev-3w.plan](bbugyi200.apollo.dev-3w.plan.md) (session · 2) | dev-3w hood | active 2 |
+| [dev-3w.plan](bbugyi200.apollo.dev-3w.plan.md) (session · 3) | dev-3w hood | completed 3 |

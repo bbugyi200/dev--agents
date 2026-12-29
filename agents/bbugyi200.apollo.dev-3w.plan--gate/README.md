@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / [dev-3w.plan](../../sessions/bbugyi200.apollo.dev-3w.plan.md) / dev-3w.plan--gate
 
-**Global name:** `bbugyi200.apollo.dev-3w.plan--gate` · **State:** active · **Source run:** `run-5122231ad4700e408448b897f5065df8`
+**Global name:** `bbugyi200.apollo.dev-3w.plan--gate` · **State:** completed · **Source run:** `run-5122231ad4700e408448b897f5065df8`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -11,13 +11,27 @@
 - Bead: [dev-3w](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-29T18:06:07.360480+00:00
+- Timing: 2026-12-29T18:07:43.675977+00:00 → 2026-12-29T18:07:54.328756+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-3w.1.1](../bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w hood | completed |
+| [dev-3w.1.2](../../sessions/bbugyi200.apollo.dev-3w.1.2.md) (session · 4) | dev-3w hood | completed 4 |
+| [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.4](../bbugyi200.apollo.dev-3w.1.4/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.8](../bbugyi200.apollo.dev-3w.1.8/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w hood | waiting |
+| [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w hood | waiting |
 | [dev-3w.cdx](../bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |
 | [dev-3w.cld](../../sessions/bbugyi200.apollo.dev-3w.cld.md) (session · 3) | dev-3w hood | completed 3 |
 | [dev-3w.final](../bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | completed |
