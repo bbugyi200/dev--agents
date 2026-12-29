@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** dev · **Hoods:** 23 · **Runs:** 150
+**Project:** dev · **Hoods:** 24 · **Runs:** 159
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -19,13 +19,14 @@
 | [dev-34](hoods/dev-34/README.md) | 10 | 1 | completed 4, dismissed 5, failed 1 |
 | [dev-36](hoods/dev-36/README.md) | 10 | 1 | completed 4, dismissed 6 |
 | [dev-3b](hoods/dev-3b/README.md) | 8 | 0 | completed 8 |
+| [dev-3w](hoods/dev-3w/README.md) | 9 | 1 | active 1, completed 4, waiting 4 |
 | [j0](hoods/j0/README.md) | 1 | 0 | completed 1 |
 | [j1](hoods/j1/README.md) | 1 | 0 | completed 1 |
 | [jb](hoods/jb/README.md) | 6 | 2 | completed 6 |
 | [je](hoods/je/README.md) | 2 | 1 | completed 2 |
 | [jw](hoods/jw/README.md) | 3 | 1 | completed 3 |
 | [k5](hoods/k5/README.md) | 2 | 1 | completed 2 |
-| [kt](hoods/kt/README.md) | 6 | 1 | active 2, completed 3, failed 1 |
+| [kt](hoods/kt/README.md) | 6 | 1 | completed 5, failed 1 |
 | [research.80](hoods/research.80/README.md) | 7 | 0 | completed 7 |
 | [research.9e](hoods/research.9e/README.md) | 8 | 0 | completed 8 |
 | [research.dev-1t](hoods/research.dev-1t/README.md) | 12 | 2 | completed 12 |

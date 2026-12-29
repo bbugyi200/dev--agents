@@ -1,0 +1,26 @@
+# Agent: dev-3w.cld--mon
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / [dev-3w.cld](../../sessions/bbugyi200.apollo.dev-3w.cld.md) / dev-3w.cld--mon
+
+**Global name:** `bbugyi200.apollo.dev-3w.cld--mon` · **State:** active · **Source run:** `run-8feceeea59ce9692990e063ba908e2a6`
+
+**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
+
+## Summary
+
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-29T17:25:22.252363+00:00
+- Commits: 0
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-3w.cdx](../bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |
+| [dev-3w.final](../bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | waiting |
+| [dev-3w.gem](../bbugyi200.apollo.dev-3w.gem/README.md) | dev-3w hood | completed |
+| [dev-3w.grk](../bbugyi200.apollo.dev-3w.grk/README.md) | dev-3w hood | completed |
+| [dev-3w.image](../bbugyi200.apollo.dev-3w.image/README.md) | dev-3w hood | waiting |
+| [dev-3w.linker](../bbugyi200.apollo.dev-3w.linker/README.md) | dev-3w hood | waiting |
+| [dev-3w.plan](../bbugyi200.apollo.dev-3w.plan/README.md) | dev-3w hood | waiting |
