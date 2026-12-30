@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-4f](../../users/bbugyi200/machines/athena/hoods/dev-4f/README.md) / dev-4f.linker
 
-**Global name:** `bbugyi200.athena.dev-4f.linker` · **State:** waiting · **Source run:** `run-054ff08bea47a45290d2221801737c85`
+**Global name:** `bbugyi200.athena.dev-4f.linker` · **State:** completed · **Source run:** `run-054ff08bea47a45290d2221801737c85`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-4f
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261230153351
+- Timing: 2026-12-30T21:04:42.117130+00:00 → 2026-12-30T21:08:00.394283+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/swarm\_blocks\_one\_owner/swarm\_blocks\_one\_owner.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261230153351/swarm\_blocks\_one\_owner-e239d09e3e3… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/swarm_blocks_one_owner/swarm_blocks_one_owner.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261230153351/swarm_blocks_one_owner-e239d09e3e31.md
+  ref: file:explicit:7a069d23884298c5c28c971d
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_13/sase/repos/research/202612/swarm_blocks_one_owner/swarm_blocks_one_owner.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
