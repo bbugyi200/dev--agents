@@ -10,8 +10,8 @@
 
 - Bead: [dev-4f.1.3](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/dev-4f.1.3.md)
 - Epic: [dev-4f.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/dev-4f.1.md)
-- Model: opus
-- Provider: claude
+- Model: gpt-6.3-astra
+- Provider: codex
 - Timing: 20261230162136
 - Commits: 0
 
@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-4f.1.1](../bbugyi200.athena.dev-4f.1.1/README.md) | dev-4f.1 hood | active |
+| [dev-4f.1.1](../bbugyi200.athena.dev-4f.1.1/README.md) | dev-4f.1 hood | completed |
 | [dev-4f.1.10](../bbugyi200.athena.dev-4f.1.10/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.1.11](../bbugyi200.athena.dev-4f.1.11/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.1.12](../bbugyi200.athena.dev-4f.1.12/README.md) | dev-4f.1 hood | waiting |
