@@ -22,10 +22,10 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-43.1.1](../bbugyi200.athena.dev-43.1.1/README.md) | descendant | active |
+| [dev-43.1.1](../../sessions/bbugyi200.athena.dev-43.1.1.md) (session · 3) | descendant | completed 3 |
 | [dev-43.1.2](../../sessions/bbugyi200.athena.dev-43.1.2.md) (session · 3) | descendant | completed 3 |
 | [dev-43.1.3](../bbugyi200.athena.dev-43.1.3/README.md) | descendant | waiting |
-| [dev-43.1.4](../bbugyi200.athena.dev-43.1.4/README.md) | descendant | waiting |
+| [dev-43.1.4](../../sessions/bbugyi200.athena.dev-43.1.4.md) (session · 2) | descendant | active 1, completed 1 |
 | [dev-43.1.5](../bbugyi200.athena.dev-43.1.5/README.md) | descendant | waiting |
 | [dev-43.1.6](../bbugyi200.athena.dev-43.1.6/README.md) | descendant | waiting |
 | [dev-43.1.land](../bbugyi200.athena.dev-43.1.land/README.md) | descendant | waiting |
