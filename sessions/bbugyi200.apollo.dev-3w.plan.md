@@ -35,7 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-3w.1.5](../agents/bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w hood | completed |
 | [dev-3w.1.6](../agents/bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w hood | completed |
 | [dev-3w.1.7](../agents/bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w hood | completed |
-| [dev-3w.1.8](bbugyi200.apollo.dev-3w.1.8.md) (session · 2) | dev-3w hood | active 1, completed 1 |
+| [dev-3w.1.8](bbugyi200.apollo.dev-3w.1.8.md) (session · 2) | dev-3w hood | completed 1, failed 1 |
 | [dev-3w.1.9](../agents/bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w hood | waiting |
 | [dev-3w.1.land](../agents/bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w hood | waiting |
 | [dev-3w.cdx](../agents/bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |

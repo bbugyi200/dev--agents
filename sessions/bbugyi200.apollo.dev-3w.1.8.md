@@ -9,7 +9,7 @@ Owner: `bbugyi200.apollo` · Hood: `dev-3w` · Members: 2 · Bead: [dev-3w.1.8](
 ```mermaid
 flowchart TD
   n0["dev-3w.1.8--plan [completed]"]
-  n1["dev-3w.1.8--mon [active]"]
+  n1["dev-3w.1.8--mon [failed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-3w.1.8--plan | completed | gpt-6.3-astra / codex | 2026-12-29T20:56:01.054118+00:00 → 2026-12-29T21:06:45.601546+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-3w.1.8--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-3w.1.8--plan/chat.md) |
-| <a id="member-mon"></a>mon | dev-3w.1.8--mon | active | gpt-6.3-astra / codex | 2026-12-29T21:06:14.504410+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-3w.1.8--mon | failed | gpt-6.3-astra / codex | 2026-12-29T21:06:14.504410+00:00 → 2026-12-29T23:54:36.922336+00:00 | 0 | — | — |
 
 ## Neighbors
 

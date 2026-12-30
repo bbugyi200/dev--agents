@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) / dev-3w.1.8--mon
 
-**Global name:** `bbugyi200.apollo.dev-3w.1.8--mon` · **State:** active · **Source run:** `run-b1f0b9abfcd03bc3c7a8d2055e2375cd`
+**Global name:** `bbugyi200.apollo.dev-3w.1.8--mon` · **State:** failed · **Source run:** `run-b1f0b9abfcd03bc3c7a8d2055e2375cd`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -12,7 +12,7 @@
 - Epic: [dev-3w.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-29T21:06:14.504410+00:00
+- Timing: 2026-12-29T21:06:14.504410+00:00 → 2026-12-29T23:54:36.922336+00:00
 - Commits: 0
 
 ## Neighbors

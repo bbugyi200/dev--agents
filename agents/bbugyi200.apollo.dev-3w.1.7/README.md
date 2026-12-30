@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| dev | [`f96548e`](https://github.com/bbugyi200/dev/commit/f96548ee2065fd9dab0340e685c6321f022df57d) | docs(links): update README and public\_research\_links.md to bugyi-life | 2026-12-29 16:08:13 EST |
+| — | `f96548e` | docs(links): update README and public\_research\_links.md to bugyi-life | 2026-12-29 16:08:13 EST |
 
 ## Neighbors
 
@@ -36,7 +36,7 @@
 | [dev-3w.1.4](../../sessions/bbugyi200.apollo.dev-3w.1.4.md) (session · 5) | dev-3w.1 hood | completed 3, failed 2 |
 | [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 2) | dev-3w.1 hood | active 1, completed 1 |
+| [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 2) | dev-3w.1 hood | completed 1, failed 1 |
 | [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) | ancestor hood | — |
