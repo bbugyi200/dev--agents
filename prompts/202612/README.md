@@ -153,6 +153,7 @@
 | [dev-43.1.3.md](dev-43.1.3.md) | %queue(weight=1) #fork:dev-43.1.3--plan %model:gemini-4-neon-xhigh | - | [bbugyi200.athena.dev-43.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.3.md) | 0 |
 | [dev-43.1.4.md](dev-43.1.4.md) | %queue(weight=1) #fork:dev-43.1.4--plan %model:gemini-4-neon-xhigh | - | [bbugyi200.athena.dev-43.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.4.md) | 0 |
 | [dev-44.1.4.md](dev-44.1.4.md) | %queue(weight=1) #fork:dev-44.1.4--1 %model:gemini-4-neon-xhigh | - | [bbugyi200.athena.dev-44.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-44.1.4.md) | 0 |
+| [dev-45.md](dev-45.md) | %queue(weight=1) #fork:dev-45--1 %model:gemini-4-neon-xhigh | - | [bbugyi200.athena.dev-45](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-45.md) | 0 |
 | [dev-p.1.md](dev-p.1.md) | fork:dev-p.1 %model:gpt-6.3-astra %effort:xhigh | - | [bbugyi200.athena.dev-p.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-p.1.md) | 0 |
 | [dev-q.1.md](dev-q.1.md) | %queue(weight=1) #fork:dev-q.1--plan %model:gpt-6-luna@xhigh | - | [bbugyi200.athena.dev-q.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.1.md) | 0 |
 | [dev-q.2.md](dev-q.2.md) | fork:dev-q.2 %model:muse-spark-1.3-contributor %effort:high | - | [bbugyi200.athena.dev-q.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.2.md) | 0 |
