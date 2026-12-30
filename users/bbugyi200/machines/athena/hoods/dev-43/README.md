@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-43
 
-**Global hood:** `bbugyi200.athena.dev-43` · **Runs:** 17 · **Sessions:** 5 · **States:** active 1, completed 14, failed 1, waiting 1
+**Global hood:** `bbugyi200.athena.dev-43` · **Runs:** 17 · **Sessions:** 5 · **States:** active 1, completed 15, failed 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,7 +10,7 @@
 | [dev-43.1.1--plan](../../../../../../sessions/bbugyi200.athena.dev-43.1.1.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T06:25:56.070499+00:00 → 2026-12-30T06:43:49.509281+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.1--plan/chat.md) |
 | [dev-43.1.2--1](../../../../../../sessions/bbugyi200.athena.dev-43.1.2.md#member-1) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T06:21:23.186754+00:00 → 2026-12-30T06:25:53.139717+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.2--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.2--1/chat.md) |
 | [dev-43.1.2--plan](../../../../../../sessions/bbugyi200.athena.dev-43.1.2.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T05:24:58.656137+00:00 → 2026-12-30T05:53:13.888792+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.2--plan/chat.md) |
-| [dev-43.1.land](../../../../../../agents/bbugyi200.athena.dev-43.1.land/README.md) | waiting | opus / claude | 20261229185144 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.land/prompt.md) |
+| [dev-43.1.land](../../../../../../agents/bbugyi200.athena.dev-43.1.land/README.md) | completed | opus / claude | 2026-12-30T08:58:37.935956+00:00 → 2026-12-30T09:30:36.117388+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.land/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.land/chat.md) |
 | [dev-43.1.3--1](../../../../../../sessions/bbugyi200.athena.dev-43.1.3.md#member-1) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T08:53:30.830127+00:00 → 2026-12-30T08:58:10.956846+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.3--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.3--1/chat.md) |
 | [dev-43.1.4--1](../../../../../../sessions/bbugyi200.athena.dev-43.1.4.md#member-1) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T08:30:26.294127+00:00 → 2026-12-30T08:34:29.305465+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.4--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.4--1/chat.md) |
 | [dev-43--plan](../../../../../../sessions/bbugyi200.athena.dev-43.md#member-plan) | active | opus / claude | 2026-12-29T23:27:09.446619+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43--plan/chat.md) |

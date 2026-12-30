@@ -33,5 +33,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-43.1.3](bbugyi200.athena.dev-43.1.3.md) (session · 3) | dev-43.1 hood | completed 3 |
 | [dev-43.1.5](../agents/bbugyi200.athena.dev-43.1.5/README.md) | dev-43.1 hood | completed |
 | [dev-43.1.6](../agents/bbugyi200.athena.dev-43.1.6/README.md) | dev-43.1 hood | completed |
-| [dev-43.1.land](../agents/bbugyi200.athena.dev-43.1.land/README.md) | dev-43.1 hood | waiting |
+| [dev-43.1.land](../agents/bbugyi200.athena.dev-43.1.land/README.md) | dev-43.1 hood | completed |
 | [dev-43.](../users/bbugyi200/machines/athena/hoods/dev-43/README.md) | ancestor hood | — |

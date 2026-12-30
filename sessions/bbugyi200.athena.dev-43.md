@@ -63,4 +63,4 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [dev-43.1.4](bbugyi200.athena.dev-43.1.4.md) (session · 3) | descendant | completed 3 |
 | [dev-43.1.5](../agents/bbugyi200.athena.dev-43.1.5/README.md) | descendant | completed |
 | [dev-43.1.6](../agents/bbugyi200.athena.dev-43.1.6/README.md) | descendant | completed |
-| [dev-43.1.land](../agents/bbugyi200.athena.dev-43.1.land/README.md) | descendant | waiting |
+| [dev-43.1.land](../agents/bbugyi200.athena.dev-43.1.land/README.md) | descendant | completed |
