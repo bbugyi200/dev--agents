@@ -8,7 +8,7 @@
 
 ## Summary
 
-- Bead: [dev-45](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-45/README.md)
+- Bead: [dev-45](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-45/README.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
 - Timing: 2026-12-30T09:15:18.578661+00:00 → 2026-12-30T09:20:05.514205+00:00

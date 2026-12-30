@@ -8,7 +8,7 @@
 
 ## Summary
 
-- Bead: [dev-45](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-45/README.md)
+- Bead: [dev-45](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-45/README.md)
 - Model: gpt-6.3-astra
 - Provider: codex
 - Timing: 2026-12-30T05:29:20.447343+00:00 → 2026-12-30T05:30:54.504375+00:00

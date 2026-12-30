@@ -8,7 +8,7 @@
 
 ## Summary
 
-- Bead: [dev-45](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-45/README.md)
+- Bead: [dev-45](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-45/README.md)
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-30T04:20:05.696297+00:00 → 2026-12-30T04:42:57.287284+00:00
