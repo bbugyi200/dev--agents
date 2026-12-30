@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [dev-43](../users/bbugyi200/machines/athena/hoods/dev-43/README.md) / dev-43.1.4
 
-Owner: `bbugyi200.athena` · Hood: `dev-43` · Members: 3 · Bead: [dev-43.1.4](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-43/dev-43.1.4.md)
+Owner: `bbugyi200.athena` · Hood: `dev-43` · Members: 3 · Bead: [dev-43.1.4](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-43/dev-43.1.4.md)
 
 ## Lineage
 
@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-43](bbugyi200.athena.dev-43.md) (session · 2) | ancestor | active 1, failed 1 |
+| [dev-43](bbugyi200.athena.dev-43.md) (session · 2) | ancestor | dismissed 1, failed 1 |
 | [dev-43.1.1](bbugyi200.athena.dev-43.1.1.md) (session · 3) | dev-43.1 hood | completed 3 |
 | [dev-43.1.2](bbugyi200.athena.dev-43.1.2.md) (session · 3) | dev-43.1 hood | completed 3 |
 | [dev-43.1.3](bbugyi200.athena.dev-43.1.3.md) (session · 3) | dev-43.1 hood | completed 3 |

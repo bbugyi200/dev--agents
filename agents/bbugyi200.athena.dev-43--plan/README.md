@@ -2,16 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-43](../../users/bbugyi200/machines/athena/hoods/dev-43/README.md) / [dev-43](../../sessions/bbugyi200.athena.dev-43.md) / dev-43--plan
 
-**Global name:** `bbugyi200.athena.dev-43--plan` · **State:** active · **Source run:** `run-a76255f12185dbe6a9d60b9a705052e9`
+**Global name:** `bbugyi200.athena.dev-43--plan` · **State:** dismissed · **Source run:** `run-a76255f12185dbe6a9d60b9a705052e9`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-43
 
 ## Summary
 
-- Bead: [dev-43](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-43/README.md)
+- Bead: [dev-43](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-43/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-29T23:27:09.446619+00:00
+- Timing: 2026-12-29T18:27:09.446619 → 2026-12-29T18:47:09.677864
 - Commits: 0
 
 ## Files

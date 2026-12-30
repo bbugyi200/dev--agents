@@ -8,8 +8,8 @@
 
 ## Summary
 
-- Bead: [dev-43.1.2](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-43/dev-43.1.2.md)
-- Epic: [dev-43.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-43/dev-43.1.md)
+- Bead: [dev-43.1.2](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-43/dev-43.1.2.md)
+- Epic: [dev-43.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-43/dev-43.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
 - Timing: 2026-12-30T05:24:58.656137+00:00 → 2026-12-30T05:53:13.888792+00:00
@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-43](../../sessions/bbugyi200.athena.dev-43.md) (session · 2) | ancestor | active 1, failed 1 |
+| [dev-43](../../sessions/bbugyi200.athena.dev-43.md) (session · 2) | ancestor | dismissed 1, failed 1 |
 | [dev-43.1.1](../../sessions/bbugyi200.athena.dev-43.1.1.md) (session · 3) | dev-43.1 hood | completed 3 |
 | [dev-43.1.3](../../sessions/bbugyi200.athena.dev-43.1.3.md) (session · 3) | dev-43.1 hood | completed 3 |
 | [dev-43.1.4](../../sessions/bbugyi200.athena.dev-43.1.4.md) (session · 3) | dev-43.1 hood | completed 3 |

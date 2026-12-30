@@ -8,8 +8,8 @@
 
 ## Summary
 
-- Bead: [dev-43.1.6](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-43/dev-43.1.6.md)
-- Epic: [dev-43.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-43/dev-43.1.md)
+- Bead: [dev-43.1.6](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-43/dev-43.1.6.md)
+- Epic: [dev-43.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-43/dev-43.1.md)
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-30T08:48:54.809716+00:00 → 2026-12-30T08:57:16.029462+00:00
@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| dev | [`1afc4e7`](https://github.com/bbugyi200/dev/commit/1afc4e72961ec430667ced566b539e374017aabc) | docs(readme): add bob-plugins and the agent loop design to public research | 2026-12-30 03:56:15 EST |
+| — | `1afc4e7` | docs(readme): add bob-plugins and the agent loop design to public research | 2026-12-30 03:56:15 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-43](../../sessions/bbugyi200.athena.dev-43.md) (session · 2) | ancestor | active 1, failed 1 |
+| [dev-43](../../sessions/bbugyi200.athena.dev-43.md) (session · 2) | ancestor | dismissed 1, failed 1 |
 | [dev-43.1.1](../../sessions/bbugyi200.athena.dev-43.1.1.md) (session · 3) | dev-43.1 hood | completed 3 |
 | [dev-43.1.2](../../sessions/bbugyi200.athena.dev-43.1.2.md) (session · 3) | dev-43.1 hood | completed 3 |
 | [dev-43.1.3](../../sessions/bbugyi200.athena.dev-43.1.3.md) (session · 3) | dev-43.1 hood | completed 3 |
