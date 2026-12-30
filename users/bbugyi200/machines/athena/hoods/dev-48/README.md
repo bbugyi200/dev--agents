@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-48
 
-**Global hood:** `bbugyi200.athena.dev-48` · **Runs:** 18 · **Sessions:** 1 · **States:** completed 14, waiting 4
+**Global hood:** `bbugyi200.athena.dev-48` · **Runs:** 18 · **Sessions:** 1 · **States:** completed 15, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [dev-48.1.5](../../../../../../agents/bbugyi200.athena.dev-48.1.5/README.md) | waiting | opus / claude | 20261230090107 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.1.5/prompt.md) |
+| [dev-48.1.5](../../../../../../agents/bbugyi200.athena.dev-48.1.5/README.md) | completed | opus / claude | 2026-12-30T17:09:21.439938+00:00 → 2026-12-30T19:54:36.227319+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-48.1.5/chat.md) |
 | [dev-48.1.3](../../../../../../agents/bbugyi200.athena.dev-48.1.3/README.md) | completed | opus / claude | 2026-12-30T14:33:44.534591+00:00 → 2026-12-30T16:05:25.242263+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-48.1.3/chat.md) |
 | [dev-48.plan--mon](../../../../../../sessions/bbugyi200.athena.dev-48.plan.md#member-mon) | completed | opus / claude | 2026-12-30T13:59:53.367668+00:00 → 2026-12-30T14:02:58.209182+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-48.plan--mon/chat.md) |
 | [dev-48.cld](../../../../../../agents/bbugyi200.athena.dev-48.cld/README.md) | completed | opus / claude | 2026-12-30T12:59:52.010907+00:00 → 2026-12-30T13:14:21.486429+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-48.cld/chat.md) |
