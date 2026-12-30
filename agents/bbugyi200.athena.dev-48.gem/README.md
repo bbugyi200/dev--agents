@@ -45,5 +45,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | completed |
 | [dev-48.grk](../bbugyi200.athena.dev-48.grk/README.md) | dev-48 hood | completed |
 | [dev-48.image](../bbugyi200.athena.dev-48.image/README.md) | dev-48 hood | completed |
-| [dev-48.linker](../bbugyi200.athena.dev-48.linker/README.md) | dev-48 hood | waiting |
-| [dev-48.plan](../bbugyi200.athena.dev-48.plan/README.md) | dev-48 hood | waiting |
+| [dev-48.linker](../bbugyi200.athena.dev-48.linker/README.md) | dev-48 hood | completed |
+| [dev-48.plan](../../sessions/bbugyi200.athena.dev-48.plan.md) (session · 2) | dev-48 hood | active 1, completed 1 |
