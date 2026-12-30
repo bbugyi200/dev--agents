@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-44
 
-**Global hood:** `bbugyi200.athena.dev-44` · **Runs:** 9 · **Sessions:** 1 · **States:** active 2, completed 5, waiting 2
+**Global hood:** `bbugyi200.athena.dev-44` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [dev-44.1.1](../../../../../../agents/bbugyi200.athena.dev-44.1.1/README.md) | active | gpt-6.3-astra / codex | 2026-12-30T01:16:40.612892+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-44.1.1/prompt.md) |
+| [dev-44.1.1](../../../../../../agents/bbugyi200.athena.dev-44.1.1/README.md) | completed | gpt-6.3-astra / codex | 2026-12-30T01:16:40.612892+00:00 → 2026-12-30T03:07:56.393439+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-44.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-44.1.1/chat.md) |
 | [dev-44--review](../../../../../../sessions/bbugyi200.athena.dev-44.md#member-review) | completed | gpt-6.3-astra / codex | 2026-12-30T00:04:10.764305+00:00 → 2026-12-30T00:12:44.082348+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-44--review/chat.md) |
 | [dev-44--gate](../../../../../../sessions/bbugyi200.athena.dev-44.md#member-gate) | completed | gpt-6.3-astra / codex | 2026-12-30T00:57:34.002517+00:00 → 2026-12-30T00:57:52.462939+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-44--gate/chat.md) |
 | [dev-44.1.4](../../../../../../agents/bbugyi200.athena.dev-44.1.4/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261229200216 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-44.1.4/prompt.md) |

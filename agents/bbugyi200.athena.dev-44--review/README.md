@@ -46,7 +46,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-44.1.1](../bbugyi200.athena.dev-44.1.1/README.md) | descendant | active |
+| [dev-44.1.1](../bbugyi200.athena.dev-44.1.1/README.md) | descendant | completed |
 | [dev-44.1.2](../bbugyi200.athena.dev-44.1.2/README.md) | descendant | completed |
 | [dev-44.1.3](../bbugyi200.athena.dev-44.1.3/README.md) | descendant | active |
 | [dev-44.1.4](../bbugyi200.athena.dev-44.1.4/README.md) | descendant | waiting |
