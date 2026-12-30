@@ -40,10 +40,24 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-4f.1.1](../bbugyi200.athena.dev-4f.1.1/README.md) | dev-4f hood | active |
+| [dev-4f.1.10](../bbugyi200.athena.dev-4f.1.10/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.11](../bbugyi200.athena.dev-4f.1.11/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.12](../bbugyi200.athena.dev-4f.1.12/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.13](../bbugyi200.athena.dev-4f.1.13/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.2](../bbugyi200.athena.dev-4f.1.2/README.md) | dev-4f hood | completed |
+| [dev-4f.1.3](../bbugyi200.athena.dev-4f.1.3/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.4](../bbugyi200.athena.dev-4f.1.4/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.5](../bbugyi200.athena.dev-4f.1.5/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.6](../bbugyi200.athena.dev-4f.1.6/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.7](../bbugyi200.athena.dev-4f.1.7/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.8](../bbugyi200.athena.dev-4f.1.8/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.9](../bbugyi200.athena.dev-4f.1.9/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.land](../bbugyi200.athena.dev-4f.1.land/README.md) | dev-4f hood | waiting |
 | [dev-4f.cdx](../bbugyi200.athena.dev-4f.cdx/README.md) | dev-4f hood | completed |
 | [dev-4f.final](../bbugyi200.athena.dev-4f.final/README.md) | dev-4f hood | completed |
 | [dev-4f.gem](../bbugyi200.athena.dev-4f.gem/README.md) | dev-4f hood | completed |
 | [dev-4f.grk](../bbugyi200.athena.dev-4f.grk/README.md) | dev-4f hood | completed |
 | [dev-4f.image](../bbugyi200.athena.dev-4f.image/README.md) | dev-4f hood | completed |
 | [dev-4f.linker](../bbugyi200.athena.dev-4f.linker/README.md) | dev-4f hood | completed |
-| [dev-4f.plan](../bbugyi200.athena.dev-4f.plan/README.md) | dev-4f hood | waiting |
+| [dev-4f.plan](../../sessions/bbugyi200.athena.dev-4f.plan.md) (session · 3) | dev-4f hood | completed 3 |
