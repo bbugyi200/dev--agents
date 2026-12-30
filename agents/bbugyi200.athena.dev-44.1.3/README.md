@@ -26,6 +26,6 @@
 | [dev-44](../../sessions/bbugyi200.athena.dev-44.md) (session · 4) | ancestor | completed 4 |
 | [dev-44.1.1](../bbugyi200.athena.dev-44.1.1/README.md) | dev-44.1 hood | completed |
 | [dev-44.1.2](../bbugyi200.athena.dev-44.1.2/README.md) | dev-44.1 hood | completed |
-| [dev-44.1.4](../bbugyi200.athena.dev-44.1.4/README.md) | dev-44.1 hood | waiting |
+| [dev-44.1.4](../../sessions/bbugyi200.athena.dev-44.1.4.md) (session · 5) | dev-44.1 hood | completed 4, failed 1 |
 | [dev-44.1.land](../bbugyi200.athena.dev-44.1.land/README.md) | dev-44.1 hood | waiting |
 | [dev-44.](../../users/bbugyi200/machines/athena/hoods/dev-44/README.md) | ancestor hood | — |

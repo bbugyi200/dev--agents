@@ -49,5 +49,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-44.1.1](../bbugyi200.athena.dev-44.1.1/README.md) | descendant | completed |
 | [dev-44.1.2](../bbugyi200.athena.dev-44.1.2/README.md) | descendant | completed |
 | [dev-44.1.3](../bbugyi200.athena.dev-44.1.3/README.md) | descendant | completed |
-| [dev-44.1.4](../bbugyi200.athena.dev-44.1.4/README.md) | descendant | waiting |
+| [dev-44.1.4](../../sessions/bbugyi200.athena.dev-44.1.4.md) (session · 5) | descendant | completed 4, failed 1 |
 | [dev-44.1.land](../bbugyi200.athena.dev-44.1.land/README.md) | descendant | waiting |
