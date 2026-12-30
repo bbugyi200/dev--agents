@@ -40,10 +40,18 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-48.1.1](../bbugyi200.athena.dev-48.1.1/README.md) | dev-48 hood | completed |
+| [dev-48.1.2](../bbugyi200.athena.dev-48.1.2/README.md) | dev-48 hood | completed |
+| [dev-48.1.3](../bbugyi200.athena.dev-48.1.3/README.md) | dev-48 hood | active |
+| [dev-48.1.4](../bbugyi200.athena.dev-48.1.4/README.md) | dev-48 hood | waiting |
+| [dev-48.1.5](../bbugyi200.athena.dev-48.1.5/README.md) | dev-48 hood | waiting |
+| [dev-48.1.6](../bbugyi200.athena.dev-48.1.6/README.md) | dev-48 hood | waiting |
+| [dev-48.1.7](../bbugyi200.athena.dev-48.1.7/README.md) | dev-48 hood | waiting |
+| [dev-48.1.land](../bbugyi200.athena.dev-48.1.land/README.md) | dev-48 hood | waiting |
 | [dev-48.cld](../bbugyi200.athena.dev-48.cld/README.md) | dev-48 hood | completed |
 | [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | completed |
 | [dev-48.gem](../bbugyi200.athena.dev-48.gem/README.md) | dev-48 hood | completed |
 | [dev-48.grk](../bbugyi200.athena.dev-48.grk/README.md) | dev-48 hood | completed |
 | [dev-48.image](../bbugyi200.athena.dev-48.image/README.md) | dev-48 hood | completed |
 | [dev-48.linker](../bbugyi200.athena.dev-48.linker/README.md) | dev-48 hood | completed |
-| [dev-48.plan](../../sessions/bbugyi200.athena.dev-48.plan.md) (session · 2) | dev-48 hood | active 1, completed 1 |
+| [dev-48.plan](../../sessions/bbugyi200.athena.dev-48.plan.md) (session · 3) | dev-48 hood | completed 3 |
