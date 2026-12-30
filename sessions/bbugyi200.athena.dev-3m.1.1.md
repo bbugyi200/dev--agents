@@ -32,7 +32,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-3m.1.4](../agents/bbugyi200.athena.dev-3m.1.4/README.md) | dev-3m.1 hood | completed |
 | [dev-3m.1.5](../agents/bbugyi200.athena.dev-3m.1.5/README.md) | dev-3m.1 hood | completed |
 | [dev-3m.1.6](../agents/bbugyi200.athena.dev-3m.1.6/README.md) | dev-3m.1 hood | completed |
-| [dev-3m.1.7](../agents/bbugyi200.athena.dev-3m.1.7/README.md) | dev-3m.1 hood | waiting |
+| [dev-3m.1.7](../agents/bbugyi200.athena.dev-3m.1.7/README.md) | dev-3m.1 hood | completed |
 | [dev-3m.1.8](../agents/bbugyi200.athena.dev-3m.1.8/README.md) | dev-3m.1 hood | waiting |
 | [dev-3m.1.land](../agents/bbugyi200.athena.dev-3m.1.land/README.md) | dev-3m.1 hood | waiting |
 | [dev-3m.](../users/bbugyi200/machines/athena/hoods/dev-3m/README.md) | ancestor hood | — |
