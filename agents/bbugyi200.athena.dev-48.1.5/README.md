@@ -28,6 +28,6 @@
 | [dev-48.1.3](../bbugyi200.athena.dev-48.1.3/README.md) | dev-48.1 hood | completed |
 | [dev-48.1.4](../bbugyi200.athena.dev-48.1.4/README.md) | dev-48.1 hood | completed |
 | [dev-48.1.6](../../sessions/bbugyi200.athena.dev-48.1.6.md) (session · 3) | dev-48.1 hood | completed 3 |
-| [dev-48.1.7](../bbugyi200.athena.dev-48.1.7/README.md) | dev-48.1 hood | waiting |
+| [dev-48.1.7](../bbugyi200.athena.dev-48.1.7/README.md) | dev-48.1 hood | completed |
 | [dev-48.1.land](../bbugyi200.athena.dev-48.1.land/README.md) | dev-48.1 hood | waiting |
 | [dev-48.](../../users/bbugyi200/machines/athena/hoods/dev-48/README.md) | ancestor hood | — |

@@ -32,7 +32,7 @@
 | [dev-43](hoods/dev-43/README.md) | 17 | 5 | completed 15, dismissed 1, failed 1 |
 | [dev-44](hoods/dev-44/README.md) | 15 | 3 | completed 14, failed 1 |
 | [dev-45](hoods/dev-45/README.md) | 11 | 1 | completed 10, failed 1 |
-| [dev-48](hoods/dev-48/README.md) | 20 | 2 | completed 18, waiting 2 |
+| [dev-48](hoods/dev-48/README.md) | 20 | 2 | completed 19, waiting 1 |
 | [dev-4c](hoods/dev-4c/README.md) | 6 | 1 | active 1, completed 4, failed 1 |
 | [dev-4f](hoods/dev-4f/README.md) | 8 | 0 | completed 7, waiting 1 |
 | [dev-4h](hoods/dev-4h/README.md) | 1 | 0 | completed 1 |
