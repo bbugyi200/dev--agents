@@ -26,4 +26,4 @@
 | [dev-44.1.2](../bbugyi200.athena.dev-44.1.2/README.md) | descendant | completed |
 | [dev-44.1.3](../bbugyi200.athena.dev-44.1.3/README.md) | descendant | completed |
 | [dev-44.1.4](../../sessions/bbugyi200.athena.dev-44.1.4.md) (session · 5) | descendant | completed 4, failed 1 |
-| [dev-44.1.land](../bbugyi200.athena.dev-44.1.land/README.md) | descendant | waiting |
+| [dev-44.1.land](../../sessions/bbugyi200.athena.dev-44.1.land.md) (session · 3) | descendant | active 2, completed 1 |

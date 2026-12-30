@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-3m
 
-**Global hood:** `bbugyi200.athena.dev-3m` · **Runs:** 25 · **Sessions:** 4 · **States:** completed 24, waiting 1
+**Global hood:** `bbugyi200.athena.dev-3m` · **Runs:** 25 · **Sessions:** 4 · **States:** completed 25
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -29,5 +29,5 @@
 | [dev-3m.1.1--mon](../../../../../../sessions/bbugyi200.athena.dev-3m.1.1.md#member-mon) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T16:19:41.009825+00:00 → 2026-12-29T16:46:34.258719+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-3m.1.1--mon/chat.md) |
 | [dev-3m.1.7](../../../../../../agents/bbugyi200.athena.dev-3m.1.7/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T01:43:24.753315+00:00 → 2026-12-30T02:40:22.947979+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.7/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.1.7/chat.md) |
 | [dev-3m.1.1--plan](../../../../../../sessions/bbugyi200.athena.dev-3m.1.1.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T15:31:11.970188+00:00 → 2026-12-29T16:20:31.799909+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.1.1--plan/chat.md) |
-| [dev-3m.1.land](../../../../../../agents/bbugyi200.athena.dev-3m.1.land/README.md) | waiting | opus / claude | 20261229102710 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.land/prompt.md) |
+| [dev-3m.1.land](../../../../../../agents/bbugyi200.athena.dev-3m.1.land/README.md) | completed | opus / claude | 2026-12-30T05:14:42.772686+00:00 → 2026-12-30T06:18:27.543502+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.land/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.1.land/chat.md) |
 | [dev-3m.1.6](../../../../../../agents/bbugyi200.athena.dev-3m.1.6/README.md) | completed | opus / claude | 2026-12-29T22:06:26.672416+00:00 → 2026-12-30T01:27:04.767676+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.6/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.1.6/chat.md) |

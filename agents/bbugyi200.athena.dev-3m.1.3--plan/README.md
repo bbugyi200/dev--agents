@@ -30,5 +30,5 @@
 | [dev-3m.1.6](../bbugyi200.athena.dev-3m.1.6/README.md) | dev-3m.1 hood | completed |
 | [dev-3m.1.7](../bbugyi200.athena.dev-3m.1.7/README.md) | dev-3m.1 hood | completed |
 | [dev-3m.1.8](../bbugyi200.athena.dev-3m.1.8/README.md) | dev-3m.1 hood | completed |
-| [dev-3m.1.land](../bbugyi200.athena.dev-3m.1.land/README.md) | dev-3m.1 hood | waiting |
+| [dev-3m.1.land](../bbugyi200.athena.dev-3m.1.land/README.md) | dev-3m.1 hood | completed |
 | [dev-3m.](../../users/bbugyi200/machines/athena/hoods/dev-3m/README.md) | ancestor hood | — |
