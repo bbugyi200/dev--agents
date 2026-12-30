@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261230075825
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: research:202612/research\_links\_on\_plans\_and\_beads/research\_links\_on\_plans\_and\_beads\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261230075825/re… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: research:202612/research_links_on_plans_and_beads/research_links_on_plans_and_beads_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261230075825/research_links_on_plans_and_beads_infographic-f32927229464.png
+  ref: file:explicit:c5d2ab51ce7ad339a9b9fc64
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/research_links_on_plans_and_beads/research_links_on_plans_and_beads_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [dev-48.cdx](../bbugyi200.athena.dev-48.cdx/README.md) | dev-48 hood | completed |
 | [dev-48.cld](../bbugyi200.athena.dev-48.cld/README.md) | dev-48 hood | completed |
-| [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | active |
+| [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | completed |
 | [dev-48.gem](../bbugyi200.athena.dev-48.gem/README.md) | dev-48 hood | completed |
 | [dev-48.grk](../bbugyi200.athena.dev-48.grk/README.md) | dev-48 hood | completed |
 | [dev-48.linker](../bbugyi200.athena.dev-48.linker/README.md) | dev-48 hood | waiting |

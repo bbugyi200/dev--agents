@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-48](../../users/bbugyi200/machines/athena/hoods/dev-48/README.md) / dev-48.final
 
-**Global name:** `bbugyi200.athena.dev-48.final` · **State:** active · **Source run:** `run-7b97fc30d8ea530e3076d686519d6ea2`
+**Global name:** `bbugyi200.athena.dev-48.final` · **State:** completed · **Source run:** `run-7b97fc30d8ea530e3076d686519d6ea2`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-48
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-30T13:15:14.333572+00:00
+- Timing: 2026-12-30T13:15:14.333572+00:00 → 2026-12-30T13:28:05.413065+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/research\_links\_on\_plans\_and\_beads/research\_links\_on\_plans\_and\_beads\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261230075824/resea… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/research_links_on_plans_and_beads/research_links_on_plans_and_beads__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261230075824/research_links_on_plans_and_beads__final-bab6906a143c.md
+  ref: file:explicit:bae41a189e4b3733d1237e21
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_11/sase/repos/research/202612/research_links_on_plans_and_beads/research_links_on_plans_and_beads__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

@@ -23,7 +23,7 @@
 |---|---|---|
 | [dev-48.cdx](../bbugyi200.athena.dev-48.cdx/README.md) | dev-48 hood | completed |
 | [dev-48.cld](../bbugyi200.athena.dev-48.cld/README.md) | dev-48 hood | completed |
-| [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | active |
+| [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | completed |
 | [dev-48.gem](../bbugyi200.athena.dev-48.gem/README.md) | dev-48 hood | completed |
 | [dev-48.grk](../bbugyi200.athena.dev-48.grk/README.md) | dev-48 hood | completed |
 | [dev-48.image](../bbugyi200.athena.dev-48.image/README.md) | dev-48 hood | waiting |
