@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798638421,"sha":"a5a0349dc5cd0509f7796531f70ed92076852cf8","subject":"fix(area-move): detect bare attachment stores in git_config_path"}],"schema_version":2,"source_run_id":"run-bd14b2cad359a8010aee46ce15c83082"}

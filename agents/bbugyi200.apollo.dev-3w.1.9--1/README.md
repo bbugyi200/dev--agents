@@ -51,5 +51,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 7) | dev-3w.1 hood | completed 5, failed 2 |
-| [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.land](../../sessions/bbugyi200.apollo.dev-3w.1.land.md) (session · 4) | dev-3w.1 hood | active 1, completed 3 |
 | [dev-3w.](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) | ancestor hood | — |
