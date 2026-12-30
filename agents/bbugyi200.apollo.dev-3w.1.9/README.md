@@ -1,36 +1,6 @@
-# Agent: dev-3w.1.9
+# Moved to sessions/bbugyi200.apollo.dev-3w.1.9.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.1.9
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.dev-3w.1.9` · **State:** waiting · **Source run:** `run-f0af2efd83737559b1b6620eec2357b3`
-
-**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
-
-## Summary
-
-- Bead: [dev-3w.1.9](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.9.md)
-- Epic: [dev-3w.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.md)
-- Model: gemini-4-neon-xhigh
-- Provider: agy
-- Timing: 20261229130937
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [dev-3w.1.1](../bbugyi200.apollo.dev-3w.1.1/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.2](../../sessions/bbugyi200.apollo.dev-3w.1.2.md) (session · 4) | dev-3w.1 hood | completed 4 |
-| [dev-3w.1.2](../bbugyi200.apollo.dev-3w.1.2/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.3](../bbugyi200.apollo.dev-3w.1.3/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.4](../../sessions/bbugyi200.apollo.dev-3w.1.4.md) (session · 5) | dev-3w.1 hood | completed 3, failed 2 |
-| [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 2) | dev-3w.1 hood | completed 1, failed 1 |
-| [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w.1 hood | waiting |
-| [dev-3w.](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.dev-3w.1.9.md`](../../sessions/bbugyi200.apollo.dev-3w.1.9.md).
+First turn: [`agents/bbugyi200.apollo.dev-3w.1.9--plan/README.md`](../bbugyi200.apollo.dev-3w.1.9--plan/README.md).

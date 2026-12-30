@@ -30,7 +30,7 @@
 | [dev-3w.1.4](../../sessions/bbugyi200.apollo.dev-3w.1.4.md) (session · 5) | dev-3w.1 hood | completed 3, failed 2 |
 | [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 2) | dev-3w.1 hood | completed 1, failed 1 |
-| [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 7) | dev-3w.1 hood | completed 5, failed 2 |
+| [dev-3w.1.9](../../sessions/bbugyi200.apollo.dev-3w.1.9.md) (session · 3) | dev-3w.1 hood | completed 3 |
 | [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) | ancestor hood | — |

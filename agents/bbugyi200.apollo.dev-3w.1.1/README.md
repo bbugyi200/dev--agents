@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `44e6572` | feat(area-move): add a tool that moves area repos to bugyi-life | 2026-12-29 13:48:59 EST |
+| dev | [`44e6572`](https://github.com/bbugyi200/dev/commit/44e65725f5a2865e1c8c8558124a0669776efa9e) | feat(area-move): add a tool that moves area repos to bugyi-life | 2026-12-29 13:48:59 EST |
 
 ## Neighbors
 
@@ -36,7 +36,7 @@
 | [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 2) | dev-3w.1 hood | completed 1, failed 1 |
-| [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.8](../../sessions/bbugyi200.apollo.dev-3w.1.8.md) (session · 7) | dev-3w.1 hood | completed 5, failed 2 |
+| [dev-3w.1.9](../../sessions/bbugyi200.apollo.dev-3w.1.9.md) (session · 3) | dev-3w.1 hood | completed 3 |
 | [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) | ancestor hood | — |

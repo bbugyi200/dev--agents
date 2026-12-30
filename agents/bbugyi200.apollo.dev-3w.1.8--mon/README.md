@@ -15,6 +15,10 @@
 - Timing: 2026-12-29T21:06:14.504410+00:00 → 2026-12-29T23:54:36.922336+00:00
 - Commits: 0
 
+## Files
+
+[Chat](chat.md)
+
 ## Neighbors
 
 | Agent | Relation | State |
@@ -27,6 +31,6 @@
 | [dev-3w.1.5](../bbugyi200.apollo.dev-3w.1.5/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.6](../bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w.1 hood | completed |
 | [dev-3w.1.7](../bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w.1 hood | completed |
-| [dev-3w.1.9](../bbugyi200.apollo.dev-3w.1.9/README.md) | dev-3w.1 hood | waiting |
+| [dev-3w.1.9](../../sessions/bbugyi200.apollo.dev-3w.1.9.md) (session · 3) | dev-3w.1 hood | completed 3 |
 | [dev-3w.1.land](../bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w.1 hood | waiting |
 | [dev-3w.](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) | ancestor hood | — |
