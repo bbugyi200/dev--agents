@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-48.1.1](../agents/bbugyi200.athena.dev-48.1.1/README.md) | dev-48 hood | completed |
 | [dev-48.1.2](../agents/bbugyi200.athena.dev-48.1.2/README.md) | dev-48 hood | completed |
-| [dev-48.1.3](../agents/bbugyi200.athena.dev-48.1.3/README.md) | dev-48 hood | active |
+| [dev-48.1.3](../agents/bbugyi200.athena.dev-48.1.3/README.md) | dev-48 hood | completed |
 | [dev-48.1.4](../agents/bbugyi200.athena.dev-48.1.4/README.md) | dev-48 hood | waiting |
 | [dev-48.1.5](../agents/bbugyi200.athena.dev-48.1.5/README.md) | dev-48 hood | waiting |
 | [dev-48.1.6](../agents/bbugyi200.athena.dev-48.1.6/README.md) | dev-48 hood | waiting |

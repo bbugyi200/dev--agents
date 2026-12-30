@@ -31,8 +31,8 @@
 | [dev-41](hoods/dev-41/README.md) | 4 | 1 | completed 4 |
 | [dev-43](hoods/dev-43/README.md) | 17 | 5 | completed 15, dismissed 1, failed 1 |
 | [dev-44](hoods/dev-44/README.md) | 15 | 3 | completed 14, failed 1 |
-| [dev-45](hoods/dev-45/README.md) | 11 | 1 | active 1, completed 9, failed 1 |
-| [dev-48](hoods/dev-48/README.md) | 18 | 1 | active 1, completed 12, waiting 5 |
+| [dev-45](hoods/dev-45/README.md) | 11 | 1 | completed 10, failed 1 |
+| [dev-48](hoods/dev-48/README.md) | 18 | 1 | completed 13, waiting 5 |
 | [dev-p](hoods/dev-p/README.md) | 11 | 2 | completed 10, dismissed 1 |
 | [dev-q](hoods/dev-q/README.md) | 74 | 17 | completed 61, dismissed 6, failed 6, waiting 1 |
 | [dev-z](hoods/dev-z/README.md) | 214 | 34 | active 4, completed 172, dismissed 6, failed 32 |
