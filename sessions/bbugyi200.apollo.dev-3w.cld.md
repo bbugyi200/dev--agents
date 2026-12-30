@@ -69,7 +69,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [dev-3w.1.6](../agents/bbugyi200.apollo.dev-3w.1.6/README.md) | dev-3w hood | completed |
 | [dev-3w.1.7](../agents/bbugyi200.apollo.dev-3w.1.7/README.md) | dev-3w hood | completed |
 | [dev-3w.1.8](bbugyi200.apollo.dev-3w.1.8.md) (session · 7) | dev-3w hood | completed 5, failed 2 |
-| [dev-3w.1.9](bbugyi200.apollo.dev-3w.1.9.md) (session · 3) | dev-3w hood | completed 3 |
+| [dev-3w.1.9](bbugyi200.apollo.dev-3w.1.9.md) (session · 4) | dev-3w hood | completed 4 |
 | [dev-3w.1.land](../agents/bbugyi200.apollo.dev-3w.1.land/README.md) | dev-3w hood | waiting |
 | [dev-3w.cdx](../agents/bbugyi200.apollo.dev-3w.cdx/README.md) | dev-3w hood | completed |
 | [dev-3w.final](../agents/bbugyi200.apollo.dev-3w.final/README.md) | dev-3w hood | completed |

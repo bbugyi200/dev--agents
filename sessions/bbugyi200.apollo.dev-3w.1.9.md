@@ -2,23 +2,26 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / dev-3w.1.9
 
-Owner: `bbugyi200.apollo` · Hood: `dev-3w` · Members: 3 · Bead: [dev-3w.1.9](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.9.md)
+Owner: `bbugyi200.apollo` · Hood: `dev-3w` · Members: 4 · Bead: [dev-3w.1.9](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.9.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["dev-3w.1.9--1 [completed]"]
-  n1["dev-3w.1.9--gate [completed]"]
+  n0["dev-3w.1.9--esc_2f8273c3 [completed]"]
+  n1["dev-3w.1.9--1 [completed]"]
   n0 --> n1
-  n2["dev-3w.1.9--plan [completed]"]
+  n2["dev-3w.1.9--gate [completed]"]
   n0 --> n2
+  n3["dev-3w.1.9--plan [completed]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
+| <a id="member-esc_2f8273c3"></a>esc\_2f8273c3 | dev-3w.1.9--esc\_2f8273c3 | completed | gemini-4-carbon-high / agy | 20261230080500 → 2026-12-30T13:08:40.591286+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-3w.1.9--esc_2f8273c3/prompt.md) | — |
 | <a id="member-1"></a>1 | dev-3w.1.9--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-30T12:19:22.435549+00:00 → 2026-12-30T12:43:48.625506+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-3w.1.9--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-3w.1.9--1/chat.md) |
 | <a id="member-gate"></a>gate | dev-3w.1.9--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-30T11:37:28.916365+00:00 → 2026-12-30T11:50:04.853079+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-3w.1.9--gate/chat.md) |
 | <a id="member-plan"></a>plan | dev-3w.1.9--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-30T11:24:53.370017+00:00 → 2026-12-30T11:37:46.255030+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-3w.1.9--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-3w.1.9--plan/chat.md) |

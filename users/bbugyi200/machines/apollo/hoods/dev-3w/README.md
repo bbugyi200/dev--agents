@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / dev-3w
 
-**Global hood:** `bbugyi200.apollo.dev-3w` · **Runs:** 38 · **Sessions:** 6 · **States:** completed 33, failed 4, waiting 1
+**Global hood:** `bbugyi200.apollo.dev-3w` · **Runs:** 39 · **Sessions:** 6 · **States:** completed 34, failed 4, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -14,6 +14,7 @@
 | [dev-3w.plan--mon](../../../../../../sessions/bbugyi200.apollo.dev-3w.plan.md#member-mon) | completed | opus / claude | 2026-12-29T18:07:50.762752+00:00 → 2026-12-29T18:11:31.154023+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-3w.plan--mon/chat.md) |
 | [dev-3w.1.4--1](../../../../../../sessions/bbugyi200.apollo.dev-3w.1.4.md#member-1) | completed | gpt-6.3-astra / codex | 2026-12-29T19:47:38.546862+00:00 → 2026-12-29T19:58:46.425990+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-3w.1.4--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-3w.1.4--1/chat.md) |
 | [dev-3w.1.5](../../../../../../agents/bbugyi200.apollo.dev-3w.1.5/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T20:42:33.594985+00:00 → 2026-12-29T20:49:47.699138+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-3w.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-3w.1.5/chat.md) |
+| [dev-3w.1.9--esc\_2f8273c3](../../../../../../sessions/bbugyi200.apollo.dev-3w.1.9.md#member-esc_2f8273c3) | completed | gemini-4-carbon-high / agy | 20261230080500 → 2026-12-30T13:08:40.591286+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-3w.1.9--esc_2f8273c3/prompt.md) |
 | [dev-3w.cld--1](../../../../../../sessions/bbugyi200.apollo.dev-3w.cld.md#member-1) | completed | opus / claude | 2026-12-29T17:35:10.801615+00:00 → 2026-12-29T17:36:23.834657+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-3w.cld--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-3w.cld--1/chat.md) |
 | [dev-3w.1.1](../../../../../../agents/bbugyi200.apollo.dev-3w.1.1/README.md) | completed | opus / claude | 2026-12-29T18:19:53.958745+00:00 → 2026-12-29T18:49:20.996690+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-3w.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-3w.1.1/chat.md) |
 | [dev-3w.1.4--plan](../../../../../../sessions/bbugyi200.apollo.dev-3w.1.4.md#member-plan) | completed | gpt-6.3-astra / codex | 2026-12-29T19:10:28.648001+00:00 → 2026-12-29T19:22:18.181983+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-3w.1.4--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-3w.1.4--plan/chat.md) |
