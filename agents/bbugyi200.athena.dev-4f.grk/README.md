@@ -44,6 +44,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-4f.cld](../bbugyi200.athena.dev-4f.cld/README.md) | dev-4f hood | completed |
 | [dev-4f.final](../bbugyi200.athena.dev-4f.final/README.md) | dev-4f hood | completed |
 | [dev-4f.gem](../bbugyi200.athena.dev-4f.gem/README.md) | dev-4f hood | completed |
-| [dev-4f.image](../bbugyi200.athena.dev-4f.image/README.md) | dev-4f hood | waiting |
+| [dev-4f.image](../bbugyi200.athena.dev-4f.image/README.md) | dev-4f hood | completed |
 | [dev-4f.linker](../bbugyi200.athena.dev-4f.linker/README.md) | dev-4f hood | waiting |
 | [dev-4f.plan](../bbugyi200.athena.dev-4f.plan/README.md) | dev-4f hood | waiting |
