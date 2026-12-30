@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-3m
 
-**Global hood:** `bbugyi200.athena.dev-3m` · **Runs:** 25 · **Sessions:** 4 · **States:** completed 23, waiting 2
+**Global hood:** `bbugyi200.athena.dev-3m` · **Runs:** 25 · **Sessions:** 4 · **States:** completed 24, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [dev-3m.1.8](../../../../../../agents/bbugyi200.athena.dev-3m.1.8/README.md) | waiting | opus / claude | 20261229102709 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.8/prompt.md) |
+| [dev-3m.1.8](../../../../../../agents/bbugyi200.athena.dev-3m.1.8/README.md) | completed | opus / claude | 2026-12-30T02:41:28.589827+00:00 → 2026-12-30T05:13:55.355237+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.8/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.1.8/chat.md) |
 | [dev-3m.cld](../../../../../../agents/bbugyi200.athena.dev-3m.cld/README.md) | completed | opus / claude | 2026-12-29T14:38:43.704416+00:00 → 2026-12-29T14:51:36.714444+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.cld/chat.md) |
 | [dev-3m.plan--plan](../../../../../../sessions/bbugyi200.athena.dev-3m.plan.md#member-plan) | completed | opus / claude | 2026-12-29T15:10:20.129447+00:00 → 2026-12-29T15:23:46.971222+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.plan--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.plan--plan/chat.md) |
 | [dev-3m.1.2--plan](../../../../../../sessions/bbugyi200.athena.dev-3m.1.2.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T15:29:33.457437+00:00 → 2026-12-29T17:20:46.019125+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-3m.1.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-3m.1.2--plan/chat.md) |

@@ -30,7 +30,7 @@
 | [dev-3m.1.5](../bbugyi200.athena.dev-3m.1.5/README.md) | dev-3m hood | completed |
 | [dev-3m.1.6](../bbugyi200.athena.dev-3m.1.6/README.md) | dev-3m hood | completed |
 | [dev-3m.1.7](../bbugyi200.athena.dev-3m.1.7/README.md) | dev-3m hood | completed |
-| [dev-3m.1.8](../bbugyi200.athena.dev-3m.1.8/README.md) | dev-3m hood | waiting |
+| [dev-3m.1.8](../bbugyi200.athena.dev-3m.1.8/README.md) | dev-3m hood | completed |
 | [dev-3m.1.land](../bbugyi200.athena.dev-3m.1.land/README.md) | dev-3m hood | waiting |
 | [dev-3m.cdx](../bbugyi200.athena.dev-3m.cdx/README.md) | dev-3m hood | completed |
 | [dev-3m.cld](../bbugyi200.athena.dev-3m.cld/README.md) | dev-3m hood | completed |
