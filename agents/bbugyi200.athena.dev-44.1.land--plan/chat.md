@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** dev-44.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_44_1_land__plan-261229_200217.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_44_1_land__code-261229_200217.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_approved_plan_backfill.md
 
 
