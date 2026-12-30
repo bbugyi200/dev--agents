@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-43
 
-**Global hood:** `bbugyi200.athena.dev-43` · **Runs:** 16 · **Sessions:** 5 · **States:** active 2, completed 10, failed 1, waiting 3
+**Global hood:** `bbugyi200.athena.dev-43` · **Runs:** 16 · **Sessions:** 5 · **States:** active 2, completed 11, failed 1, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -20,5 +20,5 @@
 | [dev-43.1.4--plan](../../../../../../sessions/bbugyi200.athena.dev-43.1.4.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T06:48:35.622106+00:00 → 2026-12-30T07:12:10.826331+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.4--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.4--plan/chat.md) |
 | [dev-43.1.1--1](../../../../../../sessions/bbugyi200.athena.dev-43.1.1.md#member-1) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T07:46:44.653325+00:00 → 2026-12-30T07:50:46.938622+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.1--1/chat.md) |
 | [dev-43.1.2--mon](../../../../../../sessions/bbugyi200.athena.dev-43.1.2.md#member-mon) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T05:52:24.204179+00:00 → 2026-12-30T06:21:23.282201+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.2--mon/chat.md) |
-| [dev-43.1.5](../../../../../../agents/bbugyi200.athena.dev-43.1.5/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261229185142 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.5/prompt.md) |
-| [dev-43.1.6](../../../../../../agents/bbugyi200.athena.dev-43.1.6/README.md) | waiting | gpt-6.3-astra / codex | 20261229185143 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.6/prompt.md) |
+| [dev-43.1.5](../../../../../../agents/bbugyi200.athena.dev-43.1.5/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T08:34:50.749015+00:00 → 2026-12-30T08:48:31.848653+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-43.1.5/chat.md) |
+| [dev-43.1.6](../../../../../../agents/bbugyi200.athena.dev-43.1.6/README.md) | waiting | opus / claude | 20261229185143 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-43.1.6/prompt.md) |
