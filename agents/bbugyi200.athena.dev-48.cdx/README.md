@@ -1,0 +1,49 @@
+# Agent: dev-48.cdx
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-48](../../users/bbugyi200/machines/athena/hoods/dev-48/README.md) / dev-48.cdx
+
+**Global name:** `bbugyi200.athena.dev-48.cdx` · **State:** completed · **Source run:** `run-7b1d559ab0d0012b874317fbed13e8f1`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-48
+
+## Summary
+
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-30T12:59:45.396505+00:00 → 2026-12-30T13:12:37.423266+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bead\_and\_plan\_research\_links\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261230075820/bead\_and\_plan\_research\_links\_\_cdx-20193837d309… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bead_and_plan_research_links__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261230075820/bead_and_plan_research_links__cdx-20193837d309.md
+  ref: file:explicit:cc7287bf00c0509421868e0a
+  source_path: /home/bryan/.local/state/sase/workspaces/bbugyi200/dev/dev_12/sase/repos/research/202612/bead_and_plan_research_links__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-48.cld](../bbugyi200.athena.dev-48.cld/README.md) | dev-48 hood | completed |
+| [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | active |
+| [dev-48.gem](../bbugyi200.athena.dev-48.gem/README.md) | dev-48 hood | completed |
+| [dev-48.grk](../bbugyi200.athena.dev-48.grk/README.md) | dev-48 hood | completed |
+| [dev-48.image](../bbugyi200.athena.dev-48.image/README.md) | dev-48 hood | waiting |
+| [dev-48.linker](../bbugyi200.athena.dev-48.linker/README.md) | dev-48 hood | waiting |
+| [dev-48.plan](../bbugyi200.athena.dev-48.plan/README.md) | dev-48 hood | waiting |
