@@ -59,8 +59,8 @@ Values are truncated for display; see each member's agent meta.json for the full
 |---|---|---|
 | [dev-43.1.1](bbugyi200.athena.dev-43.1.1.md) (session · 3) | descendant | completed 3 |
 | [dev-43.1.2](bbugyi200.athena.dev-43.1.2.md) (session · 3) | descendant | completed 3 |
-| [dev-43.1.3](bbugyi200.athena.dev-43.1.3.md) (session · 2) | descendant | active 1, completed 1 |
+| [dev-43.1.3](bbugyi200.athena.dev-43.1.3.md) (session · 3) | descendant | completed 3 |
 | [dev-43.1.4](bbugyi200.athena.dev-43.1.4.md) (session · 3) | descendant | completed 3 |
 | [dev-43.1.5](../agents/bbugyi200.athena.dev-43.1.5/README.md) | descendant | completed |
-| [dev-43.1.6](../agents/bbugyi200.athena.dev-43.1.6/README.md) | descendant | waiting |
+| [dev-43.1.6](../agents/bbugyi200.athena.dev-43.1.6/README.md) | descendant | completed |
 | [dev-43.1.land](../agents/bbugyi200.athena.dev-43.1.land/README.md) | descendant | waiting |
