@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-3w](../../users/bbugyi200/machines/apollo/hoods/dev-3w/README.md) / [dev-3w.1.land](../../sessions/bbugyi200.apollo.dev-3w.1.land.md) / dev-3w.1.land--gate-0
 
-**Global name:** `bbugyi200.apollo.dev-3w.1.land--gate-0` · **State:** active · **Source run:** `run-64a792c12c0e863def6b737f09769b84`
+**Global name:** `bbugyi200.apollo.dev-3w.1.land--gate-0` · **State:** completed · **Source run:** `run-64a792c12c0e863def6b737f09769b84`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-3w
 
@@ -11,7 +11,7 @@
 - Bead: [dev-3w.1](https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3w/dev-3w.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-30T13:50:23.605825+00:00
+- Timing: 2026-12-30T13:50:23.605825+00:00 → 2026-12-30T13:54:55.124591+00:00
 - Commits: 0
 
 ## Neighbors

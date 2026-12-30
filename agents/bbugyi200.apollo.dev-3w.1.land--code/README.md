@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| dev | [`a5a0349`](https://github.com/bbugyi200/dev/commit/a5a0349dc5cd0509f7796531f70ed92076852cf8) | fix(area-move): detect bare attachment stores in git\_config\_path | 2026-12-30 08:47:01 EST |
+| — | `a5a0349` | fix(area-move): detect bare attachment stores in git\_config\_path | 2026-12-30 08:47:01 EST |
 
 ## Neighbors
 
