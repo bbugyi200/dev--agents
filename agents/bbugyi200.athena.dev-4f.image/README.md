@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261230153350
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: swarm\_blocks\_one\_owner\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261230153350/swarm\_blocks\_one\_owner\_infographic-514d997bc6fe.png, ref: file:… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: swarm_blocks_one_owner_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261230153350/swarm_blocks_one_owner_infographic-514d997bc6fe.png
+  ref: file:explicit:3571592adf337d56826fe209
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_13/sase/repos/research/202612/swarm_blocks_one_owner/swarm_blocks_one_owner_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [dev-4f.cdx](../bbugyi200.athena.dev-4f.cdx/README.md) | dev-4f hood | completed |
 | [dev-4f.cld](../bbugyi200.athena.dev-4f.cld/README.md) | dev-4f hood | completed |
-| [dev-4f.final](../bbugyi200.athena.dev-4f.final/README.md) | dev-4f hood | waiting |
+| [dev-4f.final](../bbugyi200.athena.dev-4f.final/README.md) | dev-4f hood | completed |
 | [dev-4f.gem](../bbugyi200.athena.dev-4f.gem/README.md) | dev-4f hood | completed |
 | [dev-4f.grk](../bbugyi200.athena.dev-4f.grk/README.md) | dev-4f hood | completed |
 | [dev-4f.linker](../bbugyi200.athena.dev-4f.linker/README.md) | dev-4f hood | waiting |

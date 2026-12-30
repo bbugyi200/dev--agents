@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-4f
 
-**Global hood:** `bbugyi200.athena.dev-4f` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.athena.dev-4f` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [dev-4f.linker](../../../../../../agents/bbugyi200.athena.dev-4f.linker/README.md) | waiting | opus / claude | 20261230153351 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.linker/prompt.md) |
-| [dev-4f.final](../../../../../../agents/bbugyi200.athena.dev-4f.final/README.md) | waiting | opus / claude | 20261230153349 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.final/prompt.md) |
+| [dev-4f.final](../../../../../../agents/bbugyi200.athena.dev-4f.final/README.md) | completed | opus / claude | 2026-12-30T20:48:51.415268+00:00 → 2026-12-30T21:00:29.421114+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.final/chat.md) |
 | [dev-4f.plan](../../../../../../agents/bbugyi200.athena.dev-4f.plan/README.md) | waiting | opus / claude | 20261230153352 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.plan/prompt.md) |
 | [dev-4f.cld](../../../../../../agents/bbugyi200.athena.dev-4f.cld/README.md) | completed | opus / claude | 2026-12-30T20:35:18.189592+00:00 → 2026-12-30T20:47:06.274838+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.cld/chat.md) |
 | [dev-4f.gem](../../../../../../agents/bbugyi200.athena.dev-4f.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T20:35:38.647984+00:00 → 2026-12-30T20:47:15.830339+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.gem/chat.md) |
