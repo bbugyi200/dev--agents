@@ -26,5 +26,5 @@
 | [dev-48.final](../bbugyi200.athena.dev-48.final/README.md) | dev-48 hood | completed |
 | [dev-48.gem](../bbugyi200.athena.dev-48.gem/README.md) | dev-48 hood | completed |
 | [dev-48.grk](../bbugyi200.athena.dev-48.grk/README.md) | dev-48 hood | completed |
-| [dev-48.image](../bbugyi200.athena.dev-48.image/README.md) | dev-48 hood | waiting |
+| [dev-48.image](../bbugyi200.athena.dev-48.image/README.md) | dev-48 hood | completed |
 | [dev-48.plan](../bbugyi200.athena.dev-48.plan/README.md) | dev-48 hood | waiting |

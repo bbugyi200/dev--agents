@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-48
 
-**Global hood:** `bbugyi200.athena.dev-48` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
+**Global hood:** `bbugyi200.athena.dev-48` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,5 +12,5 @@
 | [dev-48.final](../../../../../../agents/bbugyi200.athena.dev-48.final/README.md) | completed | opus / claude | 2026-12-30T13:15:14.333572+00:00 → 2026-12-30T13:28:05.413065+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-48.final/chat.md) |
 | [dev-48.grk](../../../../../../agents/bbugyi200.athena.dev-48.grk/README.md) | completed | grok-4.7 / grok | 2026-12-30T13:00:00.911076+00:00 → 2026-12-30T13:12:28.351351+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-48.grk/chat.md) |
 | [dev-48.plan](../../../../../../agents/bbugyi200.athena.dev-48.plan/README.md) | waiting | opus / claude | 20261230075827 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.plan/prompt.md) |
-| [dev-48.image](../../../../../../agents/bbugyi200.athena.dev-48.image/README.md) | waiting | gpt-6.3-astra / codex | 20261230075825 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.image/prompt.md) |
+| [dev-48.image](../../../../../../agents/bbugyi200.athena.dev-48.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-30T13:28:42.116922+00:00 → 2026-12-30T13:31:52.754802+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-48.image/chat.md) |
 | [dev-48.linker](../../../../../../agents/bbugyi200.athena.dev-48.linker/README.md) | waiting | opus / claude | 20261230075826 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-48.linker/prompt.md) |
