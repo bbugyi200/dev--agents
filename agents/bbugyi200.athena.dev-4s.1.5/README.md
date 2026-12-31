@@ -10,8 +10,8 @@
 
 - Bead: [dev-4s.1.5](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4s/dev-4s.1.5.md)
 - Epic: [dev-4s.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4s/dev-4s.1.md)
-- Model: gemini-4-neon-xhigh
-- Provider: agy
+- Model: sonnet
+- Provider: claude
 - Timing: 20261230232222
 - Commits: 0
 
@@ -27,8 +27,8 @@
 | [dev-4s.1.10](../bbugyi200.athena.dev-4s.1.10/README.md) | dev-4s.1 hood | completed |
 | [dev-4s.1.11](../bbugyi200.athena.dev-4s.1.11/README.md) | dev-4s.1 hood | waiting |
 | [dev-4s.1.2](../bbugyi200.athena.dev-4s.1.2/README.md) | dev-4s.1 hood | completed |
-| [dev-4s.1.3](../bbugyi200.athena.dev-4s.1.3/README.md) | dev-4s.1 hood | waiting |
-| [dev-4s.1.4](../bbugyi200.athena.dev-4s.1.4/README.md) | dev-4s.1 hood | waiting |
+| [dev-4s.1.3](../bbugyi200.athena.dev-4s.1.3/README.md) | dev-4s.1 hood | completed |
+| [dev-4s.1.4](../bbugyi200.athena.dev-4s.1.4/README.md) | dev-4s.1 hood | completed |
 | [dev-4s.1.6](../bbugyi200.athena.dev-4s.1.6/README.md) | dev-4s.1 hood | completed |
 | [dev-4s.1.7](../bbugyi200.athena.dev-4s.1.7/README.md) | dev-4s.1 hood | waiting |
 | [dev-4s.1.8](../bbugyi200.athena.dev-4s.1.8/README.md) | dev-4s.1 hood | completed |
