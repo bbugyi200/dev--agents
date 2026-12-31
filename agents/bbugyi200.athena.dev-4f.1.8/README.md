@@ -10,8 +10,8 @@
 
 - Bead: [dev-4f.1.8](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/dev-4f.1.8.md)
 - Epic: [dev-4f.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/dev-4f.1.md)
-- Model: opus
-- Provider: claude
+- Model: gpt-6.3-astra
+- Provider: codex
 - Timing: 20261230162141
 - Commits: 0
 
@@ -30,7 +30,7 @@
 | [dev-4f.1.13](../bbugyi200.athena.dev-4f.1.13/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.1.2](../bbugyi200.athena.dev-4f.1.2/README.md) | dev-4f.1 hood | completed |
 | [dev-4f.1.3](../bbugyi200.athena.dev-4f.1.3/README.md) | dev-4f.1 hood | completed |
-| [dev-4f.1.4](../bbugyi200.athena.dev-4f.1.4/README.md) | dev-4f.1 hood | waiting |
+| [dev-4f.1.4](../bbugyi200.athena.dev-4f.1.4/README.md) | dev-4f.1 hood | completed |
 | [dev-4f.1.5](../bbugyi200.athena.dev-4f.1.5/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.1.6](../../sessions/bbugyi200.athena.dev-4f.1.6.md) (session · 5) | dev-4f.1 hood | completed 4, failed 1 |
 | [dev-4f.1.7](../bbugyi200.athena.dev-4f.1.7/README.md) | dev-4f.1 hood | completed |
