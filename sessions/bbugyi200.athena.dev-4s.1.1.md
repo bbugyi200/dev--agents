@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-4s.1.10](../agents/bbugyi200.athena.dev-4s.1.10/README.md) | dev-4s.1 hood | waiting |
+| [dev-4s.1.10](../agents/bbugyi200.athena.dev-4s.1.10/README.md) | dev-4s.1 hood | completed |
 | [dev-4s.1.11](../agents/bbugyi200.athena.dev-4s.1.11/README.md) | dev-4s.1 hood | waiting |
 | [dev-4s.1.2](../agents/bbugyi200.athena.dev-4s.1.2/README.md) | dev-4s.1 hood | completed |
 | [dev-4s.1.3](../agents/bbugyi200.athena.dev-4s.1.3/README.md) | dev-4s.1 hood | waiting |
