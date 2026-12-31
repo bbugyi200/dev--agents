@@ -9,6 +9,7 @@
 ## Summary
 
 - Bead: [dev-55](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-55/README.md)
+- Epic: [dev-55.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-55/dev-55.1.md)
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-31T21:57:57.452134+00:00 → 2026-12-31T22:06:35.757072+00:00
@@ -22,6 +23,12 @@
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-55.1.1](../bbugyi200.athena.dev-55.1.1/README.md) | dev-55 hood | completed |
+| [dev-55.1.2](../bbugyi200.athena.dev-55.1.2/README.md) | dev-55 hood | waiting |
+| [dev-55.1.3](../bbugyi200.athena.dev-55.1.3/README.md) | dev-55 hood | waiting |
+| [dev-55.1.4](../bbugyi200.athena.dev-55.1.4/README.md) | dev-55 hood | waiting |
+| [dev-55.1.5](../bbugyi200.athena.dev-55.1.5/README.md) | dev-55 hood | waiting |
+| [dev-55.1.land](../bbugyi200.athena.dev-55.1.land/README.md) | dev-55 hood | waiting |
 | [dev-55.cdx](../bbugyi200.athena.dev-55.cdx/README.md) | dev-55 hood | completed |
 | [dev-55.cld](../bbugyi200.athena.dev-55.cld/README.md) | dev-55 hood | completed |
 | [dev-55.final](../bbugyi200.athena.dev-55.final/README.md) | dev-55 hood | completed |
