@@ -23,7 +23,7 @@
 |---|---|---|
 | [dev-55.cdx](../bbugyi200.athena.dev-55.cdx/README.md) | dev-55 hood | completed |
 | [dev-55.cld](../bbugyi200.athena.dev-55.cld/README.md) | dev-55 hood | completed |
-| [dev-55.final](../bbugyi200.athena.dev-55.final/README.md) | dev-55 hood | waiting |
+| [dev-55.final](../bbugyi200.athena.dev-55.final/README.md) | dev-55 hood | completed |
 | [dev-55.gem](../bbugyi200.athena.dev-55.gem/README.md) | dev-55 hood | completed |
 | [dev-55.grk](../bbugyi200.athena.dev-55.grk/README.md) | dev-55 hood | completed |
 | [dev-55.image](../bbugyi200.athena.dev-55.image/README.md) | dev-55 hood | waiting |

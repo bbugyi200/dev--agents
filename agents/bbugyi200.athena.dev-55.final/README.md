@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-55](../../users/bbugyi200/machines/athena/hoods/dev-55/README.md) / dev-55.final
 
-**Global name:** `bbugyi200.athena.dev-55.final` · **State:** waiting · **Source run:** `run-b2ba9f0fb472ca8e5604f7bb8f917309`
+**Global name:** `bbugyi200.athena.dev-55.final` · **State:** completed · **Source run:** `run-b2ba9f0fb472ca8e5604f7bb8f917309`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-55
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261231162858
+- Timing: 2026-12-31T21:42:12.427003+00:00 → 2026-12-31T21:57:10.851365+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/capacity\_pacing\_auto\_machine/capacity\_pacing\_auto\_machine\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261231162858/capacity\_pacing… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/capacity_pacing_auto_machine/capacity_pacing_auto_machine__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261231162858/capacity_pacing_auto_machine__final-5d95b1acc4a3.md
+  ref: file:explicit:1ff98702287f0be2e9d6ef6a
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_12/sase/repos/research/202612/capacity_pacing_auto_machine/capacity_pacing_auto_machine__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
