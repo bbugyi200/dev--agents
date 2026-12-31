@@ -30,6 +30,6 @@
 | [dev-4f.1.6](../../sessions/bbugyi200.athena.dev-4f.1.6.md) (session · 5) | dev-4f.1 hood | completed 4, failed 1 |
 | [dev-4f.1.7](../bbugyi200.athena.dev-4f.1.7/README.md) | dev-4f.1 hood | completed |
 | [dev-4f.1.8](../bbugyi200.athena.dev-4f.1.8/README.md) | dev-4f.1 hood | completed |
-| [dev-4f.1.9](../../sessions/bbugyi200.athena.dev-4f.1.9.md) (session · 3) | dev-4f.1 hood | active 1, completed 1, failed 1 |
+| [dev-4f.1.9](../../sessions/bbugyi200.athena.dev-4f.1.9.md) (session · 3) | dev-4f.1 hood | completed 2, failed 1 |
 | [dev-4f.1.land](../bbugyi200.athena.dev-4f.1.land/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.](../../users/bbugyi200/machines/athena/hoods/dev-4f/README.md) | ancestor hood | — |
