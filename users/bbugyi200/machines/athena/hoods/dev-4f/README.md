@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-4f
 
-**Global hood:** `bbugyi200.athena.dev-4f` · **Runs:** 24 · **Sessions:** 1 · **States:** completed 12, waiting 12
+**Global hood:** `bbugyi200.athena.dev-4f` · **Runs:** 24 · **Sessions:** 1 · **States:** completed 13, waiting 11
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -23,7 +23,7 @@
 | [dev-4f.gem](../../../../../../agents/bbugyi200.athena.dev-4f.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T20:35:38.647984+00:00 → 2026-12-30T20:47:15.830339+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.gem/chat.md) |
 | [dev-4f.1.8](../../../../../../agents/bbugyi200.athena.dev-4f.1.8/README.md) | waiting | opus / claude | 20261230162141 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.1.8/prompt.md) |
 | [dev-4f.image](../../../../../../agents/bbugyi200.athena.dev-4f.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-30T21:01:02.829207+00:00 → 2026-12-30T21:04:04.069102+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.image/chat.md) |
-| [dev-4f.1.3](../../../../../../agents/bbugyi200.athena.dev-4f.1.3/README.md) | waiting | gpt-6.3-astra / codex | 20261230162136 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.1.3/prompt.md) |
+| [dev-4f.1.3](../../../../../../agents/bbugyi200.athena.dev-4f.1.3/README.md) | completed | gpt-6.3-astra / codex | 2026-12-30T23:16:43.277432+00:00 → 2026-12-31T00:17:47.142499+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.1.3/chat.md) |
 | [dev-4f.grk](../../../../../../agents/bbugyi200.athena.dev-4f.grk/README.md) | completed | grok-4.7 / grok | 2026-12-30T20:35:28.678465+00:00 → 2026-12-30T20:46:02.008688+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.grk/chat.md) |
 | [dev-4f.plan--gate](../../../../../../sessions/bbugyi200.athena.dev-4f.plan.md#member-gate) | completed | opus / claude | 2026-12-30T21:19:36.649095+00:00 → 2026-12-30T21:19:47.760986+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-4f.plan--gate/chat.md) |
 | [dev-4f.cdx](../../../../../../agents/bbugyi200.athena.dev-4f.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-30T20:35:04.772769+00:00 → 2026-12-30T20:48:10.452472+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.cdx/chat.md) |

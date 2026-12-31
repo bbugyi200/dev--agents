@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-4f.1.12](../agents/bbugyi200.athena.dev-4f.1.12/README.md) | dev-4f hood | waiting |
 | [dev-4f.1.13](../agents/bbugyi200.athena.dev-4f.1.13/README.md) | dev-4f hood | waiting |
 | [dev-4f.1.2](../agents/bbugyi200.athena.dev-4f.1.2/README.md) | dev-4f hood | completed |
-| [dev-4f.1.3](../agents/bbugyi200.athena.dev-4f.1.3/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.3](../agents/bbugyi200.athena.dev-4f.1.3/README.md) | dev-4f hood | completed |
 | [dev-4f.1.4](../agents/bbugyi200.athena.dev-4f.1.4/README.md) | dev-4f hood | waiting |
 | [dev-4f.1.5](../agents/bbugyi200.athena.dev-4f.1.5/README.md) | dev-4f hood | waiting |
 | [dev-4f.1.6](../agents/bbugyi200.athena.dev-4f.1.6/README.md) | dev-4f hood | waiting |
