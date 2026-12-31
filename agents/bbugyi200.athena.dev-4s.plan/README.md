@@ -24,8 +24,8 @@
 |---|---|---|
 | [dev-4s.cdx](../bbugyi200.athena.dev-4s.cdx/README.md) | dev-4s hood | completed |
 | [dev-4s.cld](../bbugyi200.athena.dev-4s.cld/README.md) | dev-4s hood | completed |
-| [dev-4s.final](../bbugyi200.athena.dev-4s.final/README.md) | dev-4s hood | active |
+| [dev-4s.final](../bbugyi200.athena.dev-4s.final/README.md) | dev-4s hood | completed |
 | [dev-4s.gem](../bbugyi200.athena.dev-4s.gem/README.md) | dev-4s hood | completed |
 | [dev-4s.grk](../bbugyi200.athena.dev-4s.grk/README.md) | dev-4s hood | completed |
-| [dev-4s.image](../bbugyi200.athena.dev-4s.image/README.md) | dev-4s hood | waiting |
+| [dev-4s.image](../bbugyi200.athena.dev-4s.image/README.md) | dev-4s hood | completed |
 | [dev-4s.linker](../bbugyi200.athena.dev-4s.linker/README.md) | dev-4s hood | waiting |
