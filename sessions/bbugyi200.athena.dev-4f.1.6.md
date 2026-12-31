@@ -34,16 +34,16 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-4f.1.1](../agents/bbugyi200.athena.dev-4f.1.1/README.md) | dev-4f.1 hood | completed |
-| [dev-4f.1.10](../agents/bbugyi200.athena.dev-4f.1.10/README.md) | dev-4f.1 hood | waiting |
+| [dev-4f.1.10](bbugyi200.athena.dev-4f.1.10.md) (session · 2) | dev-4f.1 hood | active 1, completed 1 |
 | [dev-4f.1.11](../agents/bbugyi200.athena.dev-4f.1.11/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.1.12](../agents/bbugyi200.athena.dev-4f.1.12/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.1.13](../agents/bbugyi200.athena.dev-4f.1.13/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.1.2](../agents/bbugyi200.athena.dev-4f.1.2/README.md) | dev-4f.1 hood | completed |
 | [dev-4f.1.3](../agents/bbugyi200.athena.dev-4f.1.3/README.md) | dev-4f.1 hood | completed |
 | [dev-4f.1.4](../agents/bbugyi200.athena.dev-4f.1.4/README.md) | dev-4f.1 hood | completed |
-| [dev-4f.1.5](bbugyi200.athena.dev-4f.1.5.md) (session · 2) | dev-4f.1 hood | active 1, completed 1 |
+| [dev-4f.1.5](bbugyi200.athena.dev-4f.1.5.md) (session · 5) | dev-4f.1 hood | active 1, completed 3, failed 1 |
 | [dev-4f.1.7](../agents/bbugyi200.athena.dev-4f.1.7/README.md) | dev-4f.1 hood | completed |
 | [dev-4f.1.8](../agents/bbugyi200.athena.dev-4f.1.8/README.md) | dev-4f.1 hood | completed |
-| [dev-4f.1.9](../agents/bbugyi200.athena.dev-4f.1.9/README.md) | dev-4f.1 hood | waiting |
+| [dev-4f.1.9](bbugyi200.athena.dev-4f.1.9.md) (session · 2) | dev-4f.1 hood | active 1, completed 1 |
 | [dev-4f.1.land](../agents/bbugyi200.athena.dev-4f.1.land/README.md) | dev-4f.1 hood | waiting |
 | [dev-4f.](../users/bbugyi200/machines/athena/hoods/dev-4f/README.md) | ancestor hood | — |

@@ -1,1 +1,1 @@
-{"dismissed_at":null,"finished_at":null,"schema_version":2,"source_run_id":"run-cd69076de4b2c7bd6a802f9cdf34259d","started_at":"2026-12-31T04:19:21.567231+00:00","state":"active"}
+{"dismissed_at":null,"finished_at":"2026-12-31T06:19:28.617039+00:00","schema_version":2,"source_run_id":"run-cd69076de4b2c7bd6a802f9cdf34259d","started_at":"2026-12-31T04:19:21.567231+00:00","state":"failed"}
