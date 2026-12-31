@@ -28,8 +28,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-4f.1.1](../agents/bbugyi200.athena.dev-4f.1.1/README.md) | dev-4f hood | completed |
-| [dev-4f.1.10](bbugyi200.athena.dev-4f.1.10.md) (session · 2) | dev-4f hood | active 1, completed 1 |
-| [dev-4f.1.11](../agents/bbugyi200.athena.dev-4f.1.11/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.10](bbugyi200.athena.dev-4f.1.10.md) (session · 3) | dev-4f hood | completed 3 |
+| [dev-4f.1.11](../agents/bbugyi200.athena.dev-4f.1.11/README.md) | dev-4f hood | completed |
 | [dev-4f.1.12](../agents/bbugyi200.athena.dev-4f.1.12/README.md) | dev-4f hood | waiting |
 | [dev-4f.1.13](../agents/bbugyi200.athena.dev-4f.1.13/README.md) | dev-4f hood | waiting |
 | [dev-4f.1.2](../agents/bbugyi200.athena.dev-4f.1.2/README.md) | dev-4f hood | completed |
