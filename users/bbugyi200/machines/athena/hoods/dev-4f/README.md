@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-4f
 
-**Global hood:** `bbugyi200.athena.dev-4f` · **Runs:** 36 · **Sessions:** 5 · **States:** completed 30, failed 3, waiting 3
+**Global hood:** `bbugyi200.athena.dev-4f` · **Runs:** 36 · **Sessions:** 5 · **States:** completed 31, failed 3, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -40,5 +40,5 @@
 | [dev-4f.plan--gate](../../../../../../sessions/bbugyi200.athena.dev-4f.plan.md#member-gate) | completed | opus / claude | 2026-12-30T21:19:36.649095+00:00 → 2026-12-30T21:19:47.760986+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-4f.plan--gate/chat.md) |
 | [dev-4f.cdx](../../../../../../agents/bbugyi200.athena.dev-4f.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-30T20:35:04.772769+00:00 → 2026-12-30T20:48:10.452472+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.cdx/chat.md) |
 | [dev-4f.1.1](../../../../../../agents/bbugyi200.athena.dev-4f.1.1/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-30T21:24:04.900089+00:00 → 2026-12-30T23:16:13.435012+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.1.1/chat.md) |
-| [dev-4f.1.12](../../../../../../agents/bbugyi200.athena.dev-4f.1.12/README.md) | waiting | opus / claude | 20261230162145 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.1.12/prompt.md) |
+| [dev-4f.1.12](../../../../../../agents/bbugyi200.athena.dev-4f.1.12/README.md) | completed | opus / claude | 2026-12-31T14:40:52.792841+00:00 → 2026-12-31T16:52:26.057822+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-4f.1.12/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-4f.1.12/chat.md) |
 | [dev-4f.plan--mon](../../../../../../sessions/bbugyi200.athena.dev-4f.plan.md#member-mon) | completed | opus / claude | 2026-12-30T21:19:44.279856+00:00 → 2026-12-30T21:25:41.306770+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-4f.plan--mon/chat.md) |
