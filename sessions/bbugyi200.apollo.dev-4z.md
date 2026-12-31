@@ -15,7 +15,7 @@ flowchart TD
   n0 --> n2
   n3["dev-4z--review [completed]"]
   n0 --> n3
-  n4["dev-4z--mon [active]"]
+  n4["dev-4z--mon [failed]"]
   n0 --> n4
 ```
 
@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-code"></a>code | dev-4z--code | completed | opus / claude | 2026-12-31T19:18:18.995848+00:00 → 2026-12-31T20:16:17.272125+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-4z--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-4z--code/chat.md) |
 | <a id="member-plan"></a>plan | dev-4z--plan | completed | opus / claude | 2026-12-31T18:47:05.573264+00:00 → 2026-12-31T19:09:18.535021+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-4z--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-4z--plan/chat.md) |
 | <a id="member-review"></a>review | dev-4z--review | completed | gpt-6.3-astra / codex | 2026-12-31T19:00:18.148384+00:00 → 2026-12-31T19:09:18.535021+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-4z--review/chat.md) |
-| <a id="member-mon"></a>mon | dev-4z--mon | active | opus / claude | 2026-12-31T20:15:11.009790+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-4z--mon | failed | opus / claude | 2026-12-31T20:15:11.009790+00:00 → 2026-12-31T21:17:04.519679+00:00 | 0 | — | — |
 
 ## Variables
 
