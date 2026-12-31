@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-4y.1.1](../agents/bbugyi200.apollo.dev-4y.1.1/README.md) | dev-4y hood | active |
+| [dev-4y.1.1](../agents/bbugyi200.apollo.dev-4y.1.1/README.md) | dev-4y hood | completed |
 | [dev-4y.1.2](../agents/bbugyi200.apollo.dev-4y.1.2/README.md) | dev-4y hood | completed |
 | [dev-4y.1.3](../agents/bbugyi200.apollo.dev-4y.1.3/README.md) | dev-4y hood | waiting |
 | [dev-4y.1.4](../agents/bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y hood | waiting |

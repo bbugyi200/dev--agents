@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-4y](../../users/bbugyi200/machines/apollo/hoods/dev-4y/README.md) / dev-4y.1.1
 
-**Global name:** `bbugyi200.apollo.dev-4y.1.1` · **State:** active · **Source run:** `run-bdd53d12b734ec594455e60d4197e02c`
+**Global name:** `bbugyi200.apollo.dev-4y.1.1` · **State:** completed · **Source run:** `run-bdd53d12b734ec594455e60d4197e02c`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-4y
 
@@ -12,12 +12,12 @@
 - Epic: [dev-4y.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4y/dev-4y.1.md)
 - Model: sonnet
 - Provider: claude
-- Timing: 2026-12-31T20:27:08.868224+00:00
+- Timing: 2026-12-31T20:27:08.868224+00:00 → 2026-12-31T21:59:45.923909+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

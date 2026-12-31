@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-4y.1.1](../bbugyi200.apollo.dev-4y.1.1/README.md) | dev-4y hood | active |
+| [dev-4y.1.1](../bbugyi200.apollo.dev-4y.1.1/README.md) | dev-4y hood | completed |
 | [dev-4y.1.2](../bbugyi200.apollo.dev-4y.1.2/README.md) | dev-4y hood | completed |
 | [dev-4y.1.3](../bbugyi200.apollo.dev-4y.1.3/README.md) | dev-4y hood | waiting |
 | [dev-4y.1.4](../bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y hood | waiting |
