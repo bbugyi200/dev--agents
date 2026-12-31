@@ -28,4 +28,4 @@
 | [dev-4s.gem](../bbugyi200.athena.dev-4s.gem/README.md) | dev-4s hood | completed |
 | [dev-4s.grk](../bbugyi200.athena.dev-4s.grk/README.md) | dev-4s hood | completed |
 | [dev-4s.image](../bbugyi200.athena.dev-4s.image/README.md) | dev-4s hood | completed |
-| [dev-4s.linker](../bbugyi200.athena.dev-4s.linker/README.md) | dev-4s hood | waiting |
+| [dev-4s.linker](../bbugyi200.athena.dev-4s.linker/README.md) | dev-4s hood | completed |
