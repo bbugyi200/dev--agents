@@ -19,7 +19,7 @@ flowchart TD
   n0 --> n4
   n5["dev-4p--plan [completed]"]
   n0 --> n5
-  n6["dev-4p--mon-0 [active]"]
+  n6["dev-4p--mon-0 [failed]"]
   n0 --> n6
 ```
 
@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon"></a>mon | dev-4p--mon | failed | opus / claude | 2026-12-31T01:00:58.851270+00:00 → 2026-12-31T01:44:56.051069+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.dev-4p--mon/chat.md) |
 | <a id="member-1"></a>1 | dev-4p--1 | completed | opus / claude | 2026-12-31T01:45:51.152314+00:00 → 2026-12-31T02:38:49.473175+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-4p--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-4p--1/chat.md) |
 | <a id="member-plan"></a>plan | dev-4p--plan | completed | opus / claude | 2026-12-31T00:24:27.012940+00:00 → 2026-12-31T00:36:59.453941+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-4p--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-4p--plan/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | dev-4p--mon-0 | active | opus / claude | 2026-12-31T02:37:37.453129+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | dev-4p--mon-0 | failed | opus / claude | 2026-12-31T02:37:37.453129+00:00 → 2026-12-31T03:50:25.861068+00:00 | 0 | — | — |
 
 ## Variables
 
