@@ -1,0 +1,49 @@
+# Agent: dev-55.grk
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-55](../../users/bbugyi200/machines/athena/hoods/dev-55/README.md) / dev-55.grk
+
+**Global name:** `bbugyi200.athena.dev-55.grk` · **State:** active · **Source run:** `run-a13d5018acb38e19fe82388851affcbc`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-55
+
+## Summary
+
+- Model: grok-4.7
+- Provider: grok
+- Timing: 2026-12-31T21:29:37.960523+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/capacity\_pacing\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261231162856/capacity\_pacing\_\_grk-da3efd8b57dc.md, ref: file:explicit:dc… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/capacity_pacing__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261231162856/capacity_pacing__grk-da3efd8b57dc.md
+  ref: file:explicit:dc8ab58a522b291169f6b930
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_16/sase/repos/research/202612/capacity_pacing__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-55.cdx](../bbugyi200.athena.dev-55.cdx/README.md) | dev-55 hood | active |
+| [dev-55.cld](../bbugyi200.athena.dev-55.cld/README.md) | dev-55 hood | completed |
+| [dev-55.final](../bbugyi200.athena.dev-55.final/README.md) | dev-55 hood | waiting |
+| [dev-55.gem](../bbugyi200.athena.dev-55.gem/README.md) | dev-55 hood | active |
+| [dev-55.image](../bbugyi200.athena.dev-55.image/README.md) | dev-55 hood | waiting |
+| [dev-55.linker](../bbugyi200.athena.dev-55.linker/README.md) | dev-55 hood | waiting |
+| [dev-55.plan](../bbugyi200.athena.dev-55.plan/README.md) | dev-55 hood | waiting |

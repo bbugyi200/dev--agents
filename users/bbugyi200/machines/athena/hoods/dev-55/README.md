@@ -1,0 +1,16 @@
+# Hood: dev-55
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-55
+
+**Global hood:** `bbugyi200.athena.dev-55` · **Runs:** 8 · **Sessions:** 0 · **States:** active 3, completed 1, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [dev-55.cdx](../../../../../../agents/bbugyi200.athena.dev-55.cdx/README.md) | active | gpt-6.3-astra / codex | 2026-12-31T21:29:18.233592+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.cdx/prompt.md) |
+| [dev-55.image](../../../../../../agents/bbugyi200.athena.dev-55.image/README.md) | waiting | gpt-6.3-astra / codex | 20261231162859 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.image/prompt.md) |
+| [dev-55.linker](../../../../../../agents/bbugyi200.athena.dev-55.linker/README.md) | waiting | opus / claude | 20261231162900 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.linker/prompt.md) |
+| [dev-55.cld](../../../../../../agents/bbugyi200.athena.dev-55.cld/README.md) | completed | opus / claude | 2026-12-31T21:29:31.131244+00:00 → 2026-12-31T21:38:59.693058+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.cld/chat.md) |
+| [dev-55.grk](../../../../../../agents/bbugyi200.athena.dev-55.grk/README.md) | active | grok-4.7 / grok | 2026-12-31T21:29:37.960523+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.grk/prompt.md) |
+| [dev-55.final](../../../../../../agents/bbugyi200.athena.dev-55.final/README.md) | waiting | opus / claude | 20261231162858 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.final/prompt.md) |
+| [dev-55.gem](../../../../../../agents/bbugyi200.athena.dev-55.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-31T21:29:46.653378+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.gem/prompt.md) |
+| [dev-55.plan](../../../../../../agents/bbugyi200.athena.dev-55.plan/README.md) | waiting | opus / claude | 20261231162901 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.plan/prompt.md) |
