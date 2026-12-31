@@ -11,7 +11,7 @@ flowchart TD
   n0["dev-4c--mon [failed]"]
   n1["dev-4c--review [completed]"]
   n0 --> n1
-  n2["dev-4c--1 [active]"]
+  n2["dev-4c--1 [completed]"]
   n0 --> n2
   n3["dev-4c--plan [completed]"]
   n0 --> n3
@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | dev-4c--mon | failed | gemini-4-neon-xhigh / agy | 2026-12-30T19:31:03.980541+00:00 → 2026-12-30T19:34:16.328710+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-4c--mon/chat.md) |
 | <a id="member-review"></a>review | dev-4c--review | completed | gpt-6.3-astra / codex | 2026-12-30T19:05:24.069748+00:00 → 2026-12-30T19:11:42.625849+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-4c--review/chat.md) |
-| <a id="member-1"></a>1 | dev-4c--1 | active | gemini-4-neon-xhigh / agy | 2026-12-30T19:34:16.186950+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4c--1/prompt.md) | — |
+| <a id="member-1"></a>1 | dev-4c--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-30T19:34:16.186950+00:00 → 2026-12-30T19:38:35.667037+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4c--1/prompt.md) | — |
 | <a id="member-plan"></a>plan | dev-4c--plan | completed | opus / claude | 2026-12-30T18:59:10.058516+00:00 → 2026-12-30T19:11:42.625849+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4c--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-4c--plan/chat.md) |
 | <a id="member-code"></a>code | dev-4c--code | completed | gemini-4-neon-xhigh / agy | 2026-12-30T19:13:50.130749+00:00 → 2026-12-30T19:32:35.454561+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4c--code/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-4c--code/chat.md) |
 | <a id="member-gate"></a>gate | dev-4c--gate | completed | gpt-6.3-astra / codex | 2026-12-30T19:12:07.259356+00:00 → 2026-12-30T19:13:06.866540+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-4c--gate/chat.md) |

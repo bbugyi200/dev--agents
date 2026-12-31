@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-4f` · Members: 2 · Bead: [dev-4f.1.6](
 ```mermaid
 flowchart TD
   n0["dev-4f.1.6--plan [completed]"]
-  n1["dev-4f.1.6--gate [active]"]
+  n1["dev-4f.1.6--gate [completed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-4f.1.6--plan | completed | gpt-6.3-astra / codex | 2026-12-30T23:16:32.231011+00:00 → 2026-12-31T01:20:53.274077+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4f.1.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-4f.1.6--plan/chat.md) |
-| <a id="member-gate"></a>gate | dev-4f.1.6--gate | active | gpt-6.3-astra / codex | 2026-12-31T01:21:15.858553+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | dev-4f.1.6--gate | completed | gpt-6.3-astra / codex | 2026-12-31T01:21:15.858553+00:00 → 2026-12-31T01:31:26.928416+00:00 | 0 | — | — |
 
 ## Neighbors
 
