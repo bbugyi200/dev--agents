@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-4s.1.1](bbugyi200.athena.dev-4s.1.1.md) (session · 2) | dev-4s hood | active 1, completed 1 |
+| [dev-4s.1.1](bbugyi200.athena.dev-4s.1.1.md) (session · 3) | dev-4s hood | active 1, completed 2 |
 | [dev-4s.1.10](../agents/bbugyi200.athena.dev-4s.1.10/README.md) | dev-4s hood | waiting |
 | [dev-4s.1.11](../agents/bbugyi200.athena.dev-4s.1.11/README.md) | dev-4s hood | waiting |
 | [dev-4s.1.2](../agents/bbugyi200.athena.dev-4s.1.2/README.md) | dev-4s hood | completed |
@@ -36,7 +36,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-4s.1.5](../agents/bbugyi200.athena.dev-4s.1.5/README.md) | dev-4s hood | waiting |
 | [dev-4s.1.6](../agents/bbugyi200.athena.dev-4s.1.6/README.md) | dev-4s hood | active |
 | [dev-4s.1.7](../agents/bbugyi200.athena.dev-4s.1.7/README.md) | dev-4s hood | waiting |
-| [dev-4s.1.8](../agents/bbugyi200.athena.dev-4s.1.8/README.md) | dev-4s hood | active |
+| [dev-4s.1.8](../agents/bbugyi200.athena.dev-4s.1.8/README.md) | dev-4s hood | completed |
 | [dev-4s.1.9](../agents/bbugyi200.athena.dev-4s.1.9/README.md) | dev-4s hood | waiting |
 | [dev-4s.1.land](../agents/bbugyi200.athena.dev-4s.1.land/README.md) | dev-4s hood | waiting |
 | [dev-4s.cdx](../agents/bbugyi200.athena.dev-4s.cdx/README.md) | dev-4s hood | completed |
