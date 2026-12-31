@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-4y.cdx](../bbugyi200.apollo.dev-4y.cdx/README.md) | dev-4y hood | active |
+| [dev-4y.cdx](../bbugyi200.apollo.dev-4y.cdx/README.md) | dev-4y hood | completed |
 | [dev-4y.cld](../bbugyi200.apollo.dev-4y.cld/README.md) | dev-4y hood | completed |
 | [dev-4y.final](../bbugyi200.apollo.dev-4y.final/README.md) | dev-4y hood | waiting |
 | [dev-4y.gem](../bbugyi200.apollo.dev-4y.gem/README.md) | dev-4y hood | completed |

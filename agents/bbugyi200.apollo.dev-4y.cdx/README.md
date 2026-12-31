@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-4y](../../users/bbugyi200/machines/apollo/hoods/dev-4y/README.md) / dev-4y.cdx
 
-**Global name:** `bbugyi200.apollo.dev-4y.cdx` · **State:** active · **Source run:** `run-d5df0e0317f0eeada974f6f89d1868c0`
+**Global name:** `bbugyi200.apollo.dev-4y.cdx` · **State:** completed · **Source run:** `run-d5df0e0317f0eeada974f6f89d1868c0`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-4y
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-31T18:18:08.293178+00:00
+- Timing: 2026-12-31T18:18:08.293178+00:00 → 2026-12-31T18:33:18.245942+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
