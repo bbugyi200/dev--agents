@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-55
 
-**Global hood:** `bbugyi200.athena.dev-55` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
+**Global hood:** `bbugyi200.athena.dev-55` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [dev-55.cdx](../../../../../../agents/bbugyi200.athena.dev-55.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-31T21:29:18.233592+00:00 → 2026-12-31T21:41:42.039834+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.cdx/chat.md) |
-| [dev-55.image](../../../../../../agents/bbugyi200.athena.dev-55.image/README.md) | waiting | gpt-6.3-astra / codex | 20261231162859 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.image/prompt.md) |
+| [dev-55.image](../../../../../../agents/bbugyi200.athena.dev-55.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-31T21:57:41.008821+00:00 → 2026-12-31T22:00:30.555976+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.image/chat.md) |
 | [dev-55.linker](../../../../../../agents/bbugyi200.athena.dev-55.linker/README.md) | waiting | opus / claude | 20261231162900 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.linker/prompt.md) |
 | [dev-55.cld](../../../../../../agents/bbugyi200.athena.dev-55.cld/README.md) | completed | opus / claude | 2026-12-31T21:29:31.131244+00:00 → 2026-12-31T21:38:59.693058+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.cld/chat.md) |
 | [dev-55.grk](../../../../../../agents/bbugyi200.athena.dev-55.grk/README.md) | completed | grok-4.7 / grok | 2026-12-31T21:29:37.960523+00:00 → 2026-12-31T21:40:55.324953+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.grk/chat.md) |
