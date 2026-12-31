@@ -40,10 +40,22 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-4s.1.1](../../sessions/bbugyi200.athena.dev-4s.1.1.md) (session · 2) | dev-4s hood | active 1, completed 1 |
+| [dev-4s.1.10](../bbugyi200.athena.dev-4s.1.10/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.11](../bbugyi200.athena.dev-4s.1.11/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.2](../bbugyi200.athena.dev-4s.1.2/README.md) | dev-4s hood | completed |
+| [dev-4s.1.3](../bbugyi200.athena.dev-4s.1.3/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.4](../bbugyi200.athena.dev-4s.1.4/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.5](../bbugyi200.athena.dev-4s.1.5/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.6](../bbugyi200.athena.dev-4s.1.6/README.md) | dev-4s hood | active |
+| [dev-4s.1.7](../bbugyi200.athena.dev-4s.1.7/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.8](../bbugyi200.athena.dev-4s.1.8/README.md) | dev-4s hood | active |
+| [dev-4s.1.9](../bbugyi200.athena.dev-4s.1.9/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.land](../bbugyi200.athena.dev-4s.1.land/README.md) | dev-4s hood | waiting |
 | [dev-4s.cdx](../bbugyi200.athena.dev-4s.cdx/README.md) | dev-4s hood | completed |
 | [dev-4s.final](../bbugyi200.athena.dev-4s.final/README.md) | dev-4s hood | completed |
 | [dev-4s.gem](../bbugyi200.athena.dev-4s.gem/README.md) | dev-4s hood | completed |
 | [dev-4s.grk](../bbugyi200.athena.dev-4s.grk/README.md) | dev-4s hood | completed |
 | [dev-4s.image](../bbugyi200.athena.dev-4s.image/README.md) | dev-4s hood | completed |
 | [dev-4s.linker](../bbugyi200.athena.dev-4s.linker/README.md) | dev-4s hood | completed |
-| [dev-4s.plan](../bbugyi200.athena.dev-4s.plan/README.md) | dev-4s hood | waiting |
+| [dev-4s.plan](../../sessions/bbugyi200.athena.dev-4s.plan.md) (session · 3) | dev-4s hood | completed 3 |
