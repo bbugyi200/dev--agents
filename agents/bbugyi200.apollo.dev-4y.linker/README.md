@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-4y](../../users/bbugyi200/machines/apollo/hoods/dev-4y/README.md) / dev-4y.linker
 
-**Global name:** `bbugyi200.apollo.dev-4y.linker` · **State:** waiting · **Source run:** `run-98e04548269272adbe08bf77ff12f3cc`
+**Global name:** `bbugyi200.apollo.dev-4y.linker` · **State:** completed · **Source run:** `run-98e04548269272adbe08bf77ff12f3cc`
 
 **Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-4y
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261231131741
+- Timing: 2026-12-31T18:53:32.810198+00:00 → 2026-12-31T18:56:58.435892+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_daily\_tally/bob\_daily\_tally.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261231131741/bob\_daily\_tally-c3a4f8e257cd.md, ref: file:expli… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_daily_tally/bob_daily_tally.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261231131741/bob_daily_tally-c3a4f8e257cd.md
+  ref: file:explicit:a6100d9eaf3c0314a8f4f639
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_10/sase/repos/research/202612/bob_daily_tally/bob_daily_tally.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

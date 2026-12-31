@@ -28,4 +28,4 @@
 | [dev-4y.gem](../bbugyi200.apollo.dev-4y.gem/README.md) | dev-4y hood | completed |
 | [dev-4y.grk](../bbugyi200.apollo.dev-4y.grk/README.md) | dev-4y hood | completed |
 | [dev-4y.image](../bbugyi200.apollo.dev-4y.image/README.md) | dev-4y hood | completed |
-| [dev-4y.linker](../bbugyi200.apollo.dev-4y.linker/README.md) | dev-4y hood | waiting |
+| [dev-4y.linker](../bbugyi200.apollo.dev-4y.linker/README.md) | dev-4y hood | completed |
