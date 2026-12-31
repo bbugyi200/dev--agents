@@ -1,0 +1,49 @@
+# Agent: dev-4y.gem
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [dev-4y](../../users/bbugyi200/machines/apollo/hoods/dev-4y/README.md) / dev-4y.gem
+
+**Global name:** `bbugyi200.apollo.dev-4y.gem` · **State:** completed · **Source run:** `run-81e78ae4597e958845264ec5c0932556`
+
+**Owner:** `bbugyi200.apollo` · **Project:** dev · **Hood:** dev-4y
+
+## Summary
+
+- Model: gemini-4-neon-xhigh
+- Provider: agy
+- Timing: 2026-12-31T18:18:20.560053+00:00 → 2026-12-31T18:31:15.677691+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/custom\_daily\_stats\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20261231131738/custom\_daily\_stats\_\_gem-21a59fba2d63.md, ref: file:expli… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/custom_daily_stats__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20261231131738/custom_daily_stats__gem-21a59fba2d63.md
+  ref: file:explicit:bdf09aff497b37cc77cca279
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_14/sase/repos/research/202612/custom_daily_stats__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-4y.cdx](../bbugyi200.apollo.dev-4y.cdx/README.md) | dev-4y hood | active |
+| [dev-4y.cld](../bbugyi200.apollo.dev-4y.cld/README.md) | dev-4y hood | completed |
+| [dev-4y.final](../bbugyi200.apollo.dev-4y.final/README.md) | dev-4y hood | waiting |
+| [dev-4y.grk](../bbugyi200.apollo.dev-4y.grk/README.md) | dev-4y hood | completed |
+| [dev-4y.image](../bbugyi200.apollo.dev-4y.image/README.md) | dev-4y hood | waiting |
+| [dev-4y.linker](../bbugyi200.apollo.dev-4y.linker/README.md) | dev-4y hood | waiting |
+| [dev-4y.plan](../bbugyi200.apollo.dev-4y.plan/README.md) | dev-4y hood | waiting |
