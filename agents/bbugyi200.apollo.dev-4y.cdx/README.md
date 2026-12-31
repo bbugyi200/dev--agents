@@ -40,10 +40,16 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-4y.1.1](../bbugyi200.apollo.dev-4y.1.1/README.md) | dev-4y hood | active |
+| [dev-4y.1.2](../bbugyi200.apollo.dev-4y.1.2/README.md) | dev-4y hood | completed |
+| [dev-4y.1.3](../bbugyi200.apollo.dev-4y.1.3/README.md) | dev-4y hood | waiting |
+| [dev-4y.1.4](../bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y hood | waiting |
+| [dev-4y.1.5](../bbugyi200.apollo.dev-4y.1.5/README.md) | dev-4y hood | waiting |
+| [dev-4y.1.land](../bbugyi200.apollo.dev-4y.1.land/README.md) | dev-4y hood | waiting |
 | [dev-4y.cld](../bbugyi200.apollo.dev-4y.cld/README.md) | dev-4y hood | completed |
 | [dev-4y.final](../bbugyi200.apollo.dev-4y.final/README.md) | dev-4y hood | completed |
 | [dev-4y.gem](../bbugyi200.apollo.dev-4y.gem/README.md) | dev-4y hood | completed |
 | [dev-4y.grk](../bbugyi200.apollo.dev-4y.grk/README.md) | dev-4y hood | completed |
 | [dev-4y.image](../bbugyi200.apollo.dev-4y.image/README.md) | dev-4y hood | completed |
 | [dev-4y.linker](../bbugyi200.apollo.dev-4y.linker/README.md) | dev-4y hood | completed |
-| [dev-4y.plan](../bbugyi200.apollo.dev-4y.plan/README.md) | dev-4y hood | waiting |
+| [dev-4y.plan](../../sessions/bbugyi200.apollo.dev-4y.plan.md) (session · 3) | dev-4y hood | completed 3 |
