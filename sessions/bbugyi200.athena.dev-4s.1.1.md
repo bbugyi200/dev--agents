@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `dev-4s` · Members: 3 · Bead: [dev-4s.1.1](
 
 ```mermaid
 flowchart TD
-  n0["dev-4s.1.1--1 [active]"]
+  n0["dev-4s.1.1--1 [completed]"]
   n1["dev-4s.1.1--mon [completed]"]
   n0 --> n1
   n2["dev-4s.1.1--plan [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-1"></a>1 | dev-4s.1.1--1 | active | gemini-4-neon-xhigh / agy | 2026-12-31T06:18:50.861164+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4s.1.1--1/prompt.md) | — |
+| <a id="member-1"></a>1 | dev-4s.1.1--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-31T06:18:50.861164+00:00 → 2026-12-31T07:55:32.164595+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4s.1.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-4s.1.1--1/chat.md) |
 | <a id="member-mon"></a>mon | dev-4s.1.1--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-31T05:33:26.879658+00:00 → 2026-12-31T06:18:51.327161+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.dev-4s.1.1--mon/chat.md) |
 | <a id="member-plan"></a>plan | dev-4s.1.1--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-31T05:08:03.782101+00:00 → 2026-12-31T05:34:16.009470+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.dev-4s.1.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.dev-4s.1.1--plan/chat.md) |
 
