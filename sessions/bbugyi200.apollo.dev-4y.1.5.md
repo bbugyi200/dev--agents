@@ -9,7 +9,7 @@ Owner: `bbugyi200.apollo` · Hood: `dev-4y` · Members: 2 · Bead: [dev-4y.1.5](
 ```mermaid
 flowchart TD
   n0["dev-4y.1.5--plan [completed]"]
-  n1["dev-4y.1.5--mon [active]"]
+  n1["dev-4y.1.5--mon [completed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | dev-4y.1.5--plan | completed | gemini-4-neon-xhigh / agy | 2027-01-01T16:55:44.711822+00:00 → 2027-01-01T17:15:55.307387+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.dev-4y.1.5--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.dev-4y.1.5--plan/chat.md) |
-| <a id="member-mon"></a>mon | dev-4y.1.5--mon | active | gemini-4-neon-xhigh / agy | 2027-01-01T17:13:58.200763+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | dev-4y.1.5--mon | completed | gemini-4-neon-xhigh / agy | 2027-01-01T17:13:58.200763+00:00 → 2027-01-01T17:35:52.386694+00:00 | 0 | — | — |
 
 ## Neighbors
 

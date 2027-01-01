@@ -26,5 +26,5 @@
 | [dev-4y.1.2](../bbugyi200.apollo.dev-4y.1.2/README.md) | dev-4y.1 hood | completed |
 | [dev-4y.1.3](../../sessions/bbugyi200.apollo.dev-4y.1.3.md) (session · 8) | dev-4y.1 hood | completed 7, failed 1 |
 | [dev-4y.1.4](../bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y.1 hood | completed |
-| [dev-4y.1.5](../../sessions/bbugyi200.apollo.dev-4y.1.5.md) (session · 2) | dev-4y.1 hood | active 1, completed 1 |
+| [dev-4y.1.5](../../sessions/bbugyi200.apollo.dev-4y.1.5.md) (session · 2) | dev-4y.1 hood | completed 2 |
 | [dev-4y.](../../users/bbugyi200/machines/apollo/hoods/dev-4y/README.md) | ancestor hood | — |
