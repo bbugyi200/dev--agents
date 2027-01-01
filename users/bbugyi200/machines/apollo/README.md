@@ -24,7 +24,7 @@
 | [dev-4w](hoods/dev-4w/README.md) | 7 | 1 | completed 7 |
 | [dev-4y](hoods/dev-4y/README.md) | 24 | 3 | active 1, completed 21, failed 1, waiting 1 |
 | [dev-4z](hoods/dev-4z/README.md) | 5 | 1 | completed 4, failed 1 |
-| [dev-54](hoods/dev-54/README.md) | 14 | 2 | active 1, completed 10, waiting 3 |
+| [dev-54](hoods/dev-54/README.md) | 14 | 2 | completed 12, waiting 2 |
 | [dev-5s](hoods/dev-5s/README.md) | 3 | 0 | completed 3 |
 | [j0](hoods/j0/README.md) | 1 | 0 | completed 1 |
 | [j1](hoods/j1/README.md) | 1 | 0 | completed 1 |
