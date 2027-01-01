@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** dev-4s.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_4s_1_land__plan-261230_232226.md`
+- 2. --code — `~/.sase/chats/202612/gh_bbugyi200__dev-ace_run-dev_4s_1_land__code-261230_232226.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/bead_followers_landing.md
 
 

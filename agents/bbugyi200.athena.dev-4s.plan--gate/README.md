@@ -33,7 +33,7 @@
 | [dev-4s.1.7](../bbugyi200.athena.dev-4s.1.7/README.md) | dev-4s hood | completed |
 | [dev-4s.1.8](../bbugyi200.athena.dev-4s.1.8/README.md) | dev-4s hood | completed |
 | [dev-4s.1.9](../bbugyi200.athena.dev-4s.1.9/README.md) | dev-4s hood | completed |
-| [dev-4s.1.land](../../sessions/bbugyi200.athena.dev-4s.1.land.md) (session · 3) | dev-4s hood | active 2, completed 1 |
+| [dev-4s.1.land](../../sessions/bbugyi200.athena.dev-4s.1.land.md) (session · 3) | dev-4s hood | completed 3 |
 | [dev-4s.cdx](../bbugyi200.athena.dev-4s.cdx/README.md) | dev-4s hood | completed |
 | [dev-4s.cld](../bbugyi200.athena.dev-4s.cld/README.md) | dev-4s hood | completed |
 | [dev-4s.final](../bbugyi200.athena.dev-4s.final/README.md) | dev-4s hood | completed |
