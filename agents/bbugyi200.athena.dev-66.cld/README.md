@@ -1,0 +1,49 @@
+# Agent: dev-66.cld
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-66](../../users/bbugyi200/machines/athena/hoods/dev-66/README.md) / dev-66.cld
+
+**Global name:** `bbugyi200.athena.dev-66.cld` · **State:** completed · **Source run:** `run-1b802d9e3c9a53681fe74137a943f910`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-66
+
+## Summary
+
+- Model: opus
+- Provider: claude
+- Timing: 2027-01-01T18:36:36.202582+00:00 → 2027-01-01T18:48:29.466365+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/urgency\_profiles\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20270101133610/urgency\_profiles\_\_cld-5827330e10d1.md, ref: file:explicit:… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/urgency_profiles__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20270101133610/urgency_profiles__cld-5827330e10d1.md
+  ref: file:explicit:14aa5f0d9488ce037c60814f
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_14/sase/repos/research/202701/urgency_profiles__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-66.cdx](../bbugyi200.athena.dev-66.cdx/README.md) | dev-66 hood | active |
+| [dev-66.final](../bbugyi200.athena.dev-66.final/README.md) | dev-66 hood | waiting |
+| [dev-66.gem](../bbugyi200.athena.dev-66.gem/README.md) | dev-66 hood | active |
+| [dev-66.grk](../bbugyi200.athena.dev-66.grk/README.md) | dev-66 hood | active |
+| [dev-66.image](../bbugyi200.athena.dev-66.image/README.md) | dev-66 hood | waiting |
+| [dev-66.linker](../bbugyi200.athena.dev-66.linker/README.md) | dev-66 hood | waiting |
+| [dev-66.plan](../bbugyi200.athena.dev-66.plan/README.md) | dev-66 hood | waiting |
