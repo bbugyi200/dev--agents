@@ -41,4 +41,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [dev-5s.astra](../bbugyi200.apollo.dev-5s.astra/README.md) | dev-5s hood | completed |
-| [dev-5s.land](../bbugyi200.apollo.dev-5s.land/README.md) | dev-5s hood | active |
+| [dev-5s.land](../bbugyi200.apollo.dev-5s.land/README.md) | dev-5s hood | completed |
