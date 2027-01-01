@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [dev-4s.1.1](../../sessions/bbugyi200.athena.dev-4s.1.1.md) (session · 3) | dev-4s hood | completed 3 |
 | [dev-4s.1.10](../bbugyi200.athena.dev-4s.1.10/README.md) | dev-4s hood | completed |
-| [dev-4s.1.11](../bbugyi200.athena.dev-4s.1.11/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.11](../bbugyi200.athena.dev-4s.1.11/README.md) | dev-4s hood | completed |
 | [dev-4s.1.2](../bbugyi200.athena.dev-4s.1.2/README.md) | dev-4s hood | completed |
 | [dev-4s.1.3](../bbugyi200.athena.dev-4s.1.3/README.md) | dev-4s hood | completed |
 | [dev-4s.1.4](../bbugyi200.athena.dev-4s.1.4/README.md) | dev-4s hood | completed |
