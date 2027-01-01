@@ -26,7 +26,7 @@
 | [dev-54.1.1](../bbugyi200.apollo.dev-54.1.1/README.md) | dev-54.1 hood | completed |
 | [dev-54.1.2](../bbugyi200.apollo.dev-54.1.2/README.md) | dev-54.1 hood | completed |
 | [dev-54.1.3](../bbugyi200.apollo.dev-54.1.3/README.md) | dev-54.1 hood | waiting |
-| [dev-54.1.4](../bbugyi200.apollo.dev-54.1.4/README.md) | dev-54.1 hood | active |
+| [dev-54.1.4](../bbugyi200.apollo.dev-54.1.4/README.md) | dev-54.1 hood | completed |
 | [dev-54.1.5](../bbugyi200.apollo.dev-54.1.5/README.md) | dev-54.1 hood | waiting |
 | [dev-54.1.6](../bbugyi200.apollo.dev-54.1.6/README.md) | dev-54.1 hood | waiting |
 | [dev-54.1.7](../bbugyi200.apollo.dev-54.1.7/README.md) | dev-54.1 hood | waiting |

@@ -25,7 +25,7 @@
 | [dev-54.1.1](../bbugyi200.apollo.dev-54.1.1/README.md) | descendant | completed |
 | [dev-54.1.2](../bbugyi200.apollo.dev-54.1.2/README.md) | descendant | completed |
 | [dev-54.1.3](../bbugyi200.apollo.dev-54.1.3/README.md) | descendant | waiting |
-| [dev-54.1.4](../bbugyi200.apollo.dev-54.1.4/README.md) | descendant | active |
+| [dev-54.1.4](../bbugyi200.apollo.dev-54.1.4/README.md) | descendant | completed |
 | [dev-54.1.5](../bbugyi200.apollo.dev-54.1.5/README.md) | descendant | waiting |
 | [dev-54.1.6](../bbugyi200.apollo.dev-54.1.6/README.md) | descendant | waiting |
 | [dev-54.1.7](../bbugyi200.apollo.dev-54.1.7/README.md) | descendant | waiting |
