@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-55
 
-**Global hood:** `bbugyi200.athena.dev-55` · **Runs:** 16 · **Sessions:** 1 · **States:** completed 12, waiting 4
+**Global hood:** `bbugyi200.athena.dev-55` · **Runs:** 16 · **Sessions:** 1 · **States:** completed 13, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -21,4 +21,4 @@
 | [dev-55.1.land](../../../../../../agents/bbugyi200.athena.dev-55.1.land/README.md) | waiting | opus / claude | 20261231171110 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.1.land/prompt.md) |
 | [dev-55.gem](../../../../../../agents/bbugyi200.athena.dev-55.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-31T21:29:46.653378+00:00 → 2026-12-31T21:40:31.436256+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.gem/chat.md) |
 | [dev-55.plan--plan](../../../../../../sessions/bbugyi200.athena.dev-55.plan.md#member-plan) | completed | opus / claude | 2026-12-31T21:57:57.452134+00:00 → 2026-12-31T22:06:35.757072+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.plan--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.plan--plan/chat.md) |
-| [dev-55.1.3](../../../../../../agents/bbugyi200.athena.dev-55.1.3/README.md) | waiting | opus / claude | 20261231171107 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.1.3/prompt.md) |
+| [dev-55.1.3](../../../../../../agents/bbugyi200.athena.dev-55.1.3/README.md) | completed | opus / claude | 2027-01-01T01:13:52.504794+00:00 → 2027-01-01T03:46:45.311786+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-55.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-55.1.3/chat.md) |
