@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-66](../../users/bbugyi200/machines/athena/hoods/dev-66/README.md) / dev-66.grk
 
-**Global name:** `bbugyi200.athena.dev-66.grk` · **State:** active · **Source run:** `run-0e3a0e7f18b8702cb1ddcc1da323f0b7`
+**Global name:** `bbugyi200.athena.dev-66.grk` · **State:** completed · **Source run:** `run-0e3a0e7f18b8702cb1ddcc1da323f0b7`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-66
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.7
 - Provider: grok
-- Timing: 2027-01-01T18:36:43.379705+00:00
+- Timing: 2027-01-01T18:36:43.379705+00:00 → 2027-01-01T18:49:48.810181+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,10 +40,10 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-66.cdx](../bbugyi200.athena.dev-66.cdx/README.md) | dev-66 hood | active |
+| [dev-66.cdx](../bbugyi200.athena.dev-66.cdx/README.md) | dev-66 hood | completed |
 | [dev-66.cld](../bbugyi200.athena.dev-66.cld/README.md) | dev-66 hood | completed |
 | [dev-66.final](../bbugyi200.athena.dev-66.final/README.md) | dev-66 hood | waiting |
-| [dev-66.gem](../bbugyi200.athena.dev-66.gem/README.md) | dev-66 hood | active |
+| [dev-66.gem](../bbugyi200.athena.dev-66.gem/README.md) | dev-66 hood | completed |
 | [dev-66.image](../bbugyi200.athena.dev-66.image/README.md) | dev-66 hood | waiting |
 | [dev-66.linker](../bbugyi200.athena.dev-66.linker/README.md) | dev-66 hood | waiting |
 | [dev-66.plan](../bbugyi200.athena.dev-66.plan/README.md) | dev-66 hood | waiting |
