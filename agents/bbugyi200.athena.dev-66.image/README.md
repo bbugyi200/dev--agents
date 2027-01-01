@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-66](../../users/bbugyi200/machines/athena/hoods/dev-66/README.md) / dev-66.image
 
-**Global name:** `bbugyi200.athena.dev-66.image` · **State:** waiting · **Source run:** `run-1d654ecef6c25928bcf5e983e2a752bf`
+**Global name:** `bbugyi200.athena.dev-66.image` · **State:** completed · **Source run:** `run-1d654ecef6c25928bcf5e983e2a752bf`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-66
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20270101133614
+- Timing: 2027-01-01T19:05:47.689753+00:00 → 2027-01-01T19:09:23.720973+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: Urgency profiles infographic, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20270101133614/urgency\_profiles\_infographic-fa756bc280b7.png, ref: file:explicit:abf3520… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: Urgency profiles infographic
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20270101133614/urgency_profiles_infographic-fa756bc280b7.png
+  ref: file:explicit:abf3520322d4223a7ab5c912
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_11/sase/repos/research/202701/urgency_profiles/urgency_profiles_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
