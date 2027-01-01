@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-66
 
-**Global hood:** `bbugyi200.athena.dev-66` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.athena.dev-66` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [dev-66.cdx](../../../../../../agents/bbugyi200.athena.dev-66.cdx/README.md) | completed | gpt-6.3-astra / codex | 2027-01-01T18:36:32.671114+00:00 → 2027-01-01T18:51:11.312574+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.cdx/chat.md) |
 | [dev-66.linker](../../../../../../agents/bbugyi200.athena.dev-66.linker/README.md) | waiting | opus / claude | 20270101133615 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.linker/prompt.md) |
 | [dev-66.plan](../../../../../../agents/bbugyi200.athena.dev-66.plan/README.md) | waiting | opus / claude | 20270101133616 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.plan/prompt.md) |
-| [dev-66.final](../../../../../../agents/bbugyi200.athena.dev-66.final/README.md) | waiting | opus / claude | 20270101133613 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.final/prompt.md) |
+| [dev-66.final](../../../../../../agents/bbugyi200.athena.dev-66.final/README.md) | completed | opus / claude | 2027-01-01T18:51:36.028902+00:00 → 2027-01-01T19:05:13.838652+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.final/chat.md) |
