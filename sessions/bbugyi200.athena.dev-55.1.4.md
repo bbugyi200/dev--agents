@@ -42,6 +42,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-55.1.1](../agents/bbugyi200.athena.dev-55.1.1/README.md) | dev-55.1 hood | completed |
 | [dev-55.1.2](../agents/bbugyi200.athena.dev-55.1.2/README.md) | dev-55.1 hood | completed |
 | [dev-55.1.3](../agents/bbugyi200.athena.dev-55.1.3/README.md) | dev-55.1 hood | completed |
-| [dev-55.1.5](../agents/bbugyi200.athena.dev-55.1.5/README.md) | dev-55.1 hood | waiting |
+| [dev-55.1.5](../agents/bbugyi200.athena.dev-55.1.5/README.md) | dev-55.1 hood | completed |
 | [dev-55.1.land](../agents/bbugyi200.athena.dev-55.1.land/README.md) | dev-55.1 hood | waiting |
 | [dev-55.](../users/bbugyi200/machines/athena/hoods/dev-55/README.md) | ancestor hood | — |
