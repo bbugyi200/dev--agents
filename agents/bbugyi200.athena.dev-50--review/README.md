@@ -50,5 +50,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [dev-50.1.1](../bbugyi200.athena.dev-50.1.1/README.md) | descendant | active |
 | [dev-50.1.2](../bbugyi200.athena.dev-50.1.2/README.md) | descendant | completed |
-| [dev-50.1.3](../bbugyi200.athena.dev-50.1.3/README.md) | descendant | active |
+| [dev-50.1.3](../bbugyi200.athena.dev-50.1.3/README.md) | descendant | completed |
 | [dev-50.1.land](../bbugyi200.athena.dev-50.1.land/README.md) | descendant | waiting |
