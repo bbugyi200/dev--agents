@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [dev-4y.1.1](../bbugyi200.apollo.dev-4y.1.1/README.md) | dev-4y hood | completed |
 | [dev-4y.1.2](../bbugyi200.apollo.dev-4y.1.2/README.md) | dev-4y hood | completed |
-| [dev-4y.1.3](../bbugyi200.apollo.dev-4y.1.3/README.md) | dev-4y hood | waiting |
+| [dev-4y.1.3](../../sessions/bbugyi200.apollo.dev-4y.1.3.md) (session · 8) | dev-4y hood | completed 7, failed 1 |
 | [dev-4y.1.4](../bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y hood | waiting |
 | [dev-4y.1.5](../bbugyi200.apollo.dev-4y.1.5/README.md) | dev-4y hood | waiting |
 | [dev-4y.1.land](../bbugyi200.apollo.dev-4y.1.land/README.md) | dev-4y hood | waiting |
