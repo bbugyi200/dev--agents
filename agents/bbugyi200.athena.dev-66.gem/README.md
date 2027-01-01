@@ -45,5 +45,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-66.final](../bbugyi200.athena.dev-66.final/README.md) | dev-66 hood | completed |
 | [dev-66.grk](../bbugyi200.athena.dev-66.grk/README.md) | dev-66 hood | completed |
 | [dev-66.image](../bbugyi200.athena.dev-66.image/README.md) | dev-66 hood | completed |
-| [dev-66.linker](../bbugyi200.athena.dev-66.linker/README.md) | dev-66 hood | waiting |
+| [dev-66.linker](../bbugyi200.athena.dev-66.linker/README.md) | dev-66 hood | completed |
 | [dev-66.plan](../bbugyi200.athena.dev-66.plan/README.md) | dev-66 hood | waiting |

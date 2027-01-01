@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-66](../../users/bbugyi200/machines/athena/hoods/dev-66/README.md) / dev-66.linker
 
-**Global name:** `bbugyi200.athena.dev-66.linker` · **State:** waiting · **Source run:** `run-6a55e934f86d2ed1f543646d3b466417`
+**Global name:** `bbugyi200.athena.dev-66.linker` · **State:** completed · **Source run:** `run-6a55e934f86d2ed1f543646d3b466417`
 
 **Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-66
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20270101133615
+- Timing: 2027-01-01T19:09:49.482504+00:00 → 2027-01-01T19:12:33.807215+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/urgency\_profiles/urgency\_profiles.md, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20270101133615/urgency\_profiles-1bc0a518c2ec.md, ref: file:ex… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/urgency_profiles/urgency_profiles.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20270101133615/urgency_profiles-1bc0a518c2ec.md
+  ref: file:explicit:99cbee7bcfcc1c3fb326318d
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_11/sase/repos/research/202701/urgency_profiles/urgency_profiles.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
