@@ -48,7 +48,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-4s.1.4](../bbugyi200.athena.dev-4s.1.4/README.md) | dev-4s hood | completed |
 | [dev-4s.1.5](../bbugyi200.athena.dev-4s.1.5/README.md) | dev-4s hood | completed |
 | [dev-4s.1.6](../bbugyi200.athena.dev-4s.1.6/README.md) | dev-4s hood | completed |
-| [dev-4s.1.7](../bbugyi200.athena.dev-4s.1.7/README.md) | dev-4s hood | waiting |
+| [dev-4s.1.7](../bbugyi200.athena.dev-4s.1.7/README.md) | dev-4s hood | completed |
 | [dev-4s.1.8](../bbugyi200.athena.dev-4s.1.8/README.md) | dev-4s hood | completed |
 | [dev-4s.1.9](../bbugyi200.athena.dev-4s.1.9/README.md) | dev-4s hood | waiting |
 | [dev-4s.1.land](../bbugyi200.athena.dev-4s.1.land/README.md) | dev-4s hood | waiting |
