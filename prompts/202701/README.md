@@ -10,3 +10,4 @@
 | [dev-5s.land.md](dev-5s.land.md) | gh:gh_bbugyi200__dev %clan(dev-5s, summary_script=[[sase_clan_summary_task dev-5s]]) | - | [bbugyi200.apollo.dev-5s.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-5s.land/README.md) | 0 |
 | [dev-5s.opus.md](dev-5s.opus.md) | gh:gh_bbugyi200__dev %id(opus, clan=dev-5s) | - | [bbugyi200.apollo.dev-5s.opus](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-5s.opus/README.md) | 0 |
 | [dev-5u.md](dev-5u.md) | gh:gh_bbugyi200__dev %id(dev-5u, bead=dev-5u) %m:@xlarge #bd/work_task:dev-5u Make sure | - | [bbugyi200.athena.dev-5u](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-5u/README.md) | 0 |
+| [dev-5x.md](dev-5x.md) | gh:gh_bbugyi200__dev %id(dev-5x, bead=dev-5x) %m:@xlarge #bd/work_task:dev-5x Make sure | - | [bbugyi200.athena.dev-5x](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-5x.md) | 0 |
