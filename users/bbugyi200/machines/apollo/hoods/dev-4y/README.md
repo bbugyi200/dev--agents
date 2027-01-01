@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / dev-4y
 
-**Global hood:** `bbugyi200.apollo.dev-4y` · **Runs:** 23 · **Sessions:** 2 · **States:** completed 20, failed 1, waiting 2
+**Global hood:** `bbugyi200.apollo.dev-4y` · **Runs:** 24 · **Sessions:** 3 · **States:** active 1, completed 21, failed 1, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,10 +10,11 @@
 | [dev-4y.1.3--mon-0](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.3.md#member-mon-0) | completed | opus / claude | 2027-01-01T06:42:59.738040+00:00 → 2027-01-01T07:42:37.402988+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--mon-0/chat.md) |
 | [dev-4y.plan--mon](../../../../../../sessions/bbugyi200.apollo.dev-4y.plan.md#member-mon) | completed | opus / claude | 2026-12-31T19:06:57.767463+00:00 → 2026-12-31T19:20:14.212234+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.plan--mon/chat.md) |
 | [dev-4y.1.3--mon](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.3.md#member-mon) | failed | opus / claude | 2027-01-01T06:35:18.838810+00:00 → 2027-01-01T06:41:00.872563+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--mon/chat.md) |
-| [dev-4y.1.5](../../../../../../agents/bbugyi200.apollo.dev-4y.1.5/README.md) | waiting | sonnet / claude | 20261231141929 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.1.5/prompt.md) |
+| [dev-4y.1.5--plan](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.5.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2027-01-01T16:55:44.711822+00:00 → 2027-01-01T17:15:55.307387+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.1.5--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.5--plan/chat.md) |
 | [dev-4y.1.3--1](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.3.md#member-1) | completed | opus / claude | 2027-01-01T06:41:00.588476+00:00 → 2027-01-01T06:43:27.238455+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--1/chat.md) |
 | [dev-4y.gem](../../../../../../agents/bbugyi200.apollo.dev-4y.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-31T18:18:20.560053+00:00 → 2026-12-31T18:31:15.677691+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.gem/chat.md) |
 | [dev-4y.1.3--gate](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.3.md#member-gate) | completed | opus / claude | 2027-01-01T07:53:21.833127+00:00 → 2027-01-01T10:49:55.133045+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--gate/chat.md) |
+| [dev-4y.1.5--mon](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.5.md#member-mon) | active | gemini-4-neon-xhigh / agy | 2027-01-01T17:13:58.200763+00:00 | 0 | — |
 | [dev-4y.plan--plan](../../../../../../sessions/bbugyi200.apollo.dev-4y.plan.md#member-plan) | completed | opus / claude | 2026-12-31T18:50:02.913854+00:00 → 2026-12-31T19:04:41.623160+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.plan--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.plan--plan/chat.md) |
 | [dev-4y.1.land](../../../../../../agents/bbugyi200.apollo.dev-4y.1.land/README.md) | waiting | opus / claude | 20261231141930 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.1.land/prompt.md) |
 | [dev-4y.1.3--plan](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.3.md#member-plan) | completed | opus / claude | 2027-01-01T06:31:18.096334+00:00 → 2027-01-01T06:35:46.641085+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--plan/chat.md) |
