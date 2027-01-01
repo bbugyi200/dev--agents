@@ -26,5 +26,5 @@
 | [dev-50](../../sessions/bbugyi200.athena.dev-50.md) (session · 4) | ancestor | completed 4 |
 | [dev-50.1.1](../bbugyi200.athena.dev-50.1.1/README.md) | dev-50.1 hood | completed |
 | [dev-50.1.2](../bbugyi200.athena.dev-50.1.2/README.md) | dev-50.1 hood | completed |
-| [dev-50.1.land](../bbugyi200.athena.dev-50.1.land/README.md) | dev-50.1 hood | waiting |
+| [dev-50.1.land](../bbugyi200.athena.dev-50.1.land/README.md) | dev-50.1 hood | completed |
 | [dev-50.](../../users/bbugyi200/machines/athena/hoods/dev-50/README.md) | ancestor hood | — |
