@@ -53,7 +53,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-4f.1.7](../bbugyi200.athena.dev-4f.1.7/README.md) | dev-4f hood | completed |
 | [dev-4f.1.8](../bbugyi200.athena.dev-4f.1.8/README.md) | dev-4f hood | completed |
 | [dev-4f.1.9](../../sessions/bbugyi200.athena.dev-4f.1.9.md) (session · 3) | dev-4f hood | completed 2, failed 1 |
-| [dev-4f.1.land](../bbugyi200.athena.dev-4f.1.land/README.md) | dev-4f hood | waiting |
+| [dev-4f.1.land](../bbugyi200.athena.dev-4f.1.land/README.md) | dev-4f hood | completed |
 | [dev-4f.cdx](../bbugyi200.athena.dev-4f.cdx/README.md) | dev-4f hood | completed |
 | [dev-4f.final](../bbugyi200.athena.dev-4f.final/README.md) | dev-4f hood | completed |
 | [dev-4f.gem](../bbugyi200.athena.dev-4f.gem/README.md) | dev-4f hood | completed |
