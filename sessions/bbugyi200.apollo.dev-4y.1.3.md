@@ -44,7 +44,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [dev-4y.1.1](../agents/bbugyi200.apollo.dev-4y.1.1/README.md) | dev-4y.1 hood | completed |
 | [dev-4y.1.2](../agents/bbugyi200.apollo.dev-4y.1.2/README.md) | dev-4y.1 hood | completed |
-| [dev-4y.1.4](../agents/bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y.1 hood | waiting |
+| [dev-4y.1.4](../agents/bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y.1 hood | completed |
 | [dev-4y.1.5](../agents/bbugyi200.apollo.dev-4y.1.5/README.md) | dev-4y.1 hood | waiting |
 | [dev-4y.1.land](../agents/bbugyi200.apollo.dev-4y.1.land/README.md) | dev-4y.1 hood | waiting |
 | [dev-4y.](../users/bbugyi200/machines/apollo/hoods/dev-4y/README.md) | ancestor hood | — |

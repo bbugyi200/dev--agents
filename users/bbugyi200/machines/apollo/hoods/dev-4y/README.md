@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / dev-4y
 
-**Global hood:** `bbugyi200.apollo.dev-4y` · **Runs:** 23 · **Sessions:** 2 · **States:** completed 19, failed 1, waiting 3
+**Global hood:** `bbugyi200.apollo.dev-4y` · **Runs:** 23 · **Sessions:** 2 · **States:** completed 20, failed 1, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [dev-4y.1.4](../../../../../../agents/bbugyi200.apollo.dev-4y.1.4/README.md) | waiting | opus / claude | 20261231141928 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.1.4/prompt.md) |
+| [dev-4y.1.4](../../../../../../agents/bbugyi200.apollo.dev-4y.1.4/README.md) | completed | opus / claude | 2027-01-01T15:41:03.800401+00:00 → 2027-01-01T16:44:25.608052+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.dev-4y.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.4/chat.md) |
 | [dev-4y.1.3--mon-0](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.3.md#member-mon-0) | completed | opus / claude | 2027-01-01T06:42:59.738040+00:00 → 2027-01-01T07:42:37.402988+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--mon-0/chat.md) |
 | [dev-4y.plan--mon](../../../../../../sessions/bbugyi200.apollo.dev-4y.plan.md#member-mon) | completed | opus / claude | 2026-12-31T19:06:57.767463+00:00 → 2026-12-31T19:20:14.212234+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.plan--mon/chat.md) |
 | [dev-4y.1.3--mon](../../../../../../sessions/bbugyi200.apollo.dev-4y.1.3.md#member-mon) | failed | opus / claude | 2027-01-01T06:35:18.838810+00:00 → 2027-01-01T06:41:00.872563+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.dev-4y.1.3--mon/chat.md) |
