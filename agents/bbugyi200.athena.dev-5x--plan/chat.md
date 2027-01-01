@@ -4,6 +4,12 @@
 - **MODEL:** claude/opus
 - **AGENT:** dev-5x
 
+## Linked Chats
+
+- **1. ** — `~/.sase/chats/202701/gh_bbugyi200__dev-ace_run-dev_5x-270101_122206.md`
+- 2. --critique — `~/.sase/chats/202701/gh_bbugyi200__dev-ace_run-dev_5x__critique-270101_122206.md`
+- 3. --answer — `~/.sase/chats/202701/gh_bbugyi200__dev-ace_run-dev_5x__answer-270101_122206.md`
+
 ## Pipe Hand-off
 
 # Pipe hand-off
