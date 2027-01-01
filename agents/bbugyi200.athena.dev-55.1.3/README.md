@@ -10,8 +10,8 @@
 
 - Bead: [dev-55.1.3](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-55/dev-55.1.3.md)
 - Epic: [dev-55.1](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-55/dev-55.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: opus
+- Provider: claude
 - Timing: 20261231171107
 - Commits: 0
 
@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-55.1.1](../bbugyi200.athena.dev-55.1.1/README.md) | dev-55.1 hood | completed |
-| [dev-55.1.2](../bbugyi200.athena.dev-55.1.2/README.md) | dev-55.1 hood | waiting |
+| [dev-55.1.2](../bbugyi200.athena.dev-55.1.2/README.md) | dev-55.1 hood | completed |
 | [dev-55.1.4](../bbugyi200.athena.dev-55.1.4/README.md) | dev-55.1 hood | waiting |
 | [dev-55.1.5](../bbugyi200.athena.dev-55.1.5/README.md) | dev-55.1 hood | waiting |
 | [dev-55.1.land](../bbugyi200.athena.dev-55.1.land/README.md) | dev-55.1 hood | waiting |
