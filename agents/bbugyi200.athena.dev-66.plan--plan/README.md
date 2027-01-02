@@ -28,7 +28,7 @@
 | [dev-66.1.3](../../sessions/bbugyi200.athena.dev-66.1.3.md) (session · 3) | dev-66 hood | completed 1, failed 1, waiting 1 |
 | [dev-66.1.4](../bbugyi200.athena.dev-66.1.4/README.md) | dev-66 hood | completed |
 | [dev-66.1.5](../../sessions/bbugyi200.athena.dev-66.1.5.md) (session · 3) | dev-66 hood | completed 2, failed 1 |
-| [dev-66.1.6](../bbugyi200.athena.dev-66.1.6/README.md) | dev-66 hood | waiting |
+| [dev-66.1.6](../bbugyi200.athena.dev-66.1.6/README.md) | dev-66 hood | completed |
 | [dev-66.1.7](../bbugyi200.athena.dev-66.1.7/README.md) | dev-66 hood | waiting |
 | [dev-66.1.8](../bbugyi200.athena.dev-66.1.8/README.md) | dev-66 hood | waiting |
 | [dev-66.1.land](../bbugyi200.athena.dev-66.1.land/README.md) | dev-66 hood | waiting |

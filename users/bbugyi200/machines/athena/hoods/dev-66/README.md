@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-66
 
-**Global hood:** `bbugyi200.athena.dev-66` · **Runs:** 25 · **Sessions:** 4 · **States:** completed 18, failed 2, waiting 5
+**Global hood:** `bbugyi200.athena.dev-66` · **Runs:** 25 · **Sessions:** 4 · **States:** completed 19, failed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -30,4 +30,4 @@
 | [dev-66.1.5--mon](../../../../../../sessions/bbugyi200.athena.dev-66.1.5.md#member-mon) | failed | gemini-4-neon-xhigh / agy | 2027-01-02T04:59:47.801615+00:00 → 2027-01-02T07:25:39.721711+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-66.1.5--mon/chat.md) |
 | [dev-66.1.4](../../../../../../agents/bbugyi200.athena.dev-66.1.4/README.md) | completed | opus / claude | 2027-01-02T06:43:42.718970+00:00 → 2027-01-02T11:53:25.609412+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.1.4/chat.md) |
 | [dev-66.plan--gate](../../../../../../sessions/bbugyi200.athena.dev-66.plan.md#member-gate) | completed | opus / claude | 2027-01-01T19:20:50.347479+00:00 → 2027-01-01T19:21:01.713541+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-66.plan--gate/chat.md) |
-| [dev-66.1.6](../../../../../../agents/bbugyi200.athena.dev-66.1.6/README.md) | waiting | opus / claude | 20270101142226 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.6/prompt.md) |
+| [dev-66.1.6](../../../../../../agents/bbugyi200.athena.dev-66.1.6/README.md) | completed | opus / claude | 2027-01-02T05:22:18.559581+00:00 → 2027-01-02T13:46:59.784525+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.6/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.1.6/chat.md) |

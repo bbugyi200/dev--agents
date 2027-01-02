@@ -31,7 +31,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-66.1.2](../agents/bbugyi200.athena.dev-66.1.2/README.md) | dev-66.1 hood | completed |
 | [dev-66.1.3](bbugyi200.athena.dev-66.1.3.md) (session · 3) | dev-66.1 hood | completed 1, failed 1, waiting 1 |
 | [dev-66.1.4](../agents/bbugyi200.athena.dev-66.1.4/README.md) | dev-66.1 hood | completed |
-| [dev-66.1.6](../agents/bbugyi200.athena.dev-66.1.6/README.md) | dev-66.1 hood | waiting |
+| [dev-66.1.6](../agents/bbugyi200.athena.dev-66.1.6/README.md) | dev-66.1 hood | completed |
 | [dev-66.1.7](../agents/bbugyi200.athena.dev-66.1.7/README.md) | dev-66.1 hood | waiting |
 | [dev-66.1.8](../agents/bbugyi200.athena.dev-66.1.8/README.md) | dev-66.1 hood | waiting |
 | [dev-66.1.land](../agents/bbugyi200.athena.dev-66.1.land/README.md) | dev-66.1 hood | waiting |

@@ -45,7 +45,7 @@
 | [dev-5u](hoods/dev-5u/README.md) | 1 | 0 | completed 1 |
 | [dev-5x](hoods/dev-5x/README.md) | 3 | 1 | active 1, completed 2 |
 | [dev-5y](hoods/dev-5y/README.md) | 6 | 1 | completed 6 |
-| [dev-66](hoods/dev-66/README.md) | 25 | 4 | completed 18, failed 2, waiting 5 |
+| [dev-66](hoods/dev-66/README.md) | 25 | 4 | completed 19, failed 2, waiting 4 |
 | [dev-68](hoods/dev-68/README.md) | 10 | 2 | completed 8, waiting 2 |
 | [dev-69](hoods/dev-69/README.md) | 20 | 1 | completed 12, waiting 8 |
 | [dev-p](hoods/dev-p/README.md) | 11 | 2 | completed 10, dismissed 1 |
