@@ -44,7 +44,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-66.1.2](../bbugyi200.athena.dev-66.1.2/README.md) | dev-66 hood | completed |
 | [dev-66.1.3](../bbugyi200.athena.dev-66.1.3/README.md) | dev-66 hood | waiting |
 | [dev-66.1.4](../bbugyi200.athena.dev-66.1.4/README.md) | dev-66 hood | waiting |
-| [dev-66.1.5](../bbugyi200.athena.dev-66.1.5/README.md) | dev-66 hood | waiting |
+| [dev-66.1.5](../../sessions/bbugyi200.athena.dev-66.1.5.md) (session · 3) | dev-66 hood | completed 2, failed 1 |
 | [dev-66.1.6](../bbugyi200.athena.dev-66.1.6/README.md) | dev-66 hood | waiting |
 | [dev-66.1.7](../bbugyi200.athena.dev-66.1.7/README.md) | dev-66 hood | waiting |
 | [dev-66.1.8](../bbugyi200.athena.dev-66.1.8/README.md) | dev-66 hood | waiting |
