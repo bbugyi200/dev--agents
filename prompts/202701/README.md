@@ -2,6 +2,7 @@
 
 | Prompt | Title | Plan | Agent | Artifacts |
 | --- | --- | --- | --- | ---: |
+| [canceled_agent_status.md](canceled_agent_status.md) | %auto #gh:gh_bbugyi200__dev %id(2, clan=dev-68.1, bead=dev-68.1.2) %model:@medium | [202701/canceled_agent_status.md](https://github.com/bugyi-life/dev--plans/blob/main/202701/canceled_agent_status.md) | [bbugyi200.athena.dev-68.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-68.1.2/README.md) | 0 |
 | [dev-4y.1.3.md](dev-4y.1.3.md) | fork:dev-4y.1.3 %model:opus %effort:xhigh | - | [bbugyi200.apollo.dev-4y.1.3](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md) | 0 |
 | [dev-54.1.5.md](dev-54.1.5.md) | %queue(weight=4) #fork:dev-54.1.5--plan %model:opus@high | - | [bbugyi200.apollo.dev-54.1.5--1](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md) | 0 |
 | [dev-54.1.5_1.md](dev-54.1.5_1.md) | %queue(weight=4) #fork:dev-54.1.5--plan %model:opus@high | - | [bbugyi200.apollo.dev-54.1.5](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md) | 0 |

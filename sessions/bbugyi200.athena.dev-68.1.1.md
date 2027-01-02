@@ -28,7 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [dev-68](bbugyi200.athena.dev-68.md) (session · 4) | ancestor | completed 4 |
-| [dev-68.1.2](../agents/bbugyi200.athena.dev-68.1.2/README.md) | dev-68.1 hood | waiting |
+| [dev-68.1.2](../agents/bbugyi200.athena.dev-68.1.2/README.md) | dev-68.1 hood | completed |
 | [dev-68.1.3](../agents/bbugyi200.athena.dev-68.1.3/README.md) | dev-68.1 hood | waiting |
 | [dev-68.1.land](../agents/bbugyi200.athena.dev-68.1.land/README.md) | dev-68.1 hood | waiting |
 | [dev-68.](../users/bbugyi200/machines/athena/hoods/dev-68/README.md) | ancestor hood | — |

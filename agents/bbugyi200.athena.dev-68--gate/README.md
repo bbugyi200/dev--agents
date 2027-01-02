@@ -23,6 +23,6 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-68.1.1](../../sessions/bbugyi200.athena.dev-68.1.1.md) (session · 3) | descendant | completed 3 |
-| [dev-68.1.2](../bbugyi200.athena.dev-68.1.2/README.md) | descendant | waiting |
+| [dev-68.1.2](../bbugyi200.athena.dev-68.1.2/README.md) | descendant | completed |
 | [dev-68.1.3](../bbugyi200.athena.dev-68.1.3/README.md) | descendant | waiting |
 | [dev-68.1.land](../bbugyi200.athena.dev-68.1.land/README.md) | descendant | waiting |
