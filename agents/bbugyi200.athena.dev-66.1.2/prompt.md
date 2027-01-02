@@ -1,0 +1,8 @@
+%auto
+#gh:gh_bbugyi200__dev
+%id(2, clan=dev-66.1, bead=dev-66.1.2)
+%model:@medium
+%queue(capacity=28)
+%w(dev-66.1.1, for_epic=false)
+%w(bead=dev-66.1.1)
+#bd/work_phase_bead:dev-66.1.2

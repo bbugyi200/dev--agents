@@ -40,10 +40,19 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [dev-66.1.1](../../sessions/bbugyi200.athena.dev-66.1.1.md) (session · 3) | dev-66 hood | completed 3 |
+| [dev-66.1.2](../bbugyi200.athena.dev-66.1.2/README.md) | dev-66 hood | active |
+| [dev-66.1.3](../bbugyi200.athena.dev-66.1.3/README.md) | dev-66 hood | waiting |
+| [dev-66.1.4](../bbugyi200.athena.dev-66.1.4/README.md) | dev-66 hood | waiting |
+| [dev-66.1.5](../bbugyi200.athena.dev-66.1.5/README.md) | dev-66 hood | waiting |
+| [dev-66.1.6](../bbugyi200.athena.dev-66.1.6/README.md) | dev-66 hood | waiting |
+| [dev-66.1.7](../bbugyi200.athena.dev-66.1.7/README.md) | dev-66 hood | waiting |
+| [dev-66.1.8](../bbugyi200.athena.dev-66.1.8/README.md) | dev-66 hood | waiting |
+| [dev-66.1.land](../bbugyi200.athena.dev-66.1.land/README.md) | dev-66 hood | waiting |
 | [dev-66.cld](../bbugyi200.athena.dev-66.cld/README.md) | dev-66 hood | completed |
 | [dev-66.final](../bbugyi200.athena.dev-66.final/README.md) | dev-66 hood | completed |
 | [dev-66.gem](../bbugyi200.athena.dev-66.gem/README.md) | dev-66 hood | completed |
 | [dev-66.grk](../bbugyi200.athena.dev-66.grk/README.md) | dev-66 hood | completed |
 | [dev-66.image](../bbugyi200.athena.dev-66.image/README.md) | dev-66 hood | completed |
 | [dev-66.linker](../bbugyi200.athena.dev-66.linker/README.md) | dev-66 hood | completed |
-| [dev-66.plan](../bbugyi200.athena.dev-66.plan/README.md) | dev-66 hood | waiting |
+| [dev-66.plan](../../sessions/bbugyi200.athena.dev-66.plan.md) (session · 3) | dev-66 hood | completed 3 |
