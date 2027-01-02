@@ -12,10 +12,33 @@
 - Provider: codex
 - Timing: 20270101195849
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: research:202701/sase\_block\_forks\_and\_steps/sase\_block\_forks\_and\_steps\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_bbugyi200\_\_dev/20270101195849/sase\_block\_forks… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: research:202701/sase_block_forks_and_steps/sase_block_forks_and_steps_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20270101195849/sase_block_forks_and_steps_infographic-4d10efbd488c.png
+  ref: file:explicit:f4d164807955517c5f6f5f58
+  source_path: /home/bryan/.local/state/sase/workspaces/bugyi-life/dev/dev_14/sase/repos/research/202701/sase_block_forks_and_steps/sase_block_forks_and_steps_infographic.png
+- kind: file
+  label: Image generation prompt for the SASE forks and steps infographic
+  path: /home/bryan/.sase/artifacts/agents/gh_bbugyi200__dev/20270101195849/sase-blocks-infographic-prompt-qJzeAEJI-3e9ef203a433.txt
+  ref: file:explicit:60bb6b750f7895610f55a635
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +46,7 @@
 |---|---|---|
 | [dev-69.cdx](../bbugyi200.athena.dev-69.cdx/README.md) | dev-69 hood | completed |
 | [dev-69.cld](../bbugyi200.athena.dev-69.cld/README.md) | dev-69 hood | completed |
-| [dev-69.final](../bbugyi200.athena.dev-69.final/README.md) | dev-69 hood | waiting |
+| [dev-69.final](../bbugyi200.athena.dev-69.final/README.md) | dev-69 hood | completed |
 | [dev-69.gem](../bbugyi200.athena.dev-69.gem/README.md) | dev-69 hood | completed |
 | [dev-69.grk](../bbugyi200.athena.dev-69.grk/README.md) | dev-69 hood | completed |
 | [dev-69.linker](../bbugyi200.athena.dev-69.linker/README.md) | dev-69 hood | waiting |
