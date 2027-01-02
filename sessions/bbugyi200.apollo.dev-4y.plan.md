@@ -31,8 +31,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [dev-4y.1.2](../agents/bbugyi200.apollo.dev-4y.1.2/README.md) | dev-4y hood | completed |
 | [dev-4y.1.3](bbugyi200.apollo.dev-4y.1.3.md) (session · 8) | dev-4y hood | completed 7, failed 1 |
 | [dev-4y.1.4](../agents/bbugyi200.apollo.dev-4y.1.4/README.md) | dev-4y hood | completed |
-| [dev-4y.1.5](bbugyi200.apollo.dev-4y.1.5.md) (session · 2) | dev-4y hood | completed 2 |
-| [dev-4y.1.land](../agents/bbugyi200.apollo.dev-4y.1.land/README.md) | dev-4y hood | waiting |
+| [dev-4y.1.5](bbugyi200.apollo.dev-4y.1.5.md) (session · 3) | dev-4y hood | completed 3 |
+| [dev-4y.1.land](bbugyi200.apollo.dev-4y.1.land.md) (session · 3) | dev-4y hood | completed 3 |
 | [dev-4y.cdx](../agents/bbugyi200.apollo.dev-4y.cdx/README.md) | dev-4y hood | completed |
 | [dev-4y.cld](../agents/bbugyi200.apollo.dev-4y.cld/README.md) | dev-4y hood | completed |
 | [dev-4y.final](../agents/bbugyi200.apollo.dev-4y.final/README.md) | dev-4y hood | completed |
