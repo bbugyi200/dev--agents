@@ -45,5 +45,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [dev-69.gem](../bbugyi200.athena.dev-69.gem/README.md) | dev-69 hood | completed |
 | [dev-69.grk](../bbugyi200.athena.dev-69.grk/README.md) | dev-69 hood | completed |
 | [dev-69.image](../bbugyi200.athena.dev-69.image/README.md) | dev-69 hood | completed |
-| [dev-69.linker](../bbugyi200.athena.dev-69.linker/README.md) | dev-69 hood | waiting |
-| [dev-69.plan](../bbugyi200.athena.dev-69.plan/README.md) | dev-69 hood | waiting |
+| [dev-69.linker](../bbugyi200.athena.dev-69.linker/README.md) | dev-69 hood | completed |
+| [dev-69.plan](../../sessions/bbugyi200.athena.dev-69.plan.md) (session · 2) | dev-69 hood | active 1, completed 1 |

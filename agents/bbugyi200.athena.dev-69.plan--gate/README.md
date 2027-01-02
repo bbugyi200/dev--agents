@@ -1,0 +1,27 @@
+# Agent: dev-69.plan--gate
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-69](../../users/bbugyi200/machines/athena/hoods/dev-69/README.md) / [dev-69.plan](../../sessions/bbugyi200.athena.dev-69.plan.md) / dev-69.plan--gate
+
+**Global name:** `bbugyi200.athena.dev-69.plan--gate` · **State:** active · **Source run:** `run-4a99b422b3e28b0b0738b484e9cc6cbe`
+
+**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-69
+
+## Summary
+
+- Bead: [dev-69](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-69/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 2027-01-02T01:47:54.184171+00:00
+- Commits: 0
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [dev-69.cdx](../bbugyi200.athena.dev-69.cdx/README.md) | dev-69 hood | completed |
+| [dev-69.cld](../bbugyi200.athena.dev-69.cld/README.md) | dev-69 hood | completed |
+| [dev-69.final](../bbugyi200.athena.dev-69.final/README.md) | dev-69 hood | completed |
+| [dev-69.gem](../bbugyi200.athena.dev-69.gem/README.md) | dev-69 hood | completed |
+| [dev-69.grk](../bbugyi200.athena.dev-69.grk/README.md) | dev-69 hood | completed |
+| [dev-69.image](../bbugyi200.athena.dev-69.image/README.md) | dev-69 hood | completed |
+| [dev-69.linker](../bbugyi200.athena.dev-69.linker/README.md) | dev-69 hood | completed |

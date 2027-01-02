@@ -1,31 +1,6 @@
-# Agent: dev-69.plan
+# Moved to sessions/bbugyi200.athena.dev-69.plan.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [dev-69](../../users/bbugyi200/machines/athena/hoods/dev-69/README.md) / dev-69.plan
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.dev-69.plan` · **State:** waiting · **Source run:** `run-9508cdf3237596835b9c5ac49c21f51e`
-
-**Owner:** `bbugyi200.athena` · **Project:** dev · **Hood:** dev-69
-
-## Summary
-
-- Bead: [dev-69](https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-69/README.md)
-- Model: opus
-- Provider: claude
-- Timing: 20270101195851
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [dev-69.cdx](../bbugyi200.athena.dev-69.cdx/README.md) | dev-69 hood | completed |
-| [dev-69.cld](../bbugyi200.athena.dev-69.cld/README.md) | dev-69 hood | completed |
-| [dev-69.final](../bbugyi200.athena.dev-69.final/README.md) | dev-69 hood | completed |
-| [dev-69.gem](../bbugyi200.athena.dev-69.gem/README.md) | dev-69 hood | completed |
-| [dev-69.grk](../bbugyi200.athena.dev-69.grk/README.md) | dev-69 hood | completed |
-| [dev-69.image](../bbugyi200.athena.dev-69.image/README.md) | dev-69 hood | completed |
-| [dev-69.linker](../bbugyi200.athena.dev-69.linker/README.md) | dev-69 hood | waiting |
+Session page: [`sessions/bbugyi200.athena.dev-69.plan.md`](../../sessions/bbugyi200.athena.dev-69.plan.md).
+First turn: [`agents/bbugyi200.athena.dev-69.plan--plan/README.md`](../bbugyi200.athena.dev-69.plan--plan/README.md).
