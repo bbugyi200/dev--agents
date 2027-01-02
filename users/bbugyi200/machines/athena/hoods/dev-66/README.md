@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-66
 
-**Global hood:** `bbugyi200.athena.dev-66` · **Runs:** 21 · **Sessions:** 2 · **States:** active 1, completed 13, waiting 7
+**Global hood:** `bbugyi200.athena.dev-66` · **Runs:** 21 · **Sessions:** 2 · **States:** completed 14, waiting 7
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -15,7 +15,7 @@
 | [dev-66.1.7](../../../../../../agents/bbugyi200.athena.dev-66.1.7/README.md) | waiting | opus / claude | 20270101142227 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.7/prompt.md) |
 | [dev-66.1.land](../../../../../../agents/bbugyi200.athena.dev-66.1.land/README.md) | waiting | opus / claude | 20270101142229 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.land/prompt.md) |
 | [dev-66.cdx](../../../../../../agents/bbugyi200.athena.dev-66.cdx/README.md) | completed | gpt-6.3-astra / codex | 2027-01-01T18:36:32.671114+00:00 → 2027-01-01T18:51:11.312574+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.cdx/chat.md) |
-| [dev-66.1.2](../../../../../../agents/bbugyi200.athena.dev-66.1.2/README.md) | active | opus / claude | 2027-01-02T00:16:28.811613+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.2/prompt.md) |
+| [dev-66.1.2](../../../../../../agents/bbugyi200.athena.dev-66.1.2/README.md) | completed | opus / claude | 2027-01-02T00:16:28.811613+00:00 → 2027-01-02T04:26:09.066336+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.1.2/chat.md) |
 | [dev-66.1.1--1](../../../../../../sessions/bbugyi200.athena.dev-66.1.1.md#member-1) | completed | opus / claude | 2027-01-01T22:38:07.578241+00:00 → 2027-01-02T00:16:01.698957+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.1.1--1/chat.md) |
 | [dev-66.linker](../../../../../../agents/bbugyi200.athena.dev-66.linker/README.md) | completed | opus / claude | 2027-01-01T19:09:49.482504+00:00 → 2027-01-01T19:12:33.807215+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.linker/chat.md) |
 | [dev-66.1.1--plan](../../../../../../sessions/bbugyi200.athena.dev-66.1.1.md#member-plan) | completed | opus / claude | 2027-01-01T19:23:14.944424+00:00 → 2027-01-01T19:26:00.545280+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-66.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-66.1.1--plan/chat.md) |

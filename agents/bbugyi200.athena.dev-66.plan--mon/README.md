@@ -23,7 +23,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [dev-66.1.1](../../sessions/bbugyi200.athena.dev-66.1.1.md) (session · 3) | dev-66 hood | completed 3 |
-| [dev-66.1.2](../bbugyi200.athena.dev-66.1.2/README.md) | dev-66 hood | active |
+| [dev-66.1.2](../bbugyi200.athena.dev-66.1.2/README.md) | dev-66 hood | completed |
 | [dev-66.1.3](../bbugyi200.athena.dev-66.1.3/README.md) | dev-66 hood | waiting |
 | [dev-66.1.4](../bbugyi200.athena.dev-66.1.4/README.md) | dev-66 hood | waiting |
 | [dev-66.1.5](../bbugyi200.athena.dev-66.1.5/README.md) | dev-66 hood | waiting |
