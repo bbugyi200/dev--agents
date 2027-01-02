@@ -2,13 +2,13 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / dev-69
 
-**Global hood:** `bbugyi200.athena.dev-69` · **Runs:** 20 · **Sessions:** 1 · **States:** completed 12, waiting 8
+**Global hood:** `bbugyi200.athena.dev-69` · **Runs:** 20 · **Sessions:** 1 · **States:** completed 13, waiting 7
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [dev-69.1.8](../../../../../../agents/bbugyi200.athena.dev-69.1.8/README.md) | waiting | opus / claude | 20270101211232 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-69.1.8/prompt.md) |
 | [dev-69.gem](../../../../../../agents/bbugyi200.athena.dev-69.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2027-01-02T00:59:30.011057+00:00 → 2027-01-02T01:11:00.373517+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-69.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-69.gem/chat.md) |
-| [dev-69.1.3](../../../../../../agents/bbugyi200.athena.dev-69.1.3/README.md) | waiting | opus / claude | 20270101211226 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-69.1.3/prompt.md) |
+| [dev-69.1.3](../../../../../../agents/bbugyi200.athena.dev-69.1.3/README.md) | completed | opus / claude | 2027-01-02T11:53:36.478255+00:00 → 2027-01-02T15:22:07.656830+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-69.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.dev-69.1.3/chat.md) |
 | [dev-69.1.7](../../../../../../agents/bbugyi200.athena.dev-69.1.7/README.md) | waiting | opus / claude | 20270101211231 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-69.1.7/prompt.md) |
 | [dev-69.1.land](../../../../../../agents/bbugyi200.athena.dev-69.1.land/README.md) | waiting | opus / claude | 20270101211233 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.dev-69.1.land/prompt.md) |
 | [dev-69.plan--gate](../../../../../../sessions/bbugyi200.athena.dev-69.plan.md#member-gate) | completed | opus / claude | 2027-01-02T02:10:08.119766+00:00 → 2027-01-02T02:10:27.830015+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.dev-69.plan--gate/chat.md) |
