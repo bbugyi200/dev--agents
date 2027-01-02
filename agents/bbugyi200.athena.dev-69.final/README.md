@@ -21,10 +21,10 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [dev-69.cdx](../bbugyi200.athena.dev-69.cdx/README.md) | dev-69 hood | active |
+| [dev-69.cdx](../bbugyi200.athena.dev-69.cdx/README.md) | dev-69 hood | completed |
 | [dev-69.cld](../bbugyi200.athena.dev-69.cld/README.md) | dev-69 hood | completed |
 | [dev-69.gem](../bbugyi200.athena.dev-69.gem/README.md) | dev-69 hood | completed |
-| [dev-69.grk](../bbugyi200.athena.dev-69.grk/README.md) | dev-69 hood | active |
+| [dev-69.grk](../bbugyi200.athena.dev-69.grk/README.md) | dev-69 hood | completed |
 | [dev-69.image](../bbugyi200.athena.dev-69.image/README.md) | dev-69 hood | waiting |
 | [dev-69.linker](../bbugyi200.athena.dev-69.linker/README.md) | dev-69 hood | waiting |
 | [dev-69.plan](../bbugyi200.athena.dev-69.plan/README.md) | dev-69 hood | waiting |
